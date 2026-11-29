@@ -7270,7 +7270,73 @@
    "canon": "https://ft.com/content/987572c0-a07e-42ec-840c-bfb4511ce0d5?syn-25a6b1a6=1",
    "id": "e08bbc4ddf8f",
    "first_seen": "2026-11-29T10:57:58.963866+00:00"
+  },
+  {
+   "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+   "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live \u2013 latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services. Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind the attack and was unable to say when the Department for Work and Pensions online system would be res",
+   "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-29T11:15:05+00:00",
+   "canon": "https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+   "id": "bdb6691200d3",
+   "first_seen": "2026-11-29T13:07:43.262674+00:00"
+  },
+  {
+   "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+   "summary": "Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change Last week\u2019s bleak news of a 26% rise in the energy price cap in January, announced as a cold snap swept Britain, will have sparked anxiety in many households. Even with John Healey\u2019s \u00a3100 rebate, many consumers will fret about the costs of the chilly months ahead \u2013 particularly with mortgage rates set to rise. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-29T11:26:44+00:00",
+   "canon": "https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+   "id": "672e6fd5bfb5",
+   "first_seen": "2026-11-29T13:07:43.262674+00:00"
+  },
+  {
+   "title": "Are Britain\u2019s railways becoming less safe?",
+   "summary": "After derailments, a rise in assaults and worrying summer heat, a regulator admits there are \u2018lots of things that keep me awake\u2019 One remarkable feat of transport systems is making passengers all but forget, whether crossing the air bridge for a flight or stepping through the sliding doors for a tube journey, that they are trusting their lives to thousands of tonnes of speeding metal. It might have felt barely imaginable to rail passengers that, for example, the 14.24 London to Eastbourne service could come off the tracks \u2013 until in August, the carriages overturned near Lewes . And then another",
+   "url": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-29T12:00:08+00:00",
+   "canon": "https://theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
+   "id": "b52c53e798b4",
+   "first_seen": "2026-11-29T13:07:43.262674+00:00"
+  },
+  {
+   "title": "Who will reap the riches of the AI Gilded Age?",
+   "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn\u2019t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg\u2019s count, there are more than 100 billionaires richer than Amodei \u2013 people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia\u2019s Jensen Huang made ",
+   "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-29T11:00:07+00:00",
+   "canon": "https://theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+   "id": "106979ea7026",
+   "first_seen": "2026-11-29T13:07:43.262674+00:00"
+  },
+  {
+   "title": "Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns",
+   "summary": "The president\u2019s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15m If the Republicans\u2019 thumping rejection in the midterms was meant as a rebuke over voters\u2019 fears about rising corruption, Donald Trump\u2019s brazen actions over Nvidia suggest he was oblivious. Trump\u2019s dramatic intervention to pressure the company\u2019s board into reinstalling Jensen Huang as chief executive sent Nvidia\u2019s stock market value soaring by 33% \u2013 and increased his personal wealth by $15m, according to Democracy Defenders Fund , an ethics watchdog. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-29T11:00:06+00:00",
+   "canon": "https://theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+   "id": "baa94ceed27d",
+   "first_seen": "2026-11-29T13:07:43.262674+00:00"
+  },
+  {
+   "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+   "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+   "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-29T12:26:00+00:00",
+   "canon": "https://marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+   "id": "ceec0689a295",
+   "first_seen": "2026-11-29T13:07:43.262674+00:00"
   }
  ],
- "updated": "2026-11-29T10:57:58.963866+00:00"
+ "updated": "2026-11-29T13:07:43.262674+00:00"
 }
