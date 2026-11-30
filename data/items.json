@@ -2080,17 +2080,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Frank Elderson: Smart supervision for small banks",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-16T13:00:00+00:00",
-   "canon": "https://ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
-   "id": "8023e55143a3",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Major Economic Indicators Latest Numbers",
    "summary": "Consumer Price Index (CPI): +0.4% in Oct 2026 News Release Historical Data Unemployment Rate: 4.1% in Oct 2026 News Release Historical Data Payroll Employment: +165,000(p) in Oct 2026 News Release Historical Data Average Hourly Earnings: +$0.14(p) in Oct 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +3.6% in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U",
    "url": "https://www.bls.gov/bls/",
@@ -8293,7 +8282,128 @@
    "canon": "https://ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
    "id": "be1ff4884993",
    "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "Jim Ratcliffe\u2019s Ineos criticises exclusion from \u00a32bn army Land Rover deal",
+   "summary": "Billionaire\u2019s car company was late to submit one of the three test vehicles requested by the Ministry of Defence Business live \u2013 latest updates The car company owned by the chemicals billionaire Jim Ratcliffe has criticised a decision to shut it out of a \u00a32bn government contract to build 4x4s for the armed forces as \u201cshortsighted\u201d, after it missed the deadline to submit a test vehicle. Ineos Automotive has been barred from making the replacements for the ageing fleet of Land Rovers currently used by the army, the Royal Navy and the Royal Air Force. Carmakers including Jaguar Land Rover (JLR) a",
+   "url": "https://www.theguardian.com/business/2026/nov/30/jim-ratcliffe-ineos-criticises-land-rover-deal",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T13:12:38+00:00",
+   "canon": "https://theguardian.com/business/2026/nov/30/jim-ratcliffe-ineos-criticises-land-rover-deal",
+   "id": "1f5af07cb2dd",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
+   "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+   "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-11-30T13:39:19+00:00",
+   "canon": "https://cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+   "id": "a0439dfed3fa",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "This biotech\u2019s stock rocketed 68% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+   "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+   "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T13:59:00+00:00",
+   "canon": "https://marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+   "id": "55d4510ca5f4",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "Carbon footprints go beyond food labels \u2013 cutting emissions needs to involve entire supply chains",
+   "summary": "Knowing where emissions occur and having the means to reduce them within complex supply chains are separate achievements.",
+   "url": "https://theconversation.com/carbon-footprints-go-beyond-food-labels-cutting-emissions-needs-to-involve-entire-supply-chains-296875",
+   "source": "The Conversation Economy",
+   "tier": "analysis",
+   "published": "2026-11-30T13:34:43+00:00",
+   "canon": "https://theconversation.com/carbon-footprints-go-beyond-food-labels-cutting-emissions-needs-to-involve-entire-supply-chains-296875",
+   "id": "cf94d8bf5d95",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "Iran\u2019s currency falls to record low",
+   "summary": "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels",
+   "url": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T13:19:59+00:00",
+   "canon": "https://ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96",
+   "id": "9451c6325961",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "India\u2019s economy surges despite Iran war",
+   "summary": "World\u2019s fastest-growing major economy grew 7.9% year on year in three months to September",
+   "url": "https://www.ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T12:48:58+00:00",
+   "canon": "https://ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714?syn-25a6b1a6=1",
+   "id": "a7a38388fbbd",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "The Fed should kill calendar-based forecasting, not forward guidance",
+   "summary": "Ending the central bank\u2019s seasonal affective disorder",
+   "url": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T12:43:38+00:00",
+   "canon": "https://ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
+   "id": "1767a241b144",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "UK commits extra \u00a32.2bn on troubled Ajax programme after damning report",
+   "summary": "Review identifies failures in quality control, safety oversight and military\u2019s willingness to listen to its own personnel",
+   "url": "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T12:42:39+00:00",
+   "canon": "https://ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
+   "id": "fd0712a6744c",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "All in all, it\u2019s just Trump patching his wall",
+   "summary": "The latest round of US tariffs does not mark a return to all-out trade war",
+   "url": "https://www.ft.com/content/ca85eef3-1978-456d-9fb9-489e16216fc0?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T12:31:04+00:00",
+   "canon": "https://ft.com/content/ca85eef3-1978-456d-9fb9-489e16216fc0?syn-25a6b1a6=1",
+   "id": "fbc8e10d4cb8",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "Europe\u2019s far right will not revive fascism",
+   "summary": "Vox, the AfD and the RN won\u2019t take the continent back to the 1930s \u2014 but they pose other economic and social dangers",
+   "url": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T12:30:23+00:00",
+   "canon": "https://ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+   "id": "eabf1f9a08d6",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
+  },
+  {
+   "title": "Why is anyone running in Jakarta\u2019s toxic air?",
+   "summary": "Fires that raged across Indonesia have created an environmental and public health crisis",
+   "url": "https://www.ft.com/content/4cbda306-d44b-4954-915f-e1bd10cee145?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T12:14:44+00:00",
+   "canon": "https://ft.com/content/4cbda306-d44b-4954-915f-e1bd10cee145?syn-25a6b1a6=1",
+   "id": "786bdb500c64",
+   "first_seen": "2026-11-30T14:10:47.398184+00:00"
   }
  ],
- "updated": "2026-11-30T12:48:57.819506+00:00"
+ "updated": "2026-11-30T14:10:47.398184+00:00"
 }

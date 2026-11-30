@@ -1,0 +1,721 @@
+{
+ "headline": "Britain braces for a 26% jump in the January energy price cap while Nvidia's boardroom drama, a Spanish swing to the right and a cyber-attack on UK benefits systems dominate a news-heavy start to the week.",
+ "stories": [
+  {
+   "id": "uk-energy-cap-winter",
+   "category": "global-economy",
+   "headline": "UK energy price cap to rise 26% in January as the IEA warns a harsh winter could push prices higher",
+   "label": "reported",
+   "what_happened": "The Guardian's Heather Stewart (a column, so partly opinion) refers to last week's announcement of a 26% rise in the UK energy price cap in January, made as a cold snap swept Britain. The cap is the regulated maximum that suppliers can charge per unit of gas and electricity on standard tariffs. She notes that even with a \u00a3100 rebate from John Healey, many households will worry about winter costs, particularly with mortgage rates set to rise (672e6fd5bfb5).\n\nThe BBC reports that Healey, described as Chancellor, will make a 'rare intervention' by advising households to fix their energy prices ahead of the January increase (d4239b3d7c95). The evidence gives only the headline and a one-line summary, so the mechanics of the advice are not stated.\n\nSeparately, the BBC reports that the International Energy Agency's Fatih Birol said a harsh European winter could drive energy prices 'even higher' and that it is 'impossible' to imagine the energy system returning to how it was before the war (91a4432bbd82). The FT reports that the energy sector faces a $675bn bill for a 'just in case' system of pipelines, emergency reserves and shipping fleets to reduce disruption (d3ca408c3f69). UK manufacturers' lobby group Make UK has also called for a 'big bang' reform of electricity prices, moving policy costs onto general taxation (2ea9c8a78f90).",
+   "why_happened": "The evidence does not set out the components of the 26% increase. Birol's comments point to a continuing post-war reconfiguration of energy supply, and the FT's $675bn figure points to the cost of building resilience. Whether either explains the cap rise is not confirmed by the items supplied.",
+   "why_matters": "Energy is a bill nearly every household and firm must pay, so a sharp rise squeezes disposable income and raises business costs. Stewart argues the combination of higher energy bills and mortgage rates could eventually weigh on the wider labour market, as insecure workers become more fearful of change (opinion). For central banks, energy shocks are awkward: they lift headline inflation while weakening growth.",
+   "what_next": "The cap change takes effect in January. Watch whether the government's rebate or any fixed-tariff guidance blunts the impact, whether the winter proves harsh enough to push wholesale prices higher (forecast by the IEA chief, not certain), and how the 10-year plan treats electricity pricing, as Make UK urges.",
+   "who_affected": "UK households (especially lower-income and mortgage holders), energy-intensive manufacturers, energy suppliers, the Bank of England's inflation outlook, European gas consumers more broadly.",
+   "key_takeaway": "A 26% January rise in the UK energy price cap is reported, and the IEA warns of more to come; the real test is whether higher energy costs spread into wages and wider prices.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Wide consequences for UK household budgets and inflation, but details come from secondary reporting and one column.",
+   "glossary": [
+    {
+     "term": "Energy price cap",
+     "meaning": "A regulator-set ceiling on the unit price suppliers can charge households on standard variable tariffs, reset periodically."
+    },
+    {
+     "term": "Fixing a tariff",
+     "meaning": "Locking in a unit price for a set period so later increases do not apply."
+    }
+   ],
+   "connections": [
+    "us-rates-jobs-markets",
+    "ukraine-infrastructure-war"
+   ],
+   "sources": [
+    {
+     "id": "d4239b3d7c95",
+     "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-30T04:09:56+00:00"
+    },
+    {
+     "id": "91a4432bbd82",
+     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-29T06:55:43+00:00"
+    },
+    {
+     "id": "672e6fd5bfb5",
+     "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+     "url": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T11:26:44+00:00"
+    },
+    {
+     "id": "d3ca408c3f69",
+     "title": "Energy sector confronts $675bn bill for \u2018just in case\u2019 system to reduce disruption",
+     "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:08+00:00"
+    },
+    {
+     "id": "2ea9c8a78f90",
+     "title": "\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say",
+     "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T14:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-governance",
+   "category": "companies",
+   "headline": "Nvidia's governance under scrutiny as Trump pressure over Jensen Huang's job meets congressional questions",
+   "label": "reported",
+   "what_happened": "The Guardian reports, in an opinion-led piece, that President Trump pressured Nvidia's board to reinstall Jensen Huang as chief executive, and that Nvidia's market value rose 33%. It cites the ethics watchdog Democracy Defenders Fund as estimating that the episode raised Trump's personal wealth by $15m (baa94ceed27d). These are claims from a single outlet and a campaign group; the evidence does not describe the circumstances in which Huang left the role.\n\nThe Guardian also reports that incoming Democratic House intelligence committee chairman Jim Himes said lawmakers will ask Huang what information he gave Alice Huang during an 'alleged affair', amid concerns China gained access to the best US chips (21580a61ae28). Those are allegations and concerns voiced by a politician, not established facts. The FT's week-ahead item says Huang is heading to Washington, with Senate hearings and a US jobs update also on the agenda (e059096d78c9).\n\nSeparately, the FT reports Democrats plan to target 'grantor retained annuity trusts', a tax-planning tool used by tech billionaires including Huang (352703cc398c).",
+   "why_happened": "The evidence suggests a political storm over the relationship between the White House and one of the world's most valuable companies, combined with national-security worries about chip exports. Robert Reich's column (opinion) frames it as crony capitalism (b416dd8eb162). That framing is a viewpoint, not a finding.",
+   "why_matters": "Nvidia chips underpin the AI investment boom, so questions about who runs the company and whether its technology reached China matter for markets and for US-China technology policy. A company whose stock moves by a third on a leadership story is also a concentration risk for equity indices.",
+   "what_next": "Huang is due in Washington this week per the FT; Himes said questions would come 'next week'. Watch what, if anything, is established about information flows, and whether chip-export policy is tightened.",
+   "who_affected": "Nvidia shareholders, AI supply chain, US-China tech policy, US equity indices, ethics and governance debates.",
+   "key_takeaway": "Allegations and political pressure around Nvidia's leadership are reported by the Guardian and FT; nothing here is yet established by an official finding.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "A mega-cap company central to the AI trade and to US-China policy, but facts are thin and partly opinion.",
+   "glossary": [
+    {
+     "term": "Governance",
+     "meaning": "The rules and processes by which a company's board and executives are held accountable to shareholders."
+    },
+    {
+     "term": "Grantor retained annuity trust (GRAT)",
+     "meaning": "A trust that lets wealthy people pass appreciating assets to heirs while minimising gift tax."
+    }
+   ],
+   "connections": [
+    "ai-disruption-business"
+   ],
+   "sources": [
+    {
+     "id": "baa94ceed27d",
+     "title": "Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T11:00:06+00:00"
+    },
+    {
+     "id": "e059096d78c9",
+     "title": "Nvidia\u2019s governance back in spotlight as Huang heads to Washington",
+     "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T18:15:03+00:00"
+    },
+    {
+     "id": "21580a61ae28",
+     "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T17:48:30+00:00"
+    },
+    {
+     "id": "b416dd8eb162",
+     "title": "The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T13:00:11+00:00"
+    },
+    {
+     "id": "352703cc398c",
+     "title": "Democrats to target tax loophole beloved by US tech billionaires",
+     "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T12:01:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "spain-election-right",
+   "category": "geopolitics",
+   "headline": "Spain's S\u00e1nchez concedes defeat as People's Party and Vox head towards a majority",
+   "label": "reported",
+   "what_happened": "The FT reports that Spanish prime minister Pedro S\u00e1nchez conceded defeat after an election, ending eight years of Socialist rule. The conservative People's Party and the populist Vox are on course to secure a parliamentary majority and are set to begin coalition talks (16d063903393, ee9a188f2228). Before the vote the FT said Vox was likely to be the junior partner in a PP-led government (1b0371805252).\n\nAll four items are from the FT, so this is a single-outlet report in our evidence set, though the concession is a significant fact. Final seat numbers are not given.",
+   "why_happened": "The evidence only says the political tide has turned against the left-wing government. It does not explain voters' reasons.",
+   "why_matters": "Spain is the euro area's fourth-largest economy. A coalition including a populist party could change Spain's stance on EU budget rules, immigration and climate policy. It lands as the EU weighs delaying repayment of pandemic-era recovery-fund debt to secure a budget deal (f52fc335a900, FT headline only), where Spain has been a major recipient of the fund (background).",
+   "what_next": "Coalition talks between PP and Vox. Watch the policy programme, any fiscal commitments, and Spanish government bond spreads versus Germany (no market data supplied today).",
+   "who_affected": "Spanish households and businesses, EU institutions, euro-area bond investors, migration and climate policy.",
+   "key_takeaway": "Spain is heading for a right-wing coalition after eight years of Socialist rule; the policy detail will come from coalition talks.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Major political change in a large euro-area economy, but economic consequences not yet defined.",
+   "glossary": [
+    {
+     "term": "Junior partner",
+     "meaning": "The smaller party in a coalition government."
+    },
+    {
+     "term": "Bond spread",
+     "meaning": "The extra yield a country pays over a benchmark such as German bonds, a gauge of perceived risk."
+    }
+   ],
+   "connections": [
+    "us-rates-jobs-markets"
+   ],
+   "sources": [
+    {
+     "id": "16d063903393",
+     "title": "Far right wins chance to join Spanish government as S\u00e1nchez concedes defeat",
+     "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T22:14:59+00:00"
+    },
+    {
+     "id": "ee9a188f2228",
+     "title": "The political tide turns in Spain",
+     "url": "https://www.ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:00+00:00"
+    },
+    {
+     "id": "1b0371805252",
+     "title": "Spain\u2019s far right edges towards power as voters go to the polls",
+     "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T05:00:18+00:00"
+    },
+    {
+     "id": "d263e63c1da3",
+     "title": "FirstFT: Far right poised to join Spanish government as S\u00e1nchez faces defeat",
+     "url": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T21:39:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "us-rates-jobs-markets",
+   "category": "central-banks",
+   "headline": "Markets weigh US jobs data and 'calls for higher interest rates'; bitcoin sits near its 52-week low",
+   "label": "opinion",
+   "what_happened": "The FT's week-ahead guide asks whether US jobs data will 'ease calls for higher interest rates' (00adfdb13a41; headline only). MarketWatch argues a stock-market bottom could be forming but the Federal Reserve is a 'wild card', noting that rebounds tend to give way to lower lows if they occur while the Fed is raising interest rates (309698e1ba7c). Both imply the policy backdrop is one of tightening or tightening risk, though neither item supplied gives rate levels.\n\nThe FT also argues the new ECB team under Pablo Hern\u00e1ndez de Cos 'could quickly be tested' (2ee0f2d70b38), and says US retirees are more dependent on equity wealth than ever, leaving pensions exposed to big downturns (7654faf618bd). The ECB published an interview with board member Piero Cipollone (1841e8b493f1), but no content was supplied.\n\nBitcoin closed on 28 November at $59,124, down 1.24% on the day, 3.41% over five days and 21.95% over a month, about 1% above its 52-week low of $58,559 and roughly 32% below its 52-week high of $86,603.",
+   "why_happened": "These are commentary pieces, not data. The causes of any equity or crypto weakness are not stated; possible contributors include expectations of higher rates, AI-related volatility in software stocks, and risk aversion, but none is confirmed by the evidence.",
+   "why_matters": "If central banks tighten into weaker growth and an energy-price shock, risk assets can fall and households with equity-heavy savings feel it. Bitcoin's slide near a yearly low is one risk-appetite signal among several.",
+   "what_next": "The US jobs update this week (date not given in the evidence) is the key data point cited. Stronger data would likely strengthen the case for higher rates (interpretation); weaker data would ease it.",
+   "who_affected": "Equity and crypto investors, US retirees, borrowers, euro-area policymakers.",
+   "key_takeaway": "Commentators see rate rises as live in the US; this is opinion, and the actual jobs numbers will be what moves expectations.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Important context for markets, but built on commentary and headlines rather than hard data.",
+   "glossary": [
+    {
+     "term": "Wild card",
+     "meaning": "An unpredictable factor that could swing outcomes."
+    },
+    {
+     "term": "Lower lows",
+     "meaning": "A pattern in which each market low falls below the previous one, indicating a continuing downtrend."
+    }
+   ],
+   "connections": [
+    "uk-energy-cap-winter",
+    "us-bank-failure",
+    "spain-election-right"
+   ],
+   "sources": [
+    {
+     "id": "00adfdb13a41",
+     "title": "Will US jobs data ease calls for higher interest rates?",
+     "url": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T12:00:00+00:00"
+    },
+    {
+     "id": "309698e1ba7c",
+     "title": "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
+     "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-11-29T14:00:00+00:00"
+    },
+    {
+     "id": "2ee0f2d70b38",
+     "title": "The new ECB team could quickly be tested",
+     "url": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T12:11:05+00:00"
+    },
+    {
+     "id": "7654faf618bd",
+     "title": "America\u2019s retirees are more vulnerable than they might think",
+     "url": "https://www.ft.com/content/efac7d69-5804-409b-9ab7-a5eaefbfebca?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:17+00:00"
+    },
+    {
+     "id": "1841e8b493f1",
+     "title": "Piero Cipollone: Interview with The Asian Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-11-30T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk-dwp-cyber",
+   "category": "geopolitics",
+   "headline": "DWP cyber-attack leaves millions unable to access pensions and benefits services",
+   "label": "reported",
+   "what_happened": "The Guardian reports that the Department for Work and Pensions has confirmed a cyber-attack on its systems, with millions of people unable to access online pensions and benefits services. Education secretary Lucy Powell said such attacks on government departments could become more frequent, declined to speculate whether Russia was behind it, and could not say when the DWP online system would be restored (bdb6691200d3).\n\nSeparately, the FT reports that Japanese companies have been hit by a surge in cyber attacks, with hundreds of AI-enhanced data breaches taking popular apps and websites offline and the per capita rate eclipsing the US (ee8cf58b93ce; headline and summary only).",
+   "why_happened": "Attribution is unknown; the minister explicitly declined to speculate. The FT ties Japan's surge to AI-enhanced attacks.",
+   "why_matters": "Interruptions to benefit and pension systems hit people who depend on that income, and cyber risk is an increasingly material operational cost for governments and firms. Separately the Guardian reports Teachers' Pensions payment chaos after an administrator change (3a16a485ad55), a reminder of fragility in pension administration, though unrelated to the hack.",
+   "what_next": "Watch for a restoration timeline, any attribution, and whether further departments are affected.",
+   "who_affected": "UK benefit and pension recipients, DWP, wider UK public sector, Japanese firms.",
+   "key_takeaway": "The DWP attack is confirmed; its cause and duration are not.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Direct impact on millions of people, though the economic cost is unquantified.",
+   "glossary": [
+    {
+     "term": "Attribution",
+     "meaning": "Identifying who is behind a cyber-attack, often slow and uncertain."
+    }
+   ],
+   "connections": [],
+   "sources": [
+    {
+     "id": "bdb6691200d3",
+     "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T11:15:05+00:00"
+    },
+    {
+     "id": "ee8cf58b93ce",
+     "title": "Japanese companies hit by surge in cyber attacks",
+     "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T21:00:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-disruption-business",
+   "category": "companies",
+   "headline": "AI is lifting UK business investment while unsettling software stocks and law-firm deals",
+   "label": "reported",
+   "what_happened": "The FT reports that UK business spending on software and research is part of a broader jump in corporate investment that has 'wrongfooted economists' and stoked hopes of a productivity revival (8ba516722673). Productivity is output per hour worked and underpins long-run living standards.\n\nIn the US, MarketWatch says Salesforce earnings will give a status check on how software stocks are coping with 'AI turmoil' (ceec0689a295), and the FT says US law firms are delaying private-equity deals as investors seek assurance they will adapt to AI with new billing practices (bf2851d05cc5). The FT also reports that big AI fundraisings are 'sucking life' out of UK start-up fundraising, hurting female founders (cd18b34ba12b). The Guardian notes Anthropic's IPO made its co-founders extremely rich, with over $20bn each, in a piece asking who will reap the AI riches (106979ea7026).",
+   "why_happened": "The evidence points to firms investing in AI and investors repricing businesses whose revenues could be disrupted by it. Causal claims here are interpretations by the outlets.",
+   "why_matters": "If AI investment translates into higher productivity, it would help the UK's growth and wage prospects; if it merely concentrates wealth and capital, as the Guardian piece warns might happen, the benefits would be narrower. Meanwhile disruption risk is already affecting valuations in software and professional services.",
+   "what_next": "Watch Salesforce's results (date not specified in the evidence) and UK investment data for evidence of a productivity effect.",
+   "who_affected": "UK businesses and workers, software and law firms, private-equity investors, start-up founders.",
+   "key_takeaway": "AI is simultaneously a growth hope for the UK and a valuation threat for incumbents; productivity gains are hoped for, not yet shown.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Structural theme with broad reach, but evidence is headline-level.",
+   "glossary": [
+    {
+     "term": "Productivity",
+     "meaning": "Output produced per unit of input, usually per hour worked."
+    },
+    {
+     "term": "Private equity",
+     "meaning": "Investment firms that buy and restructure companies outside public stock markets."
+    }
+   ],
+   "connections": [
+    "nvidia-huang-governance"
+   ],
+   "sources": [
+    {
+     "id": "8ba516722673",
+     "title": "Businesses are embracing AI \u2014 the UK hopes its economy will feel the benefit",
+     "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T05:00:11+00:00"
+    },
+    {
+     "id": "ceec0689a295",
+     "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+     "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-11-29T12:26:00+00:00"
+    },
+    {
+     "id": "bf2851d05cc5",
+     "title": "AI disruption prompts US law firms to delay private equity deals",
+     "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T05:01:08+00:00"
+    },
+    {
+     "id": "106979ea7026",
+     "title": "Who will reap the riches of the AI Gilded Age?",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T11:00:07+00:00"
+    },
+    {
+     "id": "cd18b34ba12b",
+     "title": "Female founders lose out as AI gold rush \u2018sucks life\u2019 out of UK fundraising market",
+     "url": "https://www.ft.com/content/11b4e35f-fae8-456a-a157-9c0e3056cf36?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-infrastructure-war",
+   "category": "geopolitics",
+   "headline": "Russian strikes halt Ukrainian steel output for the first time in the post-Soviet era",
+   "label": "reported",
+   "what_happened": "The FT reports that Russian bombings of Ukraine's steel plants have halted production for the first time in the country's post-Soviet history, prompting fears of 'zombie cities' that rely on the plants (c33d26a3718f). The Guardian reports that critical infrastructure has become Russia's main target, with railway staff and passengers used to constant evacuations during drone attacks (3096ee12f59f).\n\nBoth are single-outlet reports, based on headlines and summaries supplied.",
+   "why_happened": "The evidence says the attacks are directed at infrastructure; it does not detail strategic motives.",
+   "why_matters": "Steel is a key export and employer in Ukraine, so a halt cuts income and deepens dependence on foreign aid. Disruption to rail hampers both the war economy and trade. The IEA's comments on a changed energy system (91a4432bbd82) reflect the same wider shift of the war's economic effects.",
+   "what_next": "Watch for restart prospects, damage assessments and any effect on regional steel markets.",
+   "who_affected": "Ukrainian industrial towns and workers, Ukraine's public finances, European steel buyers.",
+   "key_takeaway": "The war's economic toll is increasingly about infrastructure; Ukraine's steel production has reportedly stopped altogether.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Significant for Ukraine's economy, limited direct global market effect shown in the evidence.",
+   "glossary": [
+    {
+     "term": "Shahed drones",
+     "meaning": "Low-cost explosive drones used in attacks on infrastructure."
+    }
+   ],
+   "connections": [
+    "uk-energy-cap-winter"
+   ],
+   "sources": [
+    {
+     "id": "c33d26a3718f",
+     "title": "Russian attacks on Ukraine\u2019s steel plants prompt fears of \u2018zombie cities\u2019",
+     "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-29T05:00:11+00:00"
+    },
+    {
+     "id": "3096ee12f59f",
+     "title": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat of drone attacks",
+     "url": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T06:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "us-bank-failure",
+   "category": "financial-markets",
+   "headline": "Regulators seize United Fidelity Bank, the seventh US bank failure of 2026",
+   "label": "reported",
+   "what_happened": "The Guardian reports that the Office of the Comptroller of the Currency, the US Treasury division that regulates banks, seized and closed United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands. It was in an 'unsafe or unsound condition to transact business', the regulator said in a statement on Friday. The Guardian describes it as the seventh US bank failure of 2026 and the biggest since 2024.\n\nOnly one source is supplied and it gives no figures on assets, depositor losses or the cause.",
+   "why_happened": "The cause is not stated in the evidence. The regulator's wording is a standard legal formulation.",
+   "why_matters": "Seven failures in a year, mostly small, is not by itself a sign of systemic stress, but it keeps attention on regional bank health at a time when higher interest rates are being discussed. Deposits in US banks are typically insured up to a limit, but the evidence does not say how this case is being handled.",
+   "what_next": "Watch the FDIC's resolution of the bank, any loss estimates, and whether regional bank shares or funding costs come under pressure.",
+   "who_affected": "The bank's depositors and borrowers, regional bank investors, US regulators.",
+   "key_takeaway": "A small regional US bank has failed; with little detail available, treat it as a watch item, not a crisis signal.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Notable as the largest failure since 2024, but a small lender and single-source reporting.",
+   "glossary": [
+    {
+     "term": "Comptroller of the Currency",
+     "meaning": "The US Treasury office that charters and supervises national banks."
+    }
+   ],
+   "connections": [
+    "us-rates-jobs-markets"
+   ],
+   "sources": [
+    {
+     "id": "8115f6d8ed0d",
+     "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T20:53:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "thames-water-rescue",
+   "category": "companies",
+   "headline": "Thames Water creditors set to offer a 'golden share' in a 'best and final' rescue",
+   "label": "reported",
+   "what_happened": "The Guardian reports exclusively that creditors to Thames Water, organised as a consortium called London & Valley Water and led by a group of US hedge funds, are expected to offer the UK government a 'golden share' in the utility as part of a 'best and final' rescue package. A golden share gives ministers influence over key decisions. The enhanced deal could be filed as early as Monday, while the prime minister, Andy Burnham, weighs options for the debt-ridden company.\n\nThis is a single-outlet exclusive and the financial terms are not given.",
+   "why_happened": "Thames Water is described as debt-ridden; the creditors appear to be sweetening their offer to win government support.",
+   "why_matters": "Thames is the UK's largest water company, so its fate affects customers' bills, infrastructure investment and the government's balance sheet if it chose a state takeover. It also signals how far private creditors will go to avoid nationalisation.",
+   "what_next": "Watch for the filing and the government's response.",
+   "who_affected": "Thames customers, creditors, UK taxpayers, regulators and other utilities.",
+   "key_takeaway": "A creditor-led rescue with a government golden share may be filed today; the government has not been reported to have accepted.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Important for a major utility, but single-source and terms undisclosed.",
+   "glossary": [
+    {
+     "term": "Golden share",
+     "meaning": "A special share giving its holder, often a government, veto or influence over key decisions."
+    }
+   ],
+   "connections": [],
+   "sources": [
+    {
+     "id": "ca44e5162bcd",
+     "title": "Thames Water creditors to offer UK government \u2018golden share\u2019 in rescue proposal",
+     "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T17:18:09+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Energy costs, interest rates and household squeeze",
+   "story_ids": [
+    "uk-energy-cap-winter",
+    "us-rates-jobs-markets",
+    "ukraine-infrastructure-war"
+   ],
+   "mechanism": "A war-driven reconfiguration of energy supply (IEA) and a 26% UK cap rise lift household bills. If that feeds into wages and prices, central banks face pressure to keep or raise rates, which in turn raises mortgage costs and pressures equity and crypto prices. The evidence for each link is commentary rather than data.",
+   "caveats": "No inflation, rate or yield data was supplied today, so the chain is an interpretation."
+  },
+  {
+   "title": "AI as growth hope and concentration risk",
+   "story_ids": [
+    "ai-disruption-business",
+    "nvidia-huang-governance"
+   ],
+   "mechanism": "AI investment may raise productivity, but gains flow first to chipmakers and capital owners. This makes markets sensitive to single companies and to political interference, while disrupting valuations in software and professional services.",
+   "caveats": "Productivity gains are hoped for, not demonstrated in the supplied evidence."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "Closed 28 November at $59,124, down 1.24% on the day, 3.41% over five days and 21.95% over a month. It is roughly 1% above its 52-week low ($58,559) and about 32% below its 52-week high ($86,603).",
+   "significance": "A near-22% monthly fall that leaves the price close to a yearly low suggests weak appetite for speculative assets.",
+   "possible_drivers": [
+    {
+     "driver": "Expectations of higher interest rates (commentary mentions 'calls for higher interest rates')",
+     "status": "possible"
+    },
+    {
+     "driver": "General risk aversion amid AI-related equity turmoil",
+     "status": "possible"
+    },
+    {
+     "driver": "Crypto-specific selling or deleveraging",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investor confidence in high-risk assets appears fragile, but a single price series cannot confirm why.",
+   "wider_economy": "Bitcoin has limited direct effect on the real economy; it is more useful as a risk-sentiment gauge.",
+   "watch_next": "Whether the 52-week low near $58,559 holds, and the US jobs data."
+  }
+ ],
+ "market_relationships": "Only one market series (bitcoin) is supplied, so cross-market relationships cannot be tested today. Interpretation, not confirmed: if rate-rise expectations are growing, as FT and MarketWatch commentary suggests, assets that pay no income such as bitcoin tend to be less attractive and equity valuations come under pressure. Energy prices feed the same loop by raising inflation risk. Check bond yields, the dollar and equity indices once available.",
+ "reports": [
+  {
+   "title": "Deutsche Bank analysis of the UK-EU reset",
+   "examines": "The likely GDP effect of two elements of the UK government's recent agreement with Brussels.",
+   "producer": "Deutsche Bank (City bank), reported by the Guardian.",
+   "credibility": "A major bank's research is credible, but we have only a summary and it is a model-based estimate.",
+   "key_findings": "Two elements of the deal will add 0.16% to GDP by 2040, against the government's claim of 0.34%. The prime minister said the reset is worth as much as \u00a317bn a year.",
+   "statistics_mean": "0.16% of GDP by 2040 means a small permanent lift to the level of output, roughly half what the government claims.",
+   "implications": "The deal may deliver less than advertised, affecting the political case for it.",
+   "limitations": "Covers only two elements of the deal; long-horizon projections are highly uncertain; we have not seen the full paper.",
+   "monitor": "Government and OBR assessments and any rebuttal.",
+   "sources": [
+    {
+     "id": "21552b13f510",
+     "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+     "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T13:16:20+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Make UK modelling on electricity price reform",
+   "examines": "The effect of moving policy costs, including grid costs, from electricity bills onto general taxation.",
+   "producer": "Make UK (manufacturers' lobby group), reported by the Guardian.",
+   "credibility": "Commissioned by an interested lobby group, so treat as advocacy.",
+   "key_findings": "Would knock \u00a3350 off the average household bill and save \u00a3500,000 a year for a medium-sized manufacturer; the group says it would reduce inflation and boost growth.",
+   "statistics_mean": "Savings come from shifting costs to taxpayers, not eliminating them.",
+   "implications": "A test of the government's reindustrialisation drive in its 10-year plan.",
+   "limitations": "The cost transfer to the Treasury is not given in the evidence; the model assumptions are unseen.",
+   "monitor": "The 10-year plan, expected before Christmas per a separate Guardian report.",
+   "sources": [
+    {
+     "id": "2ea9c8a78f90",
+     "title": "\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say",
+     "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T14:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Resolution Foundation on graduate pay gaps",
+   "examines": "Pay differences between graduates from poorer and wealthier backgrounds.",
+   "producer": "Resolution Foundation (think tank), reported by the BBC.",
+   "credibility": "Well-regarded UK economic think tank; only a summary is supplied.",
+   "key_findings": "Less privileged graduates face a 13% pay penalty ten years after leaving university.",
+   "statistics_mean": "A 13% shortfall compounds over a career, hence 'thousands' less.",
+   "implications": "Relevant to social mobility policy and the Milburn report on young people not in education, employment or training.",
+   "limitations": "Methodology and controls not supplied.",
+   "monitor": "Policy responses in the 10-year plan.",
+   "sources": [
+    {
+     "id": "1a4b0e93aa54",
+     "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+     "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-30T00:02:13+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "Energy shocks and the 1970s",
+   "story_ids": [
+    "uk-energy-cap-winter",
+    "us-rates-jobs-markets"
+   ],
+   "macro_series": [],
+   "what_happened_then": "The oil price shocks of 1973-74 and 1979 raised energy costs sharply across advanced economies and coincided with high inflation and weak growth, known as stagflation.",
+   "conditions_then": "Strong unions, wage indexation and weakly anchored inflation expectations helped turn a one-off price shock into persistent inflation.",
+   "similarities": "A major energy price jump and central banks facing a choice between supporting growth and containing inflation.",
+   "differences": "Today's economies are less oil-intensive and central banks are independent with explicit inflation targets; labour markets are less unionised.",
+   "lessons": "What matters is whether an energy shock spreads into wages and expectations.",
+   "not_a_prediction": "History is not a prediction; this comparison shows a mechanism, not a forecast.",
+   "basis": "background"
+  },
+  {
+   "title": "Regional bank failures",
+   "story_ids": [
+    "us-bank-failure"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In March 2023 Silicon Valley Bank and Signature Bank failed in the US, followed by First Republic in May, after rapid interest-rate rises exposed losses and funding vulnerabilities.",
+   "conditions_then": "Rates had risen sharply and deposits were concentrated and uninsured.",
+   "similarities": "Rate-rise worries and a regional lender failing.",
+   "differences": "The failed bank here is small and the evidence gives no sign of contagion.",
+   "lessons": "Isolated small failures are common; clusters tied to funding stress are the thing to watch.",
+   "not_a_prediction": "History is not a prediction.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-11-30",
+   "time_uk": null,
+   "region": "UK",
+   "event": "Thames Water creditor consortium (London & Valley Water) expected to file enhanced rescue offer with 'golden share' for government, as early as Monday",
+   "why_matters": "Determines the next phase in the future of the UK's largest water company.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": true,
+   "sources": [
+    {
+     "id": "ca44e5162bcd",
+     "title": "Thames Water creditors to offer UK government \u2018golden share\u2019 in rescue proposal",
+     "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-29T17:18:09+00:00"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "name": "Second-round effects",
+  "level": "advanced",
+  "meaning": "The indirect inflation that follows an initial price shock, when higher prices push up wages, business pricing and inflation expectations, so that inflation persists after the original shock has passed.",
+  "how_it_works": "A first-round effect is the direct jump in prices, for example from a higher energy bill. Second-round effects arise if workers demand higher pay to compensate and firms raise prices to cover higher wage costs, or if households and firms come to expect higher inflation and build it into decisions. Central banks usually try to 'look through' first-round effects, because raising rates cannot create more gas and merely depresses demand, but respond if second-round effects appear. Their judgement depends on how well-anchored expectations are, how tight the labour market is and how strong workers' bargaining power is.",
+  "why_matters": "It explains why identical energy shocks can lead to different policy responses and why central banks watch wage growth and expectation surveys closely.",
+  "example": "Suppose an energy bill rise lifts prices 1% once. If unions then win pay deals 1% above what they would otherwise and firms pass these on, prices rise again, a second round.",
+  "relates_to_today": "A 26% rise in the UK price cap and the IEA's warning of higher prices are first-round effects. Stewart's column suggests insecure workers may be less able to bargain, which would limit second-round effects (opinion), while commentary on 'calls for higher interest rates' suggests some see the risk of persistence."
+ },
+ "weekly_outlook": {
+  "intro": "The evidence supports one dated event this week, the Thames Water filing. Several others are flagged for the week without dates: Jensen Huang's visit to Washington, the US jobs update, Spanish coalition talks and Salesforce's results. We list only the dated item.",
+  "events": [
+   {
+    "event": "Thames Water creditor consortium files enhanced rescue offer",
+    "date": "2026-11-30",
+    "time_uk": null,
+    "why_matters": "Offers the government a golden share in the UK's largest water company; shapes whether the rescue stays private.",
+    "expectations": "The Guardian says the filing is expected 'as early as Monday' (ca44e5162bcd); no further expectations are given.",
+    "outcomes": {
+     "stronger": "Government signals acceptance of the creditor-led approach.",
+     "in_line": "Offer filed; government continues to weigh options.",
+     "weaker": "Government rejects the proposal or delays the decision."
+    },
+    "affected": "Thames customers, creditors, taxpayers, UK utilities sector.",
+    "watch": "Government response and any bill implications.",
+    "rank": 1,
+    "sources": [
+     {
+      "id": "ca44e5162bcd",
+      "title": "Thames Water creditors to offer UK government \u2018golden share\u2019 in rescue proposal",
+      "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+      "source": "The Guardian Business",
+      "tier": "news",
+      "published": "2026-11-29T17:18:09+00:00"
+     }
+    ]
+   }
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "date": "2026-11-30",
+ "generated": "2026-11-30T14:10:47.398184+00:00",
+ "evidence_items": 127,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
