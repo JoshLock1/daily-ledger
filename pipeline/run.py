@@ -54,10 +54,10 @@ def main(argv):
     if mode == "ingest":
         return 0
 
-    # Scheduler fires at 06:00 and 07:00 UTC so one of them is 07:00 UK all year (GMT/BST).
-    # Only generate when it is the 7 o'clock hour in London, unless forced.
-    if not force and now_uk.hour != 7:
-        print(f"skip: it is {now_uk:%H:%M} in London, not 07:xx")
+    # GitHub cron can start runs late (sometimes by an hour or more), so do not insist on the 07:xx hour.
+    # Generate on any run after 07:00 London time if today's briefing does not exist yet (catch-up).
+    if not force and now_uk.hour < 7:
+        print(f"skip: it is {now_uk:%H:%M} in London, before 07:00")
         return 0
     date = now_uk.strftime("%Y-%m-%d")
     out = DATA / "briefings" / f"{date}.json"
