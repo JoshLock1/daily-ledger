@@ -1431,17 +1431,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "What does an \u2018AI-generated\u2019 label in advertising actually tell us?",
-   "summary": "Humans and machines collaborate on content, but levels of involvement can vary.",
-   "url": "https://theconversation.com/what-does-an-ai-generated-label-in-advertising-actually-tell-us-293457",
-   "source": "The Conversation Economy",
-   "tier": "analysis",
-   "published": "2026-11-16T15:14:38+00:00",
-   "canon": "https://theconversation.com/what-does-an-ai-generated-label-in-advertising-actually-tell-us-293457",
-   "id": "9d57c27daef7",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Huawei convicted in US trial that exposed corporate espionage and sanctions evasion",
    "summary": "Verdict marks a victory for federal prosecutors after an eight-year legal battle with the Chinese telecoms company",
    "url": "https://www.ft.com/content/6c64b8b8-531c-4eea-8fd0-90c4c4967ab9?syn-25a6b1a6=1",
@@ -8414,7 +8403,172 @@
    "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
    "id": "35e83c3831ea",
    "first_seen": "2026-11-30T14:32:03.471249+00:00"
+  },
+  {
+   "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
+   "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T15:40:24+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+   "id": "545077c2298a",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Scottish Mortgage manager warns over \u2018fraudulent\u2019 claims it is in liquidation",
+   "summary": "Baillie Gifford, manager of FTSE 100 investment trust, says it will take legal action over statements made online Business live \u2013 latest updates The manager of Scottish Mortgage Investment Trust has warned that two announcements published suggesting it had been put into compulsory liquidation were fraudulent. On Monday morning, two statements were issued claiming that the well-known technology investor had been put into liquidation and a \u00a321.9bn asset sale completed, with an application for the FTSE 100-listed shares to be suspended from trading. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T14:47:56+00:00",
+   "canon": "https://theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
+   "id": "cf6c7d3decc6",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+   "summary": "PM\u2019s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud UK politics live \u2013 latest updates A hack that has crippled parts of the Department for Work and Pensions\u2019 IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a line in the sand to ensure humans stay in control of the fast-advancing technology. Andy Burnham told MPs that last week\u2019s attack on the benefits system, which has left universal credit, pension and personal independence payments claimants locked out for a fourth day running, was \u201ca se",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T15:45:27+00:00",
+   "canon": "https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+   "id": "33e059b08964",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+   "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese intelligence asset, amid concerns over national security. He will also likely face questions about the Trump administration \u2019s extensive efforts to reinstall him atop the company. Huang is scheduled to sit before three House panels \u2013 the House committee on foreign affairs, the select committee on the Chinese Communist ",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T11:00:58+00:00",
+   "canon": "https://theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+   "id": "638a625303d2",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
+   "summary": "Exclusive: Ministry of Justice rejects call to extend \u2018positions of trust\u2019 rules to employers and managers UK politics live \u2013 latest updates A call for a ban on employers and managers having sex with staff aged 16 or 17 has been rejected by the government. Darren Jones, who served as Keir Starmer\u2019s chief secretary, wants ministers to use secondary legislation to protect young staff from exploitation at work. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T13:59:16+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
+   "id": "f059120ae468",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Chip stocks could be \u2018stuck in limbo for a while.\u2019 Here\u2019s why.",
+   "summary": "A Seaport analyst is bullish on AI adoption but thinks it will take longer than the industry and Wall Street are expecting.",
+   "url": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T15:48:00+00:00",
+   "canon": "https://marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
+   "id": "d8ee8b05fcfc",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Before buying cheap tech stocks, consider this warning sign",
+   "summary": "Tech stocks might look cheap, because analysts haven\u2019t gotten around to cutting their estimates yet as stock prices have fallen.",
+   "url": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T15:39:00+00:00",
+   "canon": "https://marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
+   "id": "e79e9d22c12a",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Dads are using paternity leave to save their families thousands of dollars \u2014 but it\u2019s still a \u2018boss lottery\u2019",
+   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+   "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T15:10:00+00:00",
+   "canon": "https://marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "id": "51cc2163678f",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
+   "summary": "\u201cMy costs last year came to $3,000, and they went straight onto my credit card.\u201d",
+   "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T14:49:00+00:00",
+   "canon": "https://marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+   "id": "014edc852d36",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Cyber attack on UK pensions department was \u2018AI-enabled\u2019, says Burnham",
+   "summary": "Prime minister warns development of the technology without human controls poses \u2018potentially significant consequences for harm\u2019",
+   "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T15:43:34+00:00",
+   "canon": "https://ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+   "id": "0c6927b700f4",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing",
+   "summary": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
+   "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T14:53:05+00:00",
+   "canon": "https://ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+   "id": "6b86ad47f189",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Submit your questions: Will Britain\u2019s economic recovery last?",
+   "summary": "Take part in a live Ask an Expert Q&A with the FT\u2019s economics editors on Thursday, December 3, at 1pm GMT",
+   "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T14:17:01+00:00",
+   "canon": "https://ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
+   "id": "48c02808156f",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Spain\u2019s coalition talks to hinge on far-right immigration demands",
+   "summary": "Conservative People\u2019s Party has taken more cautious approach to the mass deportations its populist partner Vox has campaigned on",
+   "url": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T14:10:57+00:00",
+   "canon": "https://ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
+   "id": "e5bee5736156",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies",
+   "summary": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
+   "url": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T14:06:07+00:00",
+   "canon": "https://ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+   "id": "70920216b063",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
+  },
+  {
+   "title": "Iran\u2019s currency falls to record low",
+   "summary": "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels",
+   "url": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T13:19:59+00:00",
+   "canon": "https://ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
+   "id": "bec302b5e57b",
+   "first_seen": "2026-11-30T16:08:41.006316+00:00"
   }
  ],
- "updated": "2026-11-30T14:32:03.471249+00:00"
+ "updated": "2026-11-30T16:08:41.006316+00:00"
 }
