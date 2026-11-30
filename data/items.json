@@ -969,17 +969,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Japan's economy unexpectedly contracts in third-quarter as elevated energy costs bite",
-   "summary": "Energy subsidies for households had reportedly expired in September, exposing the economy to the higher energy prices brought about by the Iran war.",
-   "url": "https://www.cnbc.com/2026/11/16/japan-q3-gdp-energy-oil-prices.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-16T02:56:24+00:00",
-   "canon": "https://cnbc.com/2026/11/16/japan-q3-gdp-energy-oil-prices.html",
-   "id": "59083c3a739b",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Peterson: Nvidia\u2019s leadership crisis tests the chipmaker\u2019s role as the \u2018central bank of AI\u2019",
    "summary": "The tech giant's web of ties to other companies is raising the possibility that it could do far-reaching economic and financial damage.",
    "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
@@ -1241,17 +1230,6 @@
    "published": "2026-11-16T22:19:02+00:00",
    "canon": "https://cnbc.com/2026/11/16/us-crude-oil-declines-to-87-a-barrel-on-recovering-middle-east-exports.html",
    "id": "a7f008eb7160",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "China\u2019s slowdown deepens in October as industrial output, retail sales, investment miss estimates",
-   "summary": "A deepening reliance on external demand leaves China more exposed to shocks abroad as domestic momentum fades, analysts say.",
-   "url": "https://www.cnbc.com/2026/11/16/china-retail-sales-october-industrial-output-investment.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-16T03:53:59+00:00",
-   "canon": "https://cnbc.com/2026/11/16/china-retail-sales-october-industrial-output-investment.html",
-   "id": "4232415e0309",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -7666,7 +7644,425 @@
    "canon": "https://ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
    "id": "ee8cf58b93ce",
    "first_seen": "2026-11-29T22:55:14.502085+00:00"
+  },
+  {
+   "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T04:09:56+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "id": "d4239b3d7c95",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T06:02:15+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "id": "6869b901e9e6",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+   "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T00:02:13+00:00",
+   "canon": "https://bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+   "id": "1a4b0e93aa54",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "What's a tax code? And why you should check yours",
+   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T00:01:31+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "id": "7fce2451185a",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Warm hub expecting more users after energy bill rise",
+   "summary": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
+   "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T05:57:57+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+   "id": "3361b528c412",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
+   "summary": "Exclusive: Iata confirms it asked law firm to conduct investigation into concerns relating to workplace conduct and potential conflicts of interest The global aviation body has launched an investigation after concerns were raised about its former boss being in a relationship with a subordinate, and with whom he has since bought a private Scottish island. Willie Walsh, a former boss of British Airways owner IAG, was director general of the International Air Transport Association (Iata) when the workplace relationship started about five years ago, and has only just left the powerful lobbying org",
+   "url": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T07:00:31+00:00",
+   "canon": "https://theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
+   "id": "d6e8bb7000d0",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+   "summary": "US treasury division that regulates banks says it was in \u2018unsafe or unsound condition to transact business\u2019 Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands, making it the seventh US bank failure of 2026. The office of the comptroller of the currency, the US treasury division that regulates banks, said in a statement on Friday that it concluded the failed bank was in \u201cunsafe or unsound condition to transact business\u201d. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-29T20:53:16+00:00",
+   "canon": "https://theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+   "id": "8115f6d8ed0d",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "UK house prices forecast to hit 25-year low relative to incomes",
+   "summary": "Zoopla figures reveal ratio to fall to 5.5 by end of 2027 \u2013 but interest rates and energy bills still impacting ability to buy House prices in the UK are expected to hit a 25-year low relative to household incomes next year, but higher mortgage rates and the rising cost of living will hold back home moves, according to research. The ratio of property prices to household incomes is likely to fall from 6.5 in 2022 to 5.5 by the end of 2027, the lowest since 2002, according to the property website Zoopla. This measure of housing affordability is forecast to fall further, to 5.3, by 2029. Continue",
+   "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T06:00:30+00:00",
+   "canon": "https://theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+   "id": "8827987fe8c5",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Tech companies reckon London\u2019s the perfect testing ground for \u2018driverless\u2019 cars. Tell that to my mate Pete | Christian Wolmar",
+   "summary": "His nerve-racking ride showed why automated taxis are being pulled from US freeways. Yet plans for the capital\u2019s labyrinthine streets are still forging ahead Over the past 20 years, tens of billions of dollars have been spent on developing driverless cars. Despite this, autonomous vehicles, as they should be known, have just failed the very basic test of being able to drive on motorways without human intervention. Waymo, the Google subsidiary that is the market leader in the US with more than 4,000 vehicles in 15 cities , has just announced it is suspending its autonomous vehicles from freeway",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T06:00:30+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+   "id": "0c1f4292003e",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "\u2018We can\u2019t be at the bottom indefinitely\u2019: Can Britain\u2019s most maligned service station be turned around? \u2013 podcast",
+   "summary": "In 2022 and 2023, Hartshead Moor East, near Leeds, was voted the worst in Great Britain. Ever since, staff have been on a mission to redeem its reputation By Imogen West Knights. Read by Nikki Patel The crime issue of the Long Read magazine is out now. Click here to order Read the text version here Support the Guardian today: theguardian.com/longreadpod Continue reading...",
+   "url": "https://www.theguardian.com/news/audio/2026/nov/30/we-cant-be-at-the-bottom-indefinitely-can-britains-most-maligned-service-station-be-turned-around-podcast",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T05:00:28+00:00",
+   "canon": "https://theguardian.com/news/audio/2026/nov/30/we-cant-be-at-the-bottom-indefinitely-can-britains-most-maligned-service-station-be-turned-around-podcast",
+   "id": "1083331dcb82",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "British Gas told me I must pay \u00a3920 a month bill",
+   "summary": "My husband died and I\u2019m trying to cope, but the account shows I use seven times more than the average My husband was killed in a car accident in July last year, leaving me with three teenage children. I\u2019m trying to deal with the things he previously did. I\u2019ve been coping until now, but British Gas has almost broken me. I switched my dual-fuel account to it in September 2025, and my monthly payments dropped from \u00a3410 a month with my previous supplier, to \u00a3271. I was quite pleased with myself. Continue reading...",
+   "url": "https://www.theguardian.com/money/2026/nov/30/british-gas-told-me-i-must-pay-920-a-month-bill",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T07:00:31+00:00",
+   "canon": "https://theguardian.com/money/2026/nov/30/british-gas-told-me-i-must-pay-920-a-month-bill",
+   "id": "de647fbd224c",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "\u2018Row over \u00a31,635 removals fee left me living out of a suitcase\u2019",
+   "summary": "A woman is facing winter with only summer clothes and unable to access her lifetime\u2019s possessions amid a dispute with a removals firm A 71-year-old woman is facing winter with only a suitcase of summer clothes and unable to access her life\u2019s possessions \u2013 including academic diplomas, clothes and furniture \u2013 after a dispute with a removals company over a bill that is almost twice what she was initially quoted. Kate Martin* had arranged to move to Paris from Norwich during the summer to study and write there for a few years, but says she has been forced to return to England and live with a frien",
+   "url": "https://www.theguardian.com/money/2026/nov/30/row-over-1635-removals-fee-left-me-living-out-of-a-suitcase",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T06:00:31+00:00",
+   "canon": "https://theguardian.com/money/2026/nov/30/row-over-1635-removals-fee-left-me-living-out-of-a-suitcase",
+   "id": "f209669ddb22",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-11-30T06:43:14+00:00",
+   "canon": "https://cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "id": "4f44342e72d0",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+   "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+   "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T05:01:00+00:00",
+   "canon": "https://marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+   "id": "1d7c590f49a2",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+   "summary": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+   "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T07:09:58+00:00",
+   "canon": "https://ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+   "id": "dc0a7bd5217c",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Copenhagen Infrastructure Partners bets on big Mexican solar and battery projects",
+   "summary": "Country\u2019s most significant private greenfield renewables projects in years as investors look to \u2018middle economies\u2019",
+   "url": "https://www.ft.com/content/e018636b-aea9-407d-a6d3-1c5fbd2e8791?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T07:00:06+00:00",
+   "canon": "https://ft.com/content/e018636b-aea9-407d-a6d3-1c5fbd2e8791?syn-25a6b1a6=1",
+   "id": "7abc550f9b02",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Whatever happened to the Japan repatriation trade?",
+   "summary": "Still not happening",
+   "url": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T06:30:06+00:00",
+   "canon": "https://ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
+   "id": "9b09eaca9cb6",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "FTAV\u2019s further reading",
+   "summary": "Forbes\u2019 Dirty 30; a map of the US economy; AI mispricings; China\u2019s Schr\u00f6dinger surplus; and Calvin and Hobbes",
+   "url": "https://www.ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T06:30:06+00:00",
+   "canon": "https://ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
+   "id": "92d8b62947d7",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "What Spain\u2019s lurch to the right means for the EU",
+   "summary": "Also in the newsletter: Europe\u2019s opportunity on agentic AI",
+   "url": "https://www.ft.com/content/cd55274b-1ce7-43b0-8c0d-57e262322f4b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T06:00:08+00:00",
+   "canon": "https://ft.com/content/cd55274b-1ce7-43b0-8c0d-57e262322f4b?syn-25a6b1a6=1",
+   "id": "07a22e3411d1",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
+   "summary": "One of the biggest industry players resists \u2018disproportionate costs\u2019 despite being vocal on climate change",
+   "url": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:26+00:00",
+   "canon": "https://ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
+   "id": "9acc87fa47fd",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Nearly half of BoE policymakers to leave within a week next year",
+   "summary": "Alan Taylor will not seek a second term, central bank says, meaning four of its nine members will change in 2027",
+   "url": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:26+00:00",
+   "canon": "https://ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
+   "id": "895705fe56b7",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Private equity industry \u2018grew too fast\u2019 on low rates, says GTCR\u2019s Roche",
+   "summary": "Chief of Chicago firm says buyout opportunities have returned as deal prices fall",
+   "url": "https://www.ft.com/content/eda79566-017a-479b-aef5-e9c60104d05e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:26+00:00",
+   "canon": "https://ft.com/content/eda79566-017a-479b-aef5-e9c60104d05e?syn-25a6b1a6=1",
+   "id": "5db72bde7117",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "UK\u2019s Ministry of Defence agrees \u00a3500mn private capital deal with Bridgepoint",
+   "summary": "Partnership to invest in British military, security and dual-use businesses",
+   "url": "https://www.ft.com/content/3c3a81b9-26a7-4e47-9ada-6cf9ef40fae3?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:26+00:00",
+   "canon": "https://ft.com/content/3c3a81b9-26a7-4e47-9ada-6cf9ef40fae3?syn-25a6b1a6=1",
+   "id": "3649a3f868aa",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Saudi Arabia at war",
+   "summary": "Strikes by Yemen\u2019s Houthis have shaken Mohammed bin Salman\u2019s plans",
+   "url": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:18+00:00",
+   "canon": "https://ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1",
+   "id": "421b16f95395",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "European petrol prices near Iran war lows as refineries crank up production",
+   "summary": "Refiners are now well stocked with crude, while overall margins remain attractive",
+   "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:18+00:00",
+   "canon": "https://ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
+   "id": "b779ac384683",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "DR Congo welcomes tougher US line on Rwanda as fighting rages",
+   "summary": "Foreign minister says Washington is finally holding Paul Kagame to account for \u2018predatory policies\u2019 in her country",
+   "url": "https://www.ft.com/content/1d4e89d2-f092-4881-a5a9-f1e3a58c6a9b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:17+00:00",
+   "canon": "https://ft.com/content/1d4e89d2-f092-4881-a5a9-f1e3a58c6a9b?syn-25a6b1a6=1",
+   "id": "d193687b4456",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Female founders lose out as AI gold rush \u2018sucks life\u2019 out of UK fundraising market",
+   "summary": "Big tech fundraisings have made it harder to get investors\u2019 attention, says Invest in Women Taskforce co-chair",
+   "url": "https://www.ft.com/content/11b4e35f-fae8-456a-a157-9c0e3056cf36?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:17+00:00",
+   "canon": "https://ft.com/content/11b4e35f-fae8-456a-a157-9c0e3056cf36?syn-25a6b1a6=1",
+   "id": "cd18b34ba12b",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "China widens lead in clinical trials as west falls behind",
+   "summary": "European drugmakers warn that the continent risks losing out on medical innovation",
+   "url": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:17+00:00",
+   "canon": "https://ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab?syn-25a6b1a6=1",
+   "id": "b257955f545d",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "America\u2019s retirees are more vulnerable than they might think",
+   "summary": "People are more dependent on equity wealth than ever at a time when big market downturns could derail pension expectations",
+   "url": "https://www.ft.com/content/efac7d69-5804-409b-9ab7-a5eaefbfebca?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:17+00:00",
+   "canon": "https://ft.com/content/efac7d69-5804-409b-9ab7-a5eaefbfebca?syn-25a6b1a6=1",
+   "id": "7654faf618bd",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Time for Warsh to be himself",
+   "summary": "And end the Fed\u2019s habit of favouring Wall Street over Main Street",
+   "url": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:17+00:00",
+   "canon": "https://ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
+   "id": "b6c3307b60bc",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Gold industry calls for crackdown on $90bn illicit trade",
+   "summary": "Letter complains of money laundering, sanctions evasion, financing of conflicts and fraud",
+   "url": "https://www.ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:17+00:00",
+   "canon": "https://ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0?syn-25a6b1a6=1",
+   "id": "0cdd34d1b84a",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Obsessed with: gl\u00f8gg, Copenhagen\u2019s warming winter brew",
+   "summary": "From a secret 1950s recipe to a white-wine creation fit for a Snow Queen, Denmark\u2019s comforting Christmas drink is served in many guises across the capital",
+   "url": "https://www.ft.com/content/676919b3-8640-4d95-a0fb-127402f4f504",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:09+00:00",
+   "canon": "https://ft.com/content/676919b3-8640-4d95-a0fb-127402f4f504",
+   "id": "a5c028db7075",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Simmons & Simmons plans China expansion with Shanghai licence bid",
+   "summary": "Joint operation office application by UK \u2018silver circle\u2019 law firm follows exodus of US rivals",
+   "url": "https://www.ft.com/content/d2c73ae0-9bdc-45d9-b1b8-66ac1995ccba?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:08+00:00",
+   "canon": "https://ft.com/content/d2c73ae0-9bdc-45d9-b1b8-66ac1995ccba?syn-25a6b1a6=1",
+   "id": "42cb3f84fb38",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "How Brisbane became the buzziest city in Oz",
+   "summary": "Australia\u2019s \u2018big country town\u2019 is cool, creative and thriving",
+   "url": "https://www.ft.com/content/74b9c336-dd21-4057-be64-7f0f4ae16245",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:08+00:00",
+   "canon": "https://ft.com/content/74b9c336-dd21-4057-be64-7f0f4ae16245",
+   "id": "672c9973784a",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "Energy sector confronts $675bn bill for \u2018just in case\u2019 system to reduce disruption",
+   "summary": "Investment in pipelines, emergency reserves and shipping fleets needed to guard against disruption",
+   "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:08+00:00",
+   "canon": "https://ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+   "id": "d3ca408c3f69",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "\u2018We drilled all the easy wells\u2019: Is America\u2019s fracking boom over?",
+   "summary": "Oil groups cut investment as Permian Basin output expected to peak in 2033",
+   "url": "https://www.ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:08+00:00",
+   "canon": "https://ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353?syn-25a6b1a6=1",
+   "id": "51d3e34f0456",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "NHS to use AI to identify patients for clinical drug trials in London initiative",
+   "summary": "Tie-up between OneLondon and US start-up Reflection aimed at speeding up recruitment of candidates",
+   "url": "https://www.ft.com/content/39bb51eb-cd14-4ef4-acb8-4799319ab5a2?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:08+00:00",
+   "canon": "https://ft.com/content/39bb51eb-cd14-4ef4-acb8-4799319ab5a2?syn-25a6b1a6=1",
+   "id": "c0c9d7ab6802",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "The political tide turns in Spain",
+   "summary": "Conservative People\u2019s Party and populist Vox set to begin coalition talks that will oust leftwing prime minister",
+   "url": "https://www.ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T05:00:00+00:00",
+   "canon": "https://ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f?syn-25a6b1a6=1",
+   "id": "ee9a188f2228",
+   "first_seen": "2026-11-30T07:20:06.593278+00:00"
   }
  ],
- "updated": "2026-11-29T22:55:14.502085+00:00"
+ "updated": "2026-11-30T07:20:06.593278+00:00"
 }
