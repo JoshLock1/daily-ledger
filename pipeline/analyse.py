@@ -9,6 +9,7 @@ Anti-fabrication design:
 import json
 import os
 import re
+import time
 import urllib.request
 from datetime import datetime
 
@@ -105,11 +106,23 @@ def call_claude(prompt, api_key=None, max_tokens=16000, timeout=600):
         "messages": [{"role": "user", "content": prompt + "\n\nSubmit the finished briefing by calling the publish_briefing tool exactly once. Do not reply with plain text."}]}).encode()
     req = urllib.request.Request(API_URL, data=body, headers={
         "x-api-key": api_key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            data = json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Claude API error {e.code}: {e.read().decode()[:500]}")
+    data = None
+    for attempt in range(4):  # retry temporary problems (rate limit, overloaded, server errors, timeouts)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            body = e.read().decode()[:500]
+            if e.code in (408, 429, 500, 502, 503, 529) and attempt < 3:
+                time.sleep(20 * (attempt + 1))
+                continue
+            raise RuntimeError(f"Claude API error {e.code}: {body}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt < 3:
+                time.sleep(20 * (attempt + 1))
+                continue
+            raise RuntimeError(f"Claude API unreachable: {e}")
     if data.get("stop_reason") == "max_tokens":
         raise RuntimeError("Claude's answer was cut off (max_tokens); reduce evidence or raise max_tokens")
     for blk in data["content"]:
