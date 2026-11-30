@@ -2124,17 +2124,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Boris Vuj\u010di\u0107: Risks and resilience in the euro area financial system",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-16T08:30:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-   "id": "99bd3c5dd693",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Major Economic Indicators Latest Numbers",
    "summary": "Consumer Price Index (CPI): +0.4% in Oct 2026 News Release Historical Data Unemployment Rate: 4.1% in Oct 2026 News Release Historical Data Payroll Employment: +165,000(p) in Oct 2026 News Release Historical Data Average Hourly Earnings: +$0.14(p) in Oct 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +3.6% in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U",
    "url": "https://www.bls.gov/bls/",
@@ -8062,7 +8051,40 @@
    "canon": "https://ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f?syn-25a6b1a6=1",
    "id": "ee9a188f2228",
    "first_seen": "2026-11-30T07:20:06.593278+00:00"
+  },
+  {
+   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+   "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T06:07:45+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+   "id": "dec2a6ec8886",
+   "first_seen": "2026-11-30T08:32:22.964427+00:00"
+  },
+  {
+   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+   "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+   "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-11-30T00:20:52+00:00",
+   "canon": "https://bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+   "id": "c92c35d792d5",
+   "first_seen": "2026-11-30T08:32:22.964427+00:00"
+  },
+  {
+   "title": "Stock markets head for worst month since March after tech stock wobble \u2013 business live",
+   "summary": "Rolling coverage of the latest economic and financial news Troubled UK housebuilder Vistry has announced a shareholder cash call as it struggles with weak trading conditions, sending its shares tumbling. Vistry Group , which builds affordable homes, intends to raise \u00a3500m of new equity capital in the first quarter of 2027, to cut its debts and fund its operations. There is significant structural demand for new affordable homes in the UK. The strengthened balance sheet will ensure that Vistry has the platform, resilience and operational flexibility it needs to move forward with confidence and t",
+   "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T08:09:24+00:00",
+   "canon": "https://theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+   "id": "e6cb4faaf8ec",
+   "first_seen": "2026-11-30T08:32:22.964427+00:00"
   }
  ],
- "updated": "2026-11-30T07:20:06.593278+00:00"
+ "updated": "2026-11-30T08:32:22.964427+00:00"
 }
