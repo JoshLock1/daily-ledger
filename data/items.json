@@ -1189,39 +1189,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding",
-   "summary": "Berkshire Hathaway added to several stock positions in the third quarter while trimming others, including Bank of America.",
-   "url": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-16T23:01:19+00:00",
-   "canon": "https://cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html",
-   "id": "1a0a5c7d58d9",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "JPMorgan Chase says temporary software bug is affecting consumer banking",
-   "summary": "CNBC's Eamon Javers reported there was no indication of bad actors involved and likewise no indication that a bug was impacting multiple banks at the same time.",
-   "url": "https://www.cnbc.com/2026/11/16/jpmorgan-chase-technical-issue.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-16T22:14:47+00:00",
-   "canon": "https://cnbc.com/2026/11/16/jpmorgan-chase-technical-issue.html",
-   "id": "c0ebca4a8cac",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "U.S. crude oil declines to $85 a barrel on recovering Middle East exports",
-   "summary": "Oil prices are falling as forecasts project a surplus in oil in the fourth quarter",
-   "url": "https://www.cnbc.com/2026/11/16/us-crude-oil-declines-to-87-a-barrel-on-recovering-middle-east-exports.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-16T22:19:02+00:00",
-   "canon": "https://cnbc.com/2026/11/16/us-crude-oil-declines-to-87-a-barrel-on-recovering-middle-east-exports.html",
-   "id": "a7f008eb7160",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Micron boosted CEO Sanjay Mehrotra\u2019s security budget by 2,000%, new filing shows",
    "summary": "Steeply higher security expenses of $764,748 for Mehrotra were part of a $39.7 million total compensation package in the latest fiscal year.",
    "url": "https://www.marketwatch.com/story/micron-boosted-ceo-sanjay-mehrotras-security-budget-by-2-000-new-filing-shows-d6202acc?mod=mw_rss_topstories",
@@ -9019,7 +8986,40 @@
    "canon": "https://ft.com/content/6294f840-f46d-4653-9f9e-c549f841022d?syn-25a6b1a6=1",
    "id": "06ce846461a7",
    "first_seen": "2026-11-30T22:00:01.352147+00:00"
+  },
+  {
+   "title": "Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects",
+   "summary": "Officer heading investigation says his 135-strong team is determined to secure \u2018successful prosecutions\u2019 The criminal inquiry into the Post Office Horizon IT scandal is focusing on 15 suspects, a dozen of whom have been interviewed at least once under caution, according to the officer in charge. Commander Stephen Clayman, who is leading Operation Olympos, said a team of 135 investigators was undertaking \u201cextensive and meticulous\u201d work to prepare files for submission to the Crown Prosecution Service. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T22:00:05+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+   "id": "06d7a0bc8156",
+   "first_seen": "2026-11-30T23:14:56.770373+00:00"
+  },
+  {
+   "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+   "summary": "Government warns of \u2018elevated risks\u2019 and says all companies doing business in China \u2018should be concerned\u2019 The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign compan",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T21:23:57+00:00",
+   "canon": "https://theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+   "id": "47c01aae83a6",
+   "first_seen": "2026-11-30T23:14:56.770373+00:00"
+  },
+  {
+   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+   "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers \u2014 it has never fallen for the month in three straight years.",
+   "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T22:29:00+00:00",
+   "canon": "https://marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+   "id": "94a22fea9fca",
+   "first_seen": "2026-11-30T23:14:56.770373+00:00"
   }
  ],
- "updated": "2026-11-30T22:00:01.352147+00:00"
+ "updated": "2026-11-30T23:14:56.770373+00:00"
 }
