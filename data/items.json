@@ -1233,17 +1233,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "How Nvidia turmoil and a Democratic Congress could reshape the AI trade, according to ETF experts",
-   "summary": "ETF experts say Nvidia\u2019s leadership turmoil and Democratic control of Congress could shift AI demand to the benefit of other Big Tech stocks, rival chipmakers.",
-   "url": "https://www.cnbc.com/2026/11/14/nvidia-ai-trade-data-centers-congress.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-16T12:13:23+00:00",
-   "canon": "https://cnbc.com/2026/11/14/nvidia-ai-trade-data-centers-congress.html",
-   "id": "d88110ec6afa",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Eric Trump-backed robot soldier startup can't pay staff after founder borrowed $4.6 million from company to buy home",
    "summary": "Eric Trump-backed robot startup Foundation Future Industries has run low on cash and missed payroll, as CEO Sankaet Pathak faces scrutiny over a $4.6 million company loan.",
    "url": "https://www.cnbc.com/2026/11/14/foundation-payroll-ceo-loan.html",
@@ -1252,17 +1241,6 @@
    "published": "2026-11-16T17:14:13+00:00",
    "canon": "https://cnbc.com/2026/11/14/foundation-payroll-ceo-loan.html",
    "id": "4bcc9df5517e",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Lutnick faces questions over Nvidia spy scandal. His sons' firm has ties to the chipmaker",
-   "summary": "Jensen Huang\u2019s resignation as Nvidia CEO has brought renewed scrutiny to Commerce Secretary Howard Lutnick and his family's financial ties to the chipmaker.",
-   "url": "https://www.cnbc.com/2026/11/13/howard-lutnick-nvidia-jensen-huang-china-cantor-fitzgerald.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-16T12:14:46+00:00",
-   "canon": "https://cnbc.com/2026/11/13/howard-lutnick-nvidia-jensen-huang-china-cantor-fitzgerald.html",
-   "id": "71b44f734347",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -8227,7 +8205,95 @@
    "canon": "https://ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
    "id": "1841e8b493f1",
    "first_seen": "2026-11-30T11:18:59.505863+00:00"
+  },
+  {
+   "title": "\u2018Almost impossible to escape\u2019: how Amazon won millions of customers \u2013 then ensnared them",
+   "summary": "\u2018Earth\u2019s most customer-centric company\u2019 faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon . Thanks to the online shopping giant, his home goods business had transformed from a garage experiment into a multimillion-dollar venture selling mattress toppers and pads out of a warehouse in his hometown of Evansville, Indiana . Continue reading...",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-11-30T12:00:53+00:00",
+   "canon": "https://theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+   "id": "d0ec6cb04032",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+   "summary": "Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday\u2019s jobs report lands ahead of the Fed\u2019s December decision. Plus, why holiday shoppers shouldn\u2019t count on a 10% credit-card interest rate.",
+   "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T12:26:00+00:00",
+   "canon": "https://marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+   "id": "c501c345e32d",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
+   "summary": "The founding partner and chief executive of the Situational Awareness AI hedge fund predicts superhuman AI researchers by end 2027 and full-on superintelligence by 2028. Investors are in danger of underestimating the growth in AI, rather than its opposite.",
+   "url": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T12:09:00+00:00",
+   "canon": "https://marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
+   "id": "27553400fbf0",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "The next phase of the bull market is about to begin. Here\u2019s what to buy, according to Morgan Stanley\u2019s Mike Wilson.",
+   "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
+   "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-11-30T11:51:00+00:00",
+   "canon": "https://marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+   "id": "2bcc6e26e794",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "UK arm of Iran\u2019s Bank Sepah collapses after being hit by sanctions",
+   "summary": "Tehran-owned lender serves Iranian armed forces as well as the wider public",
+   "url": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T12:14:14+00:00",
+   "canon": "https://ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
+   "id": "2aee2db8f725",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "Ukraine funds war-risk cover as insurers\u2019 appetite \u2018dries up\u2019",
+   "summary": "Kyiv to put almost $700mn into first-layer damage pot to remove \u2018uninsurable\u2019 tag from country",
+   "url": "https://www.ft.com/content/01ede88a-966f-4f24-8504-8de8f7e30cb6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T11:28:10+00:00",
+   "canon": "https://ft.com/content/01ede88a-966f-4f24-8504-8de8f7e30cb6?syn-25a6b1a6=1",
+   "id": "6bd4f9b3165e",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "Texas \u2018blue wave\u2019 threatens Musk\u2019s SpaceX expansion",
+   "summary": "After a Democratic victory, the permits and incentives enjoyed by the billionaire\u2019s companies are under new scrutiny",
+   "url": "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T11:00:04+00:00",
+   "canon": "https://ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55?syn-25a6b1a6=1",
+   "id": "afb47e80e28d",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
+  },
+  {
+   "title": "Nvidia\u2019s Huang heads to Washington facing tough questions",
+   "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company\u2019s advanced AI chips",
+   "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-11-30T11:00:04+00:00",
+   "canon": "https://ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+   "id": "be1ff4884993",
+   "first_seen": "2026-11-30T12:48:57.819506+00:00"
   }
  ],
- "updated": "2026-11-30T11:18:59.505863+00:00"
+ "updated": "2026-11-30T12:48:57.819506+00:00"
 }
