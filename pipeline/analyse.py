@@ -94,7 +94,7 @@ def build_prompt(clusters, markets, now, prev_concepts, manual_calendar, is_mond
     )
 
 
-def call_claude(prompt, api_key=None, max_tokens=16000, timeout=600):
+def call_claude(prompt, api_key=None, max_tokens=16000, timeout=420):
     """Asks for a tool call so the API returns already-parsed JSON (no stray-quote errors); falls back to text."""
     api_key = api_key or os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
@@ -107,20 +107,20 @@ def call_claude(prompt, api_key=None, max_tokens=16000, timeout=600):
     req = urllib.request.Request(API_URL, data=body, headers={
         "x-api-key": api_key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     data = None
-    for attempt in range(4):  # retry temporary problems (rate limit, overloaded, server errors, timeouts)
+    for attempt in range(3):  # retry temporary problems (rate limit, overloaded, server errors, timeouts)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 data = json.loads(r.read())
             break
         except urllib.error.HTTPError as e:
             body = e.read().decode()[:500]
-            if e.code in (408, 429, 500, 502, 503, 529) and attempt < 3:
+            if e.code in (408, 429, 500, 502, 503, 529) and attempt < 2:
                 time.sleep(20 * (attempt + 1))
                 continue
             raise RuntimeError(f"Claude API error {e.code}: {body}")
         except (urllib.error.URLError, TimeoutError) as e:
-            if attempt < 3:
-                time.sleep(20 * (attempt + 1))
+            if attempt < 1:  # a timeout already cost minutes; retry once only
+                time.sleep(20)
                 continue
             raise RuntimeError(f"Claude API unreachable: {e}")
     if data.get("stop_reason") == "max_tokens":
