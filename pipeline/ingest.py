@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -90,7 +91,7 @@ def parse_feed(xml_bytes, source):
     return out
 
 
-def fetch(url, timeout=20, retries=2, ua=UA):
+def fetch(url, timeout=15, retries=1, ua=UA):
     last = None
     for i in range(retries + 1):
         try:
@@ -99,7 +100,7 @@ def fetch(url, timeout=20, retries=2, ua=UA):
                 return r.read()
         except Exception as e:  # noqa: BLE001 - we record and move on
             last = e
-            time.sleep(1.5 * (i + 1))
+            time.sleep(2)
     raise last
 
 
@@ -110,13 +111,19 @@ def ingest(sources, store_path, health_path, now=None, fetcher=fetch):
     seen_urls = {i["canon"] for i in items}
     health = {}
     new = 0
-    for src in sources:
+    def get(src):
         try:
-            parsed = parse_feed(fetcher(src["url"]), src)
-            health[src["name"]] = {"ok": True, "items": len(parsed), "checked": now.isoformat()}
+            return parse_feed(fetcher(src["url"]), src), None
         except Exception as e:  # noqa: BLE001
-            health[src["name"]] = {"ok": False, "error": f"{type(e).__name__}: {e}"[:200], "checked": now.isoformat()}
+            return None, e
+
+    with ThreadPoolExecutor(max_workers=8) as ex:  # feeds fetched in parallel: total time ~ one slow feed, not the sum
+        results = list(ex.map(get, sources))
+    for src, (parsed, err) in zip(sources, results):
+        if err is not None:
+            health[src["name"]] = {"ok": False, "error": f"{type(err).__name__}: {err}"[:200], "checked": now.isoformat()}
             continue
+        health[src["name"]] = {"ok": True, "items": len(parsed), "checked": now.isoformat()}
         for it in parsed:
             c = canon_url(it["url"])
             if c in seen_urls:
