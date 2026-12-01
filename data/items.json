@@ -1717,17 +1717,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Does Donald Trump care about the economy?",
-   "summary": "His economic advisers have gone missing after a bruising midterm defeat",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/17/does-donald-trump-care-about-the-economy",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-17T17:54:03+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/17/does-donald-trump-care-about-the-economy",
-   "id": "997590f01af0",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -10130,7 +10119,260 @@
    "canon": "https://bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
    "id": "478d3a10997b",
    "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
+   "summary": "Nikhil Rathi says financial sector could be at risk because public authorities and banks have delayed building proper defences The boss of the UK\u2019s financial regulator has likened the growing threat from cyber-attacks to 1939 when MPs, including Winston Churchill, told the government it must prepare faster for war. Nikhil Rathi, the chief executive of the Financial Conduct Authority, said he was concerned that public authorities and banks had delayed building sophisticated defensive walls against cyber-attacks, endangering the UK\u2019s financial sector. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T17:00:06+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
+   "id": "9afc5038f556",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+   "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips US politics \u2013 live updates Jensen Huang , the CEO of Nvidia , is appearing before two congressional committees on Tuesday in closed-door sessions where he is expected to say that he does not believe he gave confidential or sensitive information to the woman he had a relationship with who US intelligence believes acted as a spy for the Chinese government. The chief executive\u2019s visit to Washington DC comes after revelations that he had a romantic affair with Alice Huang, the alleged Chines",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T16:46:08+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "id": "15efcdc814e4",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Tell us: have you been struggling to buy or sell a UK home and for how long?",
+   "summary": "How has the flatlining property market affected you? What has held up transactions and what are your hopes for next year? The UK property market is stalling, with data from the Nationwide building society showing the annual rate of house price growth flatlining. Meanwhile the latest HMRC figures for October reveal an 8% year-on-year fall in the number of residential transactions as buyers struggle to secure purchases amid the rising cost of living and higher mortgage rates. Continue reading...",
+   "url": "https://www.theguardian.com/global/2026/dec/01/tell-us-have-you-been-struggling-to-buy-or-sell-a-uk-home-and-for-how-long",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T15:02:06+00:00",
+   "canon": "https://theguardian.com/global/2026/dec/01/tell-us-have-you-been-struggling-to-buy-or-sell-a-uk-home-and-for-how-long",
+   "id": "4a9f7bff8471",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Job openings rose in October to highest level in more than two years",
+   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-01T17:01:17+00:00",
+   "canon": "https://cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "id": "8e396a10b02f",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Anthropic\u2019s stock keeps rising \u2014 and this analyst says it\u2019s time to \u2018own the leader\u2019",
+   "summary": "There is increasing optimism on Wall Street about the prospects of the AI lab.",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T17:54:00+00:00",
+   "canon": "https://marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
+   "id": "9c3ee4692bce",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+   "summary": "These 15 stocks trade at less than half the S&P 500\u2019s forward price-to-sales valuation, and analysts are unanimously bullish.",
+   "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T16:39:00+00:00",
+   "canon": "https://marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+   "id": "394b1cb2f0ea",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Don\u2019t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+   "summary": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
+   "url": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T16:13:00+00:00",
+   "canon": "https://marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+   "id": "8de3d4698ed4",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Job openings hit 2\u00bd-year high. Is hiring also on the upswing?",
+   "summary": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.",
+   "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T15:45:00+00:00",
+   "canon": "https://marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+   "id": "5c05c4863e01",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+   "summary": "If Nvidia doesn\u2019t submit its 10-Q filing by Dec. 4, it could further fuel uncertainty, experts say",
+   "url": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T15:42:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+   "id": "f343e3135399",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Cerebras\u2019s stock soars toward best day ever following Nvidia partnership",
+   "summary": "Shares of the chip maker remain well below their IPO price.",
+   "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T15:24:00+00:00",
+   "canon": "https://marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+   "id": "a5d833418ee0",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+   "summary": "\u201cSince I didn\u2019t spend any real money on the flights, he said I should split the rest of the trip\u2019s costs with him 50/50.\u201d",
+   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T15:20:00+00:00",
+   "canon": "https://marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "id": "c70f4537bba7",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Nuclear threats are not deterring anyone anymore",
+   "summary": "Ukraine has shown that Putin\u2019s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory",
+   "url": "https://www.ft.com/content/65e7794b-f659-4455-92f2-cbb53e5982dd",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T17:37:50+00:00",
+   "canon": "https://ft.com/content/65e7794b-f659-4455-92f2-cbb53e5982dd",
+   "id": "209a7b858631",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "OpenAI\u2019s frontier models take \u2018major step\u2019 in cyber capability, UK watchdog says",
+   "summary": "GPT-6 Astra and GPT-6.2 Astra passed the hardest security challenge to date, highlighting the speed of progress",
+   "url": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T17:35:29+00:00",
+   "canon": "https://ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+   "id": "9d7d8c77e009",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Air India\u2019s owners to inject $3.5bn into ailing carrier",
+   "summary": "Tata Sons and Singapore Airlines to support turnaround effort under new chief executive",
+   "url": "https://www.ft.com/content/5f4fcf2c-36b6-48ac-9caf-b67271cc15f2?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T17:13:10+00:00",
+   "canon": "https://ft.com/content/5f4fcf2c-36b6-48ac-9caf-b67271cc15f2?syn-25a6b1a6=1",
+   "id": "2b041605c2ab",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "The Man Who Read Books \u2014 solace amid the rubble of Gaza",
+   "summary": "Rachid Benzine\u2019s novel poignantly evokes the consolation of stories in the words and pictures of a photographer and a local bookseller",
+   "url": "https://www.ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T17:00:04+00:00",
+   "canon": "https://ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa",
+   "id": "967e91a10514",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Jolts data points to tighter US labour market conditions",
+   "summary": "Number of lay-offs fell again in October, showing that businesses are less willing to lose workers",
+   "url": "https://www.ft.com/content/9b7897cd-2bd5-4cd2-97f9-c3757b64b84a",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T16:54:22+00:00",
+   "canon": "https://ft.com/content/9b7897cd-2bd5-4cd2-97f9-c3757b64b84a",
+   "id": "24d33266612f",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Streeting says UK military procurement relies too much on \u2018defence giants\u2019",
+   "summary": "Defence secretary\u2019s comments come a day after the MoD approved a \u00a32.2bn increase in funding for the troubled Ajax armoured vehicle programme",
+   "url": "https://www.ft.com/content/69d3423d-c26c-4805-8f5e-c15bdad1bbf6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T16:35:17+00:00",
+   "canon": "https://ft.com/content/69d3423d-c26c-4805-8f5e-c15bdad1bbf6?syn-25a6b1a6=1",
+   "id": "76b40965d22e",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "Democrats re-elect Chuck Schumer as US Senate leader",
+   "summary": "New York senator sees off challenge from party\u2019s progressive wing",
+   "url": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T16:27:30+00:00",
+   "canon": "https://ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
+   "id": "f178220c68ce",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "The Tories must remember that London doesn\u2019t always lean Labour",
+   "summary": "Boris Johnson\u2019s success as the capital\u2019s mayor holds valuable lessons for James Cleverly",
+   "url": "https://www.ft.com/content/6bc44e04-7418-48b3-9a69-8bbf65facb57",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T15:40:12+00:00",
+   "canon": "https://ft.com/content/6bc44e04-7418-48b3-9a69-8bbf65facb57",
+   "id": "11f42eeac569",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
+   "summary": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
+   "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T15:39:27+00:00",
+   "canon": "https://ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+   "id": "0a535a8cf1ab",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "UK summons Chinese ambassador over guards\u2019 apparent use of stun guns",
+   "summary": "Police forced to drop investigation into security officers seeming to brandish illegal weapons",
+   "url": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T15:09:09+00:00",
+   "canon": "https://ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
+   "id": "821745085cc9",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "\u2018Andy has gripped this now\u2019: how Burnham learnt to start worrying about AI",
+   "summary": "Prime minister\u2019s changes acknowledge the flaws in his initial approach",
+   "url": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T15:05:44+00:00",
+   "canon": "https://ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
+   "id": "8e11db4edc27",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "First Citizens Bank strikes it lucky in the post-Thanksgiving bargain hunt",
+   "summary": "Rescuing troubled banks has been a good bet for the US lender, whose shares have almost tripled in five years",
+   "url": "https://www.ft.com/content/aea3fc74-0e1c-4219-a29c-07ed79a07072?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T15:03:04+00:00",
+   "canon": "https://ft.com/content/aea3fc74-0e1c-4219-a29c-07ed79a07072?syn-25a6b1a6=1",
+   "id": "611ae55b8dff",
+   "first_seen": "2026-12-01T17:59:12.774355+00:00"
   }
  ],
- "updated": "2026-12-01T15:16:12.319914+00:00"
+ "updated": "2026-12-01T17:59:12.774355+00:00"
 }
