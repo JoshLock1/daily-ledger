@@ -1706,17 +1706,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Why startups still go public, eventually",
-   "summary": "Costly regulation is not a big deterrent to IPOs",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/17/why-startups-still-go-public-eventually",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-17T18:38:26+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/17/why-startups-still-go-public-eventually",
-   "id": "904d66a806ff",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -1923,17 +1912,6 @@
    "published": "2026-11-18T09:00:00+00:00",
    "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
    "id": "db2e9ca68d6d",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-17T18:30:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-   "id": "75783b6aec8f",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -10372,7 +10350,106 @@
    "canon": "https://ft.com/content/aea3fc74-0e1c-4219-a29c-07ed79a07072?syn-25a6b1a6=1",
    "id": "611ae55b8dff",
    "first_seen": "2026-12-01T17:59:12.774355+00:00"
+  },
+  {
+   "title": "EU reset deal to cut paperwork from five hours to two minutes, beef exporter tells MPs",
+   "summary": "Toby Ovens of Broughton Transport says it would also reduce cost of exporting by up to \u00a31.3m a year A British meat exporter has told MPs that Andy Burnham\u2019s EU reset deal will cut his paperwork from five hours to two minutes for every truck of beef he sends to France. Toby Ovens, managing director of Broughton Transport in Wiltshire, also said it would reduce the cost of exporting by up to \u00a31.3m a year, as he detailed the dividends he will earn from the reset on food exporting to the EU. Continue reading...",
+   "url": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T17:47:03+00:00",
+   "canon": "https://theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
+   "id": "d1140aaca60d",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "OpenAI frontier model cracks UK\u2019s most sophisticated cyber-test in five hours",
+   "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI\u2019s frontier model has cracked the most difficult cyber-challenge ever set by the UK\u2019s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward in AIs\u2019 capacity to mount sophisticated attacks, GPT-6.2 Astra solved the problem by coming up with original and experimental hacking tactics in a way never seen before in the government body\u2019s testing. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T18:07:21+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "id": "5bede9dfce86",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "It\u2019s time for Burnham to choose his poison at Thames Water | Nils Pratley",
+   "summary": "After 18 agonising months, the firm\u2019s creditors have made a \u00a310bn offer \u2013 now the PM must decide how to respond It has taken an unforgivable 18 months but \u2013 finally \u2013 Thames Water\u2019s creditors may have put their best offer, or something like it, on the table. That is not to say it\u2019s dazzling, but it has improved. Back in June last year, the 100-plus group of senior lenders were volunteering 20% haircuts on their debt , which grossly underestimated Thames\u2019s financial distress and the urgency of catchup spending. It was plain greedy, as stated here at the time . Continue reading...",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T18:15:51+00:00",
+   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water",
+   "id": "d46a4ba2f390",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "An opposition that prefers Elon Musk to the BBC has lost touch with the real Britain | Rafael Behr",
+   "summary": "It is refreshing to hear Andy Burnham make the case for the licence fee, and grim that the Tories outsource their judgment to X Even an attentive consumer of UK politics could be forgiven for failing to identify the shadow secretary of state for culture, media and sport. I pay attention to this stuff for a living and would have struggled to match that job title with the name Rebecca Paul before last week. My attention was snagged by a comment Paul made in a magazine interview . \u201cI\u2019m on X quite a lot, and I actually find it\u2019s quite a good way to get a feel for what the national conversation is,",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/01/bbc-elon-musk-x-reform-conservatives-labour-andy-burnham-tv-licence",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T17:21:55+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/01/bbc-elon-musk-x-reform-conservatives-labour-andy-burnham-tv-licence",
+   "id": "63742afe90f0",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-01T19:57:38+00:00",
+   "canon": "https://cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "id": "1cb2b360e00f",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "Launch of \u2018GTA 6\u2019 was so big it kept people from going to the gym",
+   "summary": "Shares of Take-Two Interactive, the parent company of \u2018Grand Theft Auto VI\u2019 maker Rockstar Games, just put up their best month since 2011.",
+   "url": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T19:13:00+00:00",
+   "canon": "https://marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
+   "id": "671ec00584c0",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "What it\u2019s like to study abroad \u2014 40 years after graduating from college",
+   "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
+   "url": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T18:22:00+00:00",
+   "canon": "https://marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+   "id": "e81b12b1b390",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
+   "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
+   "url": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T19:28:34+00:00",
+   "canon": "https://ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
+   "id": "9291f419eff8",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "US borrowing costs rise to highest level in two weeks",
+   "summary": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points",
+   "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T18:41:37+00:00",
+   "canon": "https://ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
+   "id": "522152fdc7dd",
+   "first_seen": "2026-12-01T20:00:32.574190+00:00"
   }
  ],
- "updated": "2026-12-01T17:59:12.774355+00:00"
+ "updated": "2026-12-01T20:00:32.574190+00:00"
 }
