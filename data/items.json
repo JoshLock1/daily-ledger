@@ -947,17 +947,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "St. Louis Fed's Musalem says four more rate hikes may be needed in coming months",
-   "summary": "The forecast represents one of the most hawkish views among policymakers.",
-   "url": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-17T13:40:54+00:00",
-   "canon": "https://cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html",
-   "id": "d9c770845f37",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
    "summary": "Kevin Warsh sees AI at a turning point. He faces tough questions on jobs and interest rates.",
    "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
@@ -1835,17 +1824,6 @@
    "published": "2026-11-18T18:35:00+00:00",
    "canon": "https://federalreserve.gov/newsevents/speech/barr20261118a.htm",
    "id": "5581138cf9e2",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
-   "summary": "Speech At \u201cNavigating the Future of Banking and Payments,\u201d The Clearing House Annual Conference 2026, New York, New York",
-   "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
-   "source": "Federal Reserve Speeches",
-   "tier": "primary",
-   "published": "2026-11-17T14:10:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/speech/waller20261117a.htm",
-   "id": "f85f4e6cbda0",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -9756,7 +9734,403 @@
    "canon": "https://ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
    "id": "9de1751abfec",
    "first_seen": "2026-12-01T12:16:34.042510+00:00"
+  },
+  {
+   "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+   "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-01T15:03:24+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "id": "386194eab0fc",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-01T13:54:09+00:00",
+   "canon": "https://bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "id": "dd0b705cfea4",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-01T15:11:53+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "id": "04ff08d64e23",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "What in the World",
+   "summary": "And the impact clothing dupes have on their original creators",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-01T14:30:00+00:00",
+   "canon": "https://bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
+   "id": "3ee4b8fc711d",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Ford to end German car production after nearly a century",
+   "summary": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition Business live \u2013 latest updates Ford is to end a 100-year history of producing cars in Germany with the closure of its Cologne plant which had produced the Ford Fiesta. The US carmaker had cut back production last year, citing weak demand for the electric Capri and the Ford Explorer SUV, but announced on Tuesday it was closing the Cologne Niehl plant altogether in mid-2028, with the loss of 2,300 jobs. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T12:52:57+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+   "id": "644fc616b4fc",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "California\u2019s consumer czar Rohit Chopra is coming for the chatbots",
+   "summary": "Former CFPB chief discusses his new role as the state\u2019s top consumer regulator, oversight of AI and why consumers feel powerless against corporations Rohit Chopra knows a thing or two about fighting for consumers. As the former head of the Consumer Financial Protection Bureau (CFPB), leading the agency before it was gutted by the Trump administration, he gained a reputation as a staunch regulator of big bankers and other lenders. Now, Chopra has once again become one of the most powerful consumer regulators in the country. As the head of California\u2019s new Business and Consumer Services Agency ,",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T11:00:51+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+   "id": "2249e41e1569",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "summary": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+   "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-01T13:03:57+00:00",
+   "canon": "https://cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "id": "f7472d3fa80a",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Trump reportedly wants a U.S. stake in Nvidia. Here\u2019s how past bets have paid off.",
+   "summary": "The Trump administration has taken stakes in U.S. companies like Intel and MP Materials viewed as critical to U.S. technological dominance.",
+   "url": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T15:10:00+00:00",
+   "canon": "https://marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+   "id": "6290fdd975d3",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Bloom Energy\u2019s stock is surging as investors cheer a possible SpaceX deal",
+   "summary": "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.",
+   "url": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T15:06:00+00:00",
+   "canon": "https://marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+   "id": "4e6496bf814a",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "How I\u2019m saving $1,300 on my health insurance next year",
+   "summary": "Doing your homework during open enrollment can help you get some of your paycheck back each month. Plus, savvy ways to use your FSA.",
+   "url": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T14:52:00+00:00",
+   "canon": "https://marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
+   "id": "470061751d73",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Jensen Huang tells lawmakers Nvidia didn\u2019t believe its restricted chips would go to China",
+   "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn\u2019t warn him about a suspected Chinese spy.",
+   "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T14:49:00+00:00",
+   "canon": "https://marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+   "id": "b2f058dcebd3",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Expensive artificial-intelligence stocks alone won\u2019t pop this market bubble \u2014 history shows what actually triggers a bust",
+   "summary": "The AI revolution may be developing slightly faster than some of its historical precedents but in general, it\u2019s tracking most other new technologies in terms of a development cycle, say Deutsche Bank\u2019s analysts.",
+   "url": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T13:54:00+00:00",
+   "canon": "https://marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
+   "id": "64740a5bf031",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+   "summary": "Longtime investor Felix Zulauf sees a big melt-up for stocks coming , before a bigger crash. A slowdown in AI earnings is part of this.",
+   "url": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T13:47:00+00:00",
+   "canon": "https://marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
+   "id": "bad6cf37aa1a",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Why the housing slump hasn\u2019t broken the U.S. economy: the stock market has replaced the American dream",
+   "summary": "If there\u2019s been one reliable rule since the 1960s, it\u2019s that the broader U.S. economy cannot escape a sharp downturn in the housing market.",
+   "url": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T13:16:00+00:00",
+   "canon": "https://marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
+   "id": "d742921a3cb9",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "The hidden costs of politicians\u2019 obsession with net migration",
+   "summary": "A numerical target is a blunt tool that doesn\u2019t explore whether migration is actually working for UK employers or communities.",
+   "url": "https://theconversation.com/the-hidden-costs-of-politicians-obsession-with-net-migration-297891",
+   "source": "The Conversation Economy",
+   "tier": "analysis",
+   "published": "2026-12-01T13:41:05+00:00",
+   "canon": "https://theconversation.com/the-hidden-costs-of-politicians-obsession-with-net-migration-297891",
+   "id": "295f93f560b0",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+   "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+   "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:52:47+00:00",
+   "canon": "https://ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+   "id": "e9fba16fd7d1",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "French far left strikes deal with Greens",
+   "summary": "Agreement is a sign of growing momentum behind Jean-Luc M\u00e9lenchon\u2019s La France Insoumise as his far-right rival leads polls for 2027 election",
+   "url": "https://www.ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:41:08+00:00",
+   "canon": "https://ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1",
+   "id": "d24abbfcec89",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Spain\u2019s next PM vows to leave behind \u2018dark years\u2019 of S\u00e1nchez",
+   "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o pledges to curb immigration as he prepares to take power with the support of the far right",
+   "url": "https://www.ft.com/content/6a749eb1-3abe-4aeb-91ea-098fa0120eae?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:40:49+00:00",
+   "canon": "https://ft.com/content/6a749eb1-3abe-4aeb-91ea-098fa0120eae?syn-25a6b1a6=1",
+   "id": "9ab44e4977b9",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Eisenkot moves closer to forming government after coalition deals",
+   "summary": "Yashar party leader aims to \u2018move quickly to present a government to Knesset for its approval\u2019",
+   "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:33:17+00:00",
+   "canon": "https://ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+   "id": "ea646b3959c3",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Ex-wife of Russian oligarch \u2018came to claim\u2019, says lawyer in Britain\u2019s biggest divorce battle",
+   "summary": "Natalia Potanina is demanding a \u00a32.2bn share of her former husband\u2019s assets with a \u00a3600mn fallback if rejected by the judge",
+   "url": "https://www.ft.com/content/1a9133b5-39e4-44fc-a45a-6c6992003e66?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:30:24+00:00",
+   "canon": "https://ft.com/content/1a9133b5-39e4-44fc-a45a-6c6992003e66?syn-25a6b1a6=1",
+   "id": "2c59b487f81c",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "UN finds evidence of Israeli war crimes in Lebanon",
+   "summary": "Israel dismisses results of inquiry that finds lethal drone strikes deliberately targeted Red Cross paramedics and ambulances",
+   "url": "https://www.ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:17:29+00:00",
+   "canon": "https://ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1",
+   "id": "fd57007b9ce9",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Modi wins vote to expand India\u2019s parliament as opposition cries foul",
+   "summary": "Contentious plan to redraw constituency boundaries sparks fears of gerrymandering",
+   "url": "https://www.ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:15:55+00:00",
+   "canon": "https://ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f?syn-25a6b1a6=1",
+   "id": "e3f0bb5f0314",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Huang to be grilled by Congress over affair with suspected spy",
+   "summary": "Also in today\u2019s newsletter, is America\u2019s fracking boom over?",
+   "url": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T14:00:02+00:00",
+   "canon": "https://ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+   "id": "21cebad1c96c",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Russian attack hits UK ambassador\u2019s residence in Kyiv",
+   "summary": "Andy Burnham condemns \u2018reckless\u2019 attack and says it shows \u2018complete disregard for peace\u2019",
+   "url": "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T13:52:45+00:00",
+   "canon": "https://ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1",
+   "id": "05008f6ee2a1",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "The very thin promise of Heal",
+   "summary": "You\u2019d need a hard heart to be unmoved by the Princess of Wales\u2019s cancer film. But was it really a documentary \u2014 or a faultless performance?",
+   "url": "https://www.ft.com/content/c06c7c5f-884e-45db-a723-be63adacee34?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T13:23:13+00:00",
+   "canon": "https://ft.com/content/c06c7c5f-884e-45db-a723-be63adacee34?syn-25a6b1a6=1",
+   "id": "897478902f5c",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Tories pause candidate selection after Badenoch\u2019s allies lose out",
+   "summary": "Former cabinet minister Simon Clarke and economist Rupert Harrison both recently failed to be chosen to contest target seats",
+   "url": "https://www.ft.com/content/b1f7ccc4-745a-497a-95c9-3481d7b9cdae?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T13:18:27+00:00",
+   "canon": "https://ft.com/content/b1f7ccc4-745a-497a-95c9-3481d7b9cdae?syn-25a6b1a6=1",
+   "id": "a8db1a0ea517",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Trump and Huang can\u2019t save each other",
+   "summary": "Going all in on the Nvidia founder is the US president\u2019s biggest gamble \u2014 and it might not pay off in post-midterm America",
+   "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:38:55+00:00",
+   "canon": "https://ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+   "id": "42808d6d6e51",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "ECB warns Giorgia Meloni\u2019s government over bank tax plans",
+   "summary": "Prime minister\u2019s ruling coalition wants to increase the corporation tax rate for financial institutions in its final budget before next year\u2019s general election",
+   "url": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:36:08+00:00",
+   "canon": "https://ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
+   "id": "0172d16e1ca7",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "North Korea\u2019s Kim Jong Un holds talks with Xi Jinping in China",
+   "summary": "Analysts say dictator\u2019s first state visit to giant neighbour aims to deepen countries\u2019 economic and geopolitical partnership",
+   "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:30:44+00:00",
+   "canon": "https://ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1",
+   "id": "5d7b1d705182",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "The real challenge for Hern\u00e1ndez de Cos at ECB",
+   "summary": "Eurozone\u2019s new central bank president has opportunity to transform euro",
+   "url": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:30:02+00:00",
+   "canon": "https://ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
+   "id": "9981c43d3ff4",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "The ghosts that haunted postwar Japan",
+   "summary": "Two New York exhibitions trace how the country\u2019s photographers confronted defeat and military occupation in the aftermath of the second world war",
+   "url": "https://www.ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:30:02+00:00",
+   "canon": "https://ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
+   "id": "c404bbf9fe28",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Dip in inflation unlikely to deter ECB\u2019s December rate rise",
+   "summary": "Falling energy prices contributed heavily to 0.6% month-on-month decline in overall HICP",
+   "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:22:40+00:00",
+   "canon": "https://ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+   "id": "23518a6526cc",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Indonesian sovereign wealth fund\u2019s investment boss steps down suddenly",
+   "summary": "Move adds to uncertainty over a fund that has quickly become a fixture of the largest economy in south-east Asia",
+   "url": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:07:43+00:00",
+   "canon": "https://ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
+   "id": "229cb3edda50",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "In charts: How Vox\u2019s anti-immigrant message appealed across Spain",
+   "summary": "The far-right party\u2019s anti-immigration message won support across nearly 90% of Spanish municipalities",
+   "url": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:00:50+00:00",
+   "canon": "https://ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
+   "id": "e04c40b9d800",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Colombia\u2019s oil and gas revival faces stiff competition",
+   "summary": "Attracting companies may prove difficult in a region where Venezuela, Guyana and Brazil are increasing production",
+   "url": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T12:00:02+00:00",
+   "canon": "https://ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
+   "id": "6663667b38f6",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
+  },
+  {
+   "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+   "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+   "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+   "source": "Bank of England News",
+   "tier": "primary",
+   "published": "2026-12-01T13:17:16+00:00",
+   "canon": "https://bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+   "id": "478d3a10997b",
+   "first_seen": "2026-12-01T15:16:12.319914+00:00"
   }
  ],
- "updated": "2026-12-01T12:16:34.042510+00:00"
+ "updated": "2026-12-01T15:16:12.319914+00:00"
 }

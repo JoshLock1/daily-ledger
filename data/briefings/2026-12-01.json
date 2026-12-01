@@ -1,0 +1,604 @@
+{
+ "headline": "Oil slumps 6% in a day and is down about 22% in a month, yet British households face a 26% energy-cap rise in January. Stock markets are heading for their worst month since March, and Ford, Vistry and the DWP show the strain in companies and public services.",
+ "stories": [
+  {
+   "id": "oil-slump",
+   "category": "financial-markets",
+   "headline": "Brent crude falls 6.4% in a day to $89.35, extending a one-month drop of 22%",
+   "label": "confirmed",
+   "what_happened": "Brent crude, the international benchmark for oil prices, closed at $89.35 a barrel on 30 November. That was down 6.38% on the day, 3.48% over five days and 22.22% over a month. It is well below its 52-week high of $118.35 but still far above its 52-week low of $58.92 (market data, close 30 Nov).\n\nThe supplied evidence does not say why the price fell on the day. Related reporting points to a market that is easing from a period of stress. The Financial Times reports (headline and summary only) that European petrol prices are near their lows since the 'Iran war' as refineries raise output. It says refiners are now well stocked with crude and that margins remain attractive. Separate FT headlines say Houthi missile and drone strikes have 'shaken' Saudi Arabia's plans, and that Pakistan has sent its first troops to Saudi Arabia under a defence pact. So regional risk has not gone away.",
+   "why_happened": "The cause is not confirmed. Possible drivers, all interpretation: (1) physical supply has recovered, since refiners are well stocked with crude (FT, one source); (2) a 'risk premium' built into prices during the Iran war is being unwound; (3) a broader fall in risk appetite, since equities are also weak this month; (4) positioning and technical selling after a large rally. The evidence does not let us rank these.",
+   "why_matters": "Oil is an input to almost everything, from transport to plastics. A lower crude price usually eases inflation pressure with a lag, and it can give central banks more room. Two points guard against over-reading it. A single day's move of 6% is large and can reverse. And, as the next story shows, household energy bills in Britain are still rising, because they reflect earlier wholesale prices.",
+   "what_next": "Watch whether Brent holds below $90. Watch for Houthi attacks on Saudi infrastructure, which could revive the risk premium. Watch whether pump prices keep falling, as European petrol prices already have. Forecasts are not supplied, so none are given here.",
+   "who_affected": "Oil producers (Saudi Arabia, US shale firms), refiners, airlines and haulage firms, motorists, and central banks assessing inflation.",
+   "key_takeaway": "Oil has dropped sharply from its highs, but the evidence does not explain the latest move, and regional conflict risk remains.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "Oil is a key global price, and the 22% monthly fall is large, but the cause is unexplained in the evidence.",
+   "glossary": [
+    {
+     "term": "Brent crude",
+     "meaning": "The international benchmark price for oil, drawn from North Sea crude and used to price much of the world's oil."
+    },
+    {
+     "term": "Risk premium",
+     "meaning": "An extra amount built into a price because of the danger of a disruption, such as war."
+    },
+    {
+     "term": "Refining margin",
+     "meaning": "The gap between what a refinery pays for crude and what it earns from selling fuels."
+    }
+   ],
+   "connections": [
+    "energy-cap",
+    "markets-december"
+   ],
+   "sources": [
+    {
+     "id": "b779ac384683",
+     "title": "European petrol prices near Iran war lows as refineries crank up production",
+     "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:18+00:00"
+    },
+    {
+     "id": "d3ca408c3f69",
+     "title": "Energy sector confronts $675bn bill for \u2018just in case\u2019 system to reduce disruption",
+     "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:08+00:00"
+    },
+    {
+     "id": "421b16f95395",
+     "title": "Saudi Arabia at war",
+     "url": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:18+00:00"
+    },
+    {
+     "id": "ad2db0a68770",
+     "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
+     "url": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T09:30:31+00:00"
+    },
+    {
+     "id": "d4239b3d7c95",
+     "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-30T04:09:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "energy-cap",
+   "category": "global-economy",
+   "headline": "Chancellor to write to households urging them to fix energy tariffs before a 26% price-cap rise in January",
+   "label": "confirmed",
+   "what_happened": "The BBC and the Guardian report that Chancellor John Healey will write to millions of households, for the first time, advising them to consider fixing their energy tariffs. The aim is to get ahead of a 26% rise in the price cap in Great Britain in January. The BBC calls it a 'rare intervention'.\n\nThe Guardian says a typical annual dual-fuel bill will rise to \u00a32,166 for about 22 million households covered by the cap, which is set by the energy regulator. Charity bosses running a 'warm hub' (a heated public space) told the BBC they expect user numbers to 'grow and grow'. In Scotland, First Minister John Swinney said some households in council tax bands E to H will receive a \u00a3100 energy payment. The money is to be passed on to lower-income households (BBC).",
+   "why_happened": "The evidence does not give the regulator's reasoning. As background (not in the evidence), the cap is reset each quarter using wholesale energy costs over an earlier period, so it lags the market. That helps explain why bills can rise while oil is falling. The evidence does not say what caused the January rise. Gas prices are not supplied here, so we cannot say how closely they track Brent.",
+   "why_matters": "Energy is a large, unavoidable part of household spending, so a 26% rise squeezes other spending. A government urging people to fix, rather than stay on the cap, is notable. It implies officials think the risk is mainly of further rises, or want to offer certainty. That motive is speculation. A higher bill also raises measured inflation, which matters for the Bank of England.",
+   "what_next": "Letters are expected to go out ahead of the January rise. Watch fixed-tariff pricing and any extra support from governments. Watch the inflation data for January, which should show the effect.",
+   "who_affected": "About 22 million households on the cap in Great Britain, low-income households and charities, energy suppliers, and the Bank of England.",
+   "key_takeaway": "Falling crude does not mean falling bills yet: the UK price cap lags wholesale costs and rises 26% in January.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "It affects tens of millions of UK households and the inflation path, and several outlets report it.",
+   "glossary": [
+    {
+     "term": "Price cap",
+     "meaning": "A limit set by the regulator on the unit rates suppliers can charge default-tariff customers. It does not cap total bills, which depend on usage."
+    },
+    {
+     "term": "Fixed tariff",
+     "meaning": "An energy deal with unit prices locked for a set period, whatever happens to wholesale prices."
+    }
+   ],
+   "connections": [
+    "oil-slump",
+    "vistry-cash-call"
+   ],
+   "sources": [
+    {
+     "id": "d4239b3d7c95",
+     "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-30T04:09:56+00:00"
+    },
+    {
+     "id": "90eb8868531b",
+     "title": "Chancellor to write to households advising them to fix energy bill tariffs",
+     "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-30T08:30:02+00:00"
+    },
+    {
+     "id": "3361b528c412",
+     "title": "Warm hub expecting more users after energy bill rise",
+     "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-30T05:57:57+00:00"
+    },
+    {
+     "id": "b84a0c6fc644",
+     "title": "Some Scots in higher council tax bands to get \u00a3100 energy payment",
+     "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-30T10:10:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets-december",
+   "category": "financial-markets",
+   "headline": "Stocks head for worst month since March after a tech wobble, though a late rebound and AI optimism persist; Bitcoin sits near its 52-week low",
+   "label": "reported",
+   "what_happened": "The Guardian's business live blog on 30 November said stock markets were heading for their worst month since March after a wobble in tech shares. The FT reports that tech stocks climbed on Monday as South Korea readied a $15bn 'backstop' fund, driven by renewed optimism over AI trades following a US rebound on Friday. MarketWatch says US stocks had their best Thanksgiving week since 2008. It adds that Friday's jobs report lands ahead of the Fed's December decision.\n\nBitcoin closed at $59,124 on 28 November (the crypto data are dated 28 November and lag other markets). That is down 21.95% over a month and just above its 52-week low of $58,559.\n\nStrategists are split. Morgan Stanley's Mike Wilson says the next phase of the bull market is about to begin (opinion). An FT column warns that 'hold it together' policymaking risks a 'disorderly reset' in 2027 (opinion).",
+   "why_happened": "Causes are not confirmed by the evidence. Possible drivers: doubts over the AI investment boom (suggested by the 'tech wobble' and then 'renewed optimism'); state support in South Korea; and positioning around the Fed meeting. Bitcoin's slide may reflect lower appetite for speculative assets, but that is interpretation.",
+   "why_matters": "Equity indices that sit near highs after a bumpy month show a market that is both fragile and still hopeful. Bitcoin and tech often move together when investors reduce risk, though the evidence does not prove a link. The Fed's decision and jobs data could shift expectations for interest rates.",
+   "what_next": "Friday's US jobs report (4 December), then the Fed's December decision (date not given in the evidence). Watch tech earnings; MarketWatch lists Salesforce.",
+   "who_affected": "Equity investors, retirement savers (an FT piece says US retirees are more dependent on equity wealth than ever), crypto holders, and AI-linked firms.",
+   "key_takeaway": "Markets are choppy rather than collapsing: a poor month for stocks, a sharp one for Bitcoin, and a split among strategists.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Broad market moves with possible wealth effects, but the evidence offers few figures and no clear cause.",
+   "glossary": [
+    {
+     "term": "Backstop fund",
+     "meaning": "A pool of public money set aside to buy assets or support institutions if markets are disorderly."
+    },
+    {
+     "term": "Bull market",
+     "meaning": "A sustained period of rising share prices."
+    }
+   ],
+   "connections": [
+    "oil-slump",
+    "asia-tightening"
+   ],
+   "sources": [
+    {
+     "id": "e6cb4faaf8ec",
+     "title": "Stock markets head for worst month since March after tech stock wobble \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-30T08:09:24+00:00"
+    },
+    {
+     "id": "dc0a7bd5217c",
+     "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T07:09:58+00:00"
+    },
+    {
+     "id": "c501c345e32d",
+     "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+     "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-11-30T12:26:00+00:00"
+    },
+    {
+     "id": "2bcc6e26e794",
+     "title": "The next phase of the bull market is about to begin. Here\u2019s what to buy, according to Morgan Stanley\u2019s Mike Wilson.",
+     "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-11-30T11:51:00+00:00"
+    },
+    {
+     "id": "d154c7c6629d",
+     "title": "DWP cyber attack will only make politics of AI more fraught",
+     "url": "https://www.ft.com/content/3d7fc602-af3c-4cfa-a9d9-893cb7550152?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T09:30:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "asia-tightening",
+   "category": "central-banks",
+   "headline": "Bank of Japan flags core inflation above 3% in 2027, and India's 7.9% growth opens the door to a rate rise",
+   "label": "reported",
+   "what_happened": "CNBC reports that Bank of Japan governor Kazuo Ueda said monthly core inflation could exceed 3% in 2027, raising expectations of rate rises. CNBC says Ueda pointed out that Japan's producer price index has stayed high at about 7%, because of AI-related demand, high oil prices and yen depreciation.\n\nIn a separate CNBC report, India's economy expanded 7.9%. CNBC says the strong figure would give the Reserve Bank of India more room to tighten policy to curb rising inflation. Both items come from a single outlet.",
+   "why_happened": "Per CNBC, Japan's high producer prices come from three sources: AI-related demand, high oil prices and a weaker yen, which makes imports dearer. India's growth figure is described as supporting a hike, but the evidence does not give the central bank's own view.",
+   "why_matters": "Central banks tighten when inflation threatens to stay above target and growth can absorb it. Japan has long run very low rates, so any move up matters for global capital flows. The FT item 'Japan repatriation trade: still not happening' (headline only) concerns Japanese investors bringing money home. The evidence suggests that has not yet occurred. Oil's recent fall could ease some of the cost pressure in both countries, but that is interpretation.",
+   "what_next": "Watch Japanese consumer price data, central bank meetings in Tokyo and Mumbai, and the yen. Dates are not supplied.",
+   "who_affected": "Japanese and Indian households and firms, global bond and currency markets, and exporters to both countries.",
+   "key_takeaway": "Two large Asian economies are leaning towards higher rates, not lower.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Policy shifts in Japan and India matter globally, but each rests on a single report and no decision has been taken.",
+   "glossary": [
+    {
+     "term": "Producer price index (PPI)",
+     "meaning": "A measure of the prices firms receive for goods at the factory gate, often a leading signal for consumer prices."
+    },
+    {
+     "term": "Core inflation",
+     "meaning": "Inflation excluding volatile items, usually food and energy."
+    }
+   ],
+   "connections": [
+    "oil-slump",
+    "markets-december"
+   ],
+   "sources": [
+    {
+     "id": "4f44342e72d0",
+     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+     "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-11-30T06:43:14+00:00"
+    },
+    {
+     "id": "a1a64e3ad78f",
+     "title": "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
+     "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-11-30T11:06:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "vistry-cash-call",
+   "category": "companies",
+   "headline": "Vistry shares crash 67% as the housebuilder seeks \u00a3500m from shareholders",
+   "label": "reported",
+   "what_happened": "Vistry Group, a FTSE 250 housebuilder that builds affordable homes, said it will raise \u00a3500m of new equity in the first quarter of 2027 to cut debt and fund operations. The Guardian reports its shares fell 67% on Monday morning, leaving a market value of \u00a3212.6m. The Guardian says the firm blamed a worsening housing market for a bigger annual loss and higher debt than expected. It describes Vistry as vital to Labour's affordable homes programme.\n\nThe reporting comes only from the Guardian, which reflects the company's announcement.",
+   "why_happened": "Vistry's stated reason is a deteriorating market. The Guardian's summary of Zoopla research also cites 'higher mortgage rates and the rising cost of living' as holding back home moves. A link between those factors and Vistry is plausible but not stated.",
+   "why_matters": "A big equity raise at a depressed price dilutes existing shareholders heavily. It also shows stress in the part of housebuilding the government relies on for its social and affordable housing targets. A 67% fall suggests investors doubt the firm's ability to cope without new capital.",
+   "what_next": "Watch the terms of the raise and the response of shareholders. Watch for any impact on the government's housing programme and on other housebuilders.",
+   "who_affected": "Vistry shareholders and lenders, housing associations and councils that buy homes from it, and the wider UK housebuilding sector.",
+   "key_takeaway": "Vistry's distress shows how high borrowing costs and weak demand are hurting UK housebuilding.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Large single-company shock tied to a politically important sector, though it is one firm.",
+   "glossary": [
+    {
+     "term": "Equity raise (cash call)",
+     "meaning": "A company issues new shares to raise cash, which dilutes the stake of existing holders."
+    },
+    {
+     "term": "FTSE 250",
+     "meaning": "An index of mid-sized UK listed companies, below the FTSE 100."
+    }
+   ],
+   "connections": [
+    "energy-cap"
+   ],
+   "sources": [
+    {
+     "id": "152c659e4a4f",
+     "title": "Vistry shares plunge as housebuilder seeks \u00a3500m cash injection",
+     "url": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-30T10:28:31+00:00"
+    },
+    {
+     "id": "e6cb4faaf8ec",
+     "title": "Stock markets head for worst month since March after tech stock wobble \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-30T08:09:24+00:00"
+    },
+    {
+     "id": "8827987fe8c5",
+     "title": "UK house prices forecast to hit 25-year low relative to incomes",
+     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-30T06:00:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ford-cologne",
+   "category": "companies",
+   "headline": "Ford to end car production in Germany with Cologne closure in mid-2028, cutting 2,300 jobs",
+   "label": "confirmed",
+   "what_happened": "Ford announced on Tuesday that it will close its Cologne Niehl plant in mid-2028, ending about a century of car production in Germany and cutting 2,300 jobs (FT and Guardian). The plant made the Fiesta.\n\nThe Guardian says Ford had cut production last year, citing weak demand for the electric Capri and the Explorer SUV. It links the closure to Chinese competition and a slowing shift to electric vehicles.",
+   "why_happened": "Per the Guardian: weak demand for Ford's electric models, competition from Chinese carmakers, and a slower EV transition. These are the reporting's explanations, not Ford's own words, which are not supplied.",
+   "why_matters": "Cologne is a symbolic loss for German industry, which relies on car-making jobs and supply chains. It illustrates how Western carmakers are being squeezed. The FT also reports (headline only) that China is widening its lead in clinical trials, another sector where China is gaining, but the evidence does not link the two.",
+   "what_next": "Expect talks with unions and works councils over the 2,300 jobs. Watch for other manufacturers' European plant decisions.",
+   "who_affected": "Ford workers and suppliers in Cologne, German regional economies, and European carmakers.",
+   "key_takeaway": "Weak EV demand and Chinese competition are accelerating the shrinkage of European car production.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Notable industrial signal with real job losses, but limited to one company and plant.",
+   "glossary": [
+    {
+     "term": "EV transition",
+     "meaning": "The shift from petrol and diesel vehicles to battery electric ones."
+    }
+   ],
+   "connections": [
+    "asia-tightening"
+   ],
+   "sources": [
+    {
+     "id": "84f5e9420baf",
+     "title": "Ford to end German car production after 100-year history",
+     "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T11:58:29+00:00"
+    },
+    {
+     "id": "644fc616b4fc",
+     "title": "Ford to end German car production after nearly a century",
+     "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T12:52:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "boe-turnover",
+   "category": "central-banks",
+   "headline": "Four of nine Bank of England rate-setters to change in 2027 as Alan Taylor declines a second term",
+   "label": "reported",
+   "what_happened": "The FT reports (headline and summary only) that Alan Taylor will not seek a second term on the Bank of England's Monetary Policy Committee, the nine-member panel that sets interest rates. The central bank said so, according to the FT. That means four of the nine members will change in 2027, 'within a week' of each other, per the headline.\n\nSeparately, the Bank issued a statement on Bank Sepah International Plc. The FT reports the UK arm of Iran's Bank Sepah has collapsed after sanctions. The evidence does not give the content of the Bank's statement, so we cannot say what it concludes.",
+   "why_happened": "The evidence gives no reason for Taylor's decision. The cluster of departures reflects fixed terms ending, which is an interpretation.",
+   "why_matters": "Rate decisions are made by majority vote, so a rapid change in four seats could shift the committee's thinking on inflation and growth. The effect is uncertain until appointees are named. Replacements are not named in the evidence.",
+   "what_next": "Watch for announcements of successors and for their public statements on inflation. Timing of the appointments is not supplied.",
+   "who_affected": "UK borrowers and savers, gilt markets, sterling, and the Treasury, which makes appointments.",
+   "key_takeaway": "The UK's rate-setting committee faces unusual turnover in 2027, which adds uncertainty about policy direction.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Relevant to the medium-term path of UK rates, but the evidence is thin and no policy change is announced.",
+   "glossary": [
+    {
+     "term": "Monetary Policy Committee (MPC)",
+     "meaning": "The Bank of England panel of nine that votes on the Bank Rate."
+    }
+   ],
+   "connections": [
+    "energy-cap",
+    "asia-tightening"
+   ],
+   "sources": [
+    {
+     "id": "895705fe56b7",
+     "title": "Nearly half of BoE policymakers to leave within a week next year",
+     "url": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T05:00:26+00:00"
+    },
+    {
+     "id": "157c383f4f7f",
+     "title": "Bank of England statement: Bank Sepah International Plc",
+     "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+     "source": "Bank of England News",
+     "tier": "primary",
+     "published": "2026-11-30T09:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dwp-cyber",
+   "category": "geopolitics",
+   "headline": "DWP deploys 600 extra staff as services stay offline after cyber attack",
+   "label": "reported",
+   "what_happened": "The BBC reports that the Department for Work and Pensions has put 600 extra staff on duty with services still offline after a cyber attack. Claimants should call the government helpline if payments are late or they are worried about the attack.\n\nAn FT opinion headline says the breach by 'malign AI-assisted actors' will make the politics of AI more fraught. The evidence does not say who was behind the attack, or what data were taken.",
+   "why_happened": "The cause of the attack is not given in the evidence. The FT opinion piece claims AI-assisted actors were involved, but that is opinion.",
+   "why_matters": "The DWP pays benefits and pensions to millions of people. Delays hit households' cash flow just as energy bills are due to rise. It also raises questions about the resilience of government systems.",
+   "what_next": "Watch for restoration of services, confirmation on any data loss, and political responses.",
+   "who_affected": "Benefit claimants and pensioners, DWP staff, and government IT suppliers.",
+   "key_takeaway": "A cyber attack on a major payments department is a direct household and operational risk.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Potentially large number of people affected, but scale and cause are not established in the evidence.",
+   "glossary": [
+    {
+     "term": "DWP",
+     "meaning": "The UK Department for Work and Pensions, which administers benefits and the state pension."
+    }
+   ],
+   "connections": [
+    "energy-cap"
+   ],
+   "sources": [
+    {
+     "id": "51028542edac",
+     "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-11-30T09:30:36+00:00"
+    },
+    {
+     "id": "d154c7c6629d",
+     "title": "DWP cyber attack will only make politics of AI more fraught",
+     "url": "https://www.ft.com/content/3d7fc602-af3c-4cfa-a9d9-893cb7550152?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-11-30T09:30:10+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Energy prices: a falling market, but a lagging bill",
+   "story_ids": [
+    "oil-slump",
+    "energy-cap",
+    "asia-tightening"
+   ],
+   "mechanism": "Crude has fallen about 22% in a month and European petrol prices are near war-time lows. But the UK price cap is reset from earlier wholesale costs (background), so bills still jump 26% in January. Japan's producer prices at about 7% show how energy, AI demand and a weak yen can feed costs in other economies. Central banks have to judge whether such cost rises will spread to wages and prices, or fade as oil falls.",
+   "caveats": "The evidence does not explain the oil move, and gas prices are not supplied. The link between Brent and the UK cap is background, not evidenced here."
+  },
+  {
+   "title": "The squeezed household and strained firms",
+   "story_ids": [
+    "energy-cap",
+    "vistry-cash-call",
+    "dwp-cyber",
+    "ford-cologne"
+   ],
+   "mechanism": "Higher energy bills and mortgage costs reduce disposable income. That weakens demand for homes (Vistry) and for expensive goods (Ford's EVs). Public-service disruptions, such as the DWP outage, make the squeeze worse for those who depend on benefits.",
+   "caveats": "These are separate events with different causes. This is a thematic link, not proof that each caused the other."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "Brent crude",
+   "what_happened": "Closed at $89.35 on 30 November, down 6.38% on the day, 3.48% over five days and 22.22% over a month. The 52-week range is $58.92 to $118.35.",
+   "significance": "A big monthly fall from a high that is still well above the 52-week low suggests that fear of supply disruption has eased but not vanished.",
+   "possible_drivers": [
+    {
+     "driver": "Refiners are well stocked with crude and petrol prices have eased (FT, reported)",
+     "status": "confirmed"
+    },
+    {
+     "driver": "Unwinding of a war-related risk premium",
+     "status": "possible"
+    },
+    {
+     "driver": "Wider risk-off selling across markets",
+     "status": "possible"
+    },
+    {
+     "driver": "Weaker demand expectations",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are less worried about an oil shortage, though Houthi attacks on Saudi Arabia are a live risk.",
+   "wider_economy": "Lower crude eventually eases transport and goods costs, helping consumers and central banks, but it hurts oil producers' revenues.",
+   "watch_next": "Whether $90 holds, Houthi activity, and pump prices."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "Closed at $59,124 on 28 November (lagging data), down 1.24% on the day, 3.41% over five days and 21.95% over a month. It is just above its 52-week low of $58,559.",
+   "significance": "Trading near the bottom of its annual range signals weak speculative appetite.",
+   "possible_drivers": [
+    {
+     "driver": "Lower risk appetite alongside the tech-stock wobble",
+     "status": "possible"
+    },
+    {
+     "driver": "Crypto-specific selling",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Confidence in speculative assets is low, though the evidence does not show a cause.",
+   "wider_economy": "Crypto has limited direct effect on the real economy, but it can reflect broader financial conditions.",
+   "watch_next": "Whether it breaks below $58,559 and the Fed's December decision."
+  }
+ ],
+ "market_relationships": "Oil and equities are both lower over the past month: Brent by about 22% and, by the Guardian's account, stocks are heading for their worst month since March. One reading (interpretation) is a broad reduction in risk, which would also fit Bitcoin's 22% fall. An alternative is that falling oil is good news for inflation and so for rates, yet bad for energy shares, while the AI trade drives the main swings in tech. The Fed's December decision and Friday's jobs report are the next test of whether markets expect lower rates. We cannot establish causation from this data.",
+ "reports": [
+  {
+   "title": "Zoopla: UK house prices forecast to hit a 25-year low relative to incomes",
+   "examines": "The ratio of UK house prices to household incomes through 2029.",
+   "producer": "Zoopla, a property website, as reported by the Guardian.",
+   "credibility": "Zoopla has extensive housing data but is a commercial property portal. We only have the Guardian summary, not the full methodology.",
+   "key_findings": "The price-to-income ratio is forecast to fall from 6.5 in 2022 to 5.5 by the end of 2027, the lowest since 2002, and to 5.3 by 2029. Higher mortgage rates and the rising cost of living will still hold back home moves.",
+   "statistics_mean": "A ratio of 5.5 means the typical home costs 5.5 times annual household income. A lower number means houses are relatively cheaper, but that is not the same as affordable, since mortgage costs depend on interest rates.",
+   "implications": "Housing may be getting cheaper relative to incomes, yet buyers still face high borrowing costs. That is consistent with the weak market Vistry describes.",
+   "limitations": "A forecast, not an outcome. The summary does not say whether the fall comes from lower prices or higher incomes.",
+   "monitor": "UK house price indices, mortgage rates, and Vistry's recapitalisation.",
+   "sources": [
+    {
+     "id": "8827987fe8c5",
+     "title": "UK house prices forecast to hit 25-year low relative to incomes",
+     "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-11-30T06:00:30+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "The 2022 energy-price shock and the UK price cap",
+   "story_ids": [
+    "energy-cap",
+    "oil-slump"
+   ],
+   "macro_series": [],
+   "what_happened_then": "After Russia's invasion of Ukraine in 2022, wholesale gas and electricity prices rose steeply. The UK price cap increased sharply and the government stepped in with support for household bills.",
+   "conditions_then": "Tight global energy supply and a post-pandemic recovery in demand, with inflation already rising.",
+   "similarities": "The cap resets with a lag. Households again face a large percentage rise, and governments are weighing how to protect them.",
+   "differences": "This time Brent has fallen about 22% in a month and the January rise is described as 26%, not the multiples of 2022. The evidence provides no reason for the current rise.",
+   "lessons": "Retail energy bills can keep rising after wholesale markets turn, so the household squeeze can last longer than the headline price move.",
+   "not_a_prediction": "History is not a prediction. These are broad, background parallels, not precise forecasts.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-04",
+   "time_uk": null,
+   "region": "US",
+   "event": "US monthly jobs report",
+   "why_matters": "It lands ahead of the Fed's December decision and could shift rate expectations.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": true,
+   "sources": [
+    {
+     "id": "c501c345e32d",
+     "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+     "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-11-30T12:26:00+00:00"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "name": "Cost pass-through",
+  "level": "advanced",
+  "meaning": "Cost pass-through is the degree to which a rise in firms' input costs, such as energy, imports or wages, is passed on to customers as higher selling prices.",
+  "how_it_works": "A firm facing higher costs can absorb them in lower profit margins, or raise prices. The split depends on competition, demand strength and expectations. Where demand is strong and every rival faces the same cost, pass-through is high and fast. Where firms fear losing customers, margins take the hit. Pass-through can differ over time: the producer price index tends to move first, and consumer prices follow with a lag. Exchange rates matter too, because a weaker currency raises import costs.",
+  "why_matters": "Central banks watch pass-through to judge whether a cost shock will become lasting inflation. High pass-through argues for tighter policy. Low pass-through suggests the shock may fade, and that corporate profits, rather than customers, absorb it.",
+  "example": "If a factory's energy bill rises 10% and energy is a tenth of its costs, its total costs rise 1%. If it raises prices by 1%, pass-through is complete. If it raises them by only 0.5%, it has absorbed half. These numbers are illustrative, not from the evidence.",
+  "relates_to_today": "The Bank of Japan's Ueda cited producer prices at about 7%, driven by AI demand, oil and yen weakness (CNBC). Whether that feeds into core inflation above 3% depends on pass-through. Falling oil, with Brent down about 22% in a month, could reduce it. UK retail energy bills show the opposite problem: a lagged pass-through of earlier wholesale costs."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-01",
+ "generated": "2026-12-01T15:16:12.319914+00:00",
+ "evidence_items": 239,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
