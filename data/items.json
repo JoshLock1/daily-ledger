@@ -10449,7 +10449,106 @@
    "canon": "https://ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
    "id": "522152fdc7dd",
    "first_seen": "2026-12-01T20:00:32.574190+00:00"
+  },
+  {
+   "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+   "summary": "Tech firms have a responsibility to protect humanity, yet their financial commitments push them to accelerate the very process that they warn could endanger it When the bosses of the two frontier AI firms, OpenAI and Anthropic, simultaneously warn that humans risk losing control of their technologies as they edge closer to \u201csuperintelligence\u201d, it is time to listen. Part of the reason why can be found in research papers released this week by Anthropic. The company said an unreleased model of its chatbot Claude had found a novel theoretical method to crack complex problems used for the encryptio",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T18:32:33+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+   "id": "cfb9644291c9",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "Marvell\u2019s stock falls as pending Lumentum deal clouds over upbeat earnings",
+   "summary": "Marvell\u2019s stock falls as pending Lumentum deal clouds over upbeat earnings.",
+   "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T21:47:00+00:00",
+   "canon": "https://marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+   "id": "8b86f61f1d6e",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+   "summary": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
+   "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T21:20:00+00:00",
+   "canon": "https://marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+   "id": "36e8a67adce8",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "A permitting-reform bill for energy projects is poised to become law \u2014 and generate higher costs for AI data centers",
+   "summary": "Here\u2019s why the closely watched legislation matters to investors.",
+   "url": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T21:13:00+00:00",
+   "canon": "https://marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
+   "id": "d887325595e3",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
+   "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
+   "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-01T20:11:00+00:00",
+   "canon": "https://marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+   "id": "bc392a33777e",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "BlackRock turns bullish on US stocks following tech sell-off",
+   "summary": "World\u2019s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
+   "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-01T19:50:34+00:00",
+   "canon": "https://ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+   "id": "c306349607c5",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "China\u2019s communists have too much faith in the stock market",
+   "summary": "They see share prices as a test of their \u201cperformance legitimacy\u201d",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-01T20:29:23+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+   "id": "1844f3e4e289",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "Youngsters are AI-proofing their future careers",
+   "summary": "Even before the technology disrupts the jobs market, they are changing what they learn",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-01T19:47:54+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+   "id": "aecd38edfa22",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
+  },
+  {
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "source": "Federal Reserve Press Releases",
+   "tier": "primary",
+   "published": "2026-12-01T21:00:00+00:00",
+   "canon": "https://federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "id": "2e31e5c2fb22",
+   "first_seen": "2026-12-01T21:58:03.755091+00:00"
   }
  ],
- "updated": "2026-12-01T20:00:32.574190+00:00"
+ "updated": "2026-12-01T21:58:03.755091+00:00"
 }
