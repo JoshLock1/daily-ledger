@@ -903,17 +903,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Southeast Asia\u2019s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk",
-   "summary": "The rules require data centers in Southeast Asia to seek U.S. approval to buy advanced AI chips, threatening to slow a build-out fueled heavily on Chinese demand.",
-   "url": "https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-18T14:09:26+00:00",
-   "canon": "https://cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
-   "id": "5db9be893d58",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
    "summary": "Kevin Warsh sees AI at a turning point. He faces tough questions on jobs and interest rates.",
    "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
@@ -1090,17 +1079,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Fed\u2019s Waller says central bank may need to \u2018shock people\u2019 with half-point rate hike",
-   "summary": "Continued inflation above the Fed's 2% target is pushing central bank officials into a more aggressive stance.",
-   "url": "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-18T15:13:39+00:00",
-   "canon": "https://cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
-   "id": "2085c00ea8b0",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "JPMorgan is working on AI agent transactions that don\u2019t involve humans",
    "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
    "url": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
@@ -1274,17 +1252,6 @@
    "published": "2026-11-18T15:46:10+00:00",
    "canon": "https://theconversation.com/expect-to-see-fewer-and-smaller-potatoes-this-christmas-its-the-worst-harvest-since-1950s-295934",
    "id": "dbc30f9f61b1",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "The UK shouldn\u2019t worry about taxing big companies that threaten to leave",
-   "summary": "Many multinationals operate in sectors where replacements are just waiting for an opportunity.",
-   "url": "https://theconversation.com/the-uk-shouldnt-worry-about-taxing-big-companies-that-threaten-to-leave-291824",
-   "source": "The Conversation Economy",
-   "tier": "analysis",
-   "published": "2026-11-18T13:03:00+00:00",
-   "canon": "https://theconversation.com/the-uk-shouldnt-worry-about-taxing-big-companies-that-threaten-to-leave-291824",
-   "id": "a8e2a4804784",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -11351,7 +11318,293 @@
    "canon": "https://ft.com/content/0ff901c2-8a0c-41cf-8cb8-77bda1c34413?syn-25a6b1a6=1",
    "id": "8f7ce224301b",
    "first_seen": "2026-12-02T12:14:12.278912+00:00"
+  },
+  {
+   "title": "Where will Warren Buffett's billions go?",
+   "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T13:11:25+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "id": "0b05eb5d1d21",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+   "summary": "\u2018Oracle of Omaha\u2019 led Berkshire Hathaway for more than 60 years and made investing in firms accessible Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom Go long and don\u2019t bet your house: Warren Buffett\u2019s best investment tips Business live \u2013 latest updates Warren Buffett, the famed billionaire investor and philanthropist whose stock-picking record earned him the moniker the \u201coracle of Omaha\u201d, has died aged 96. Nicknamed after the city in Nebraska where he was born in 1930 and lived as an adult, Buffett was credited with making investing in companies understandable and accessibl",
+   "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T00:06:02+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/01/warren-buffett-dies",
+   "id": "a4f1b8d9d76b",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Anthropic announced its AI had cracked encryption. Here\u2019s why not to panic",
+   "summary": "One of the company\u2019s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company\u2019s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay the release of its latest model by at least six weeks to address safety issues. The cryptography breakthrough has contributed to growing public fears that a foundational pillar of modern digital life is cracking, i",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T15:00:34+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+   "id": "2c5a2f6a1f48",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Universal credit online platform available again after DWP hack",
+   "summary": "Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack UK politics live \u2013 latest updates A key part of the UK\u2019s benefits system is up and running again, six days after an AI-enabled hack that disrupted online access for millions of the most vulnerable people. The platform for universal credit was brought back online on Wednesday, the Department for Work and Pensions (DWP) said, but other affected services, including pensions and personal independence payments, remained offline . Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T12:46:52+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+   "id": "0a2c306dac76",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Don\u2019t bet your house and prioritise saving: Warren Buffett\u2019s best money tips",
+   "summary": "The US billionaire, who has died aged 96, left behind a wealth of advice on how to make and look after your money Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom The world\u2019s most famous investor, Warren Buffett, has died aged 96. His biggest bets included backing now household names, from Apple and American Express to Coca-Cola, producing huge returns. As well as a pile of wealth, he left a wealth of advice on how to make and look after your money. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T15:06:55+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
+   "id": "ff965d8dbd07",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "LA28 Olympics organizers face blowback over fossil fuel sponsorship",
+   "summary": "Association with oil company Phillips 66 prompts county sustainability officer to quit advisory group The Los Angeles Olympic organizing committee\u2019s decision to welcome a fossil fuel company as a sponsor of the 2028 Games has sparked internal blowback and the resignation of one of its grant-making advisers. Los Angeles county\u2019s chief sustainability officer, Rita Kampalath, resigned last week from her role in an advisory group tied to the ames, citing the committee\u2019s decision to partner with the fossil fuel company Phillips 66. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/la28-olympics-fossil-fuel-sponsorship",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T14:00:33+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/02/la28-olympics-fossil-fuel-sponsorship",
+   "id": "5e1f25a4644d",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Did Anthropic just break encryption? \u2013 podcast",
+   "summary": "For days, rumours circulated that leading AI companies were sitting on a \u2018bombshell\u2019 revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan Clip: GB News What is Anthropic\u2019s encryption breakthrough and how will ",
+   "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T14:18:23+00:00",
+   "canon": "https://theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+   "id": "23b5035ae511",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "We finally got inside a datacentre. Here\u2019s what\u2019s happening \u2013 video",
+   "summary": "John Harris and John Domokos go even deeper into the political war over datacentres. They spend time with the pressure group that wants to call time on the ever-growing number in Slough, Britain's datacentre capital \u2013 and manage to actually get inside one, among the gleaming modernity of Docklands, in east London. They then return to Scotland, for the country's first national anti-datacentre protest. 'It's a fight we can't afford to lose,' says one marcher. But is that exactly what's about to happen? This is the second of a two-parter on datacentres. Watch the first episode here. Continue read",
+   "url": "https://www.theguardian.com/commentisfree/video/2026/dec/02/we-finally-got-inside-a-datacentre-heres-whats-happening-video",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T12:22:57+00:00",
+   "canon": "https://theguardian.com/commentisfree/video/2026/dec/02/we-finally-got-inside-a-datacentre-heres-whats-happening-video",
+   "id": "09252357abd1",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-02T13:53:43+00:00",
+   "canon": "https://cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "id": "33573e2f43d8",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Berkshire Hathaway\u2019s stock falls \u2014 why Buffett thought it would actually rise after his passing",
+   "summary": "Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company.",
+   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T15:06:00+00:00",
+   "canon": "https://marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "id": "b50bf2f32370",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
+   "summary": "The new names are honest. The trust fund is not: the \u201cstandard\u201d benefit is scheduled to pay 78% in late 2032.",
+   "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T14:43:00+00:00",
+   "canon": "https://marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "id": "35e5b9e49083",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn\u2019t going away.",
+   "summary": "U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
+   "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T13:27:00+00:00",
+   "canon": "https://marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+   "id": "cc1a127c8b83",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "summary": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d",
+   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T13:15:00+00:00",
+   "canon": "https://marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "id": "f46f24206c8a",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
+   "summary": "The Government Accountability Office just raised the alarm on these investments",
+   "url": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T12:30:00+00:00",
+   "canon": "https://marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
+   "id": "ac1b1a1aaf30",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "There will not be another Warren Buffett",
+   "summary": "The Omaha investor shared his ideas openly, but only he had the skills to grasp a historic opportunity",
+   "url": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T14:38:04+00:00",
+   "canon": "https://ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
+   "id": "ce0521704746",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Tusk accuses former Polish government of tapping his phone",
+   "summary": "Prime minister says he and his family were targeted with Israeli spyware while he was European Council president",
+   "url": "https://www.ft.com/content/7f016661-172d-4dad-b9c7-19f8c8ff4ebb?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T14:12:08+00:00",
+   "canon": "https://ft.com/content/7f016661-172d-4dad-b9c7-19f8c8ff4ebb?syn-25a6b1a6=1",
+   "id": "506e2a8a256d",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "\u2018I will miss him terribly\u2019: Bill Gates and Jamie Dimon lead tributes",
+   "summary": "America\u2019s most influential business and political leaders reflect on the investor\u2019s legacy",
+   "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T13:28:49+00:00",
+   "canon": "https://ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+   "id": "0bd0848dd01d",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "UK Supreme Court overturns Apple\u2019s $500mn patent bill",
+   "summary": "Judgment is latest twist in bitter dispute over standards that underpin key mobile technologies",
+   "url": "https://www.ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T13:24:02+00:00",
+   "canon": "https://ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1",
+   "id": "196b30a28dd5",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Healey\u2019s defence plan is too reliant on other people\u2019s war chests",
+   "summary": "Constraints over long-term procurement pose a big pitfall for the UK\u2019s spending strategy",
+   "url": "https://www.ft.com/content/39f74159-f6e3-499c-a2cf-f470f5ca7a1b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T13:18:14+00:00",
+   "canon": "https://ft.com/content/39f74159-f6e3-499c-a2cf-f470f5ca7a1b?syn-25a6b1a6=1",
+   "id": "dcdfd80aa9d2",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "How did Warren Buffett stack up against the world\u2019s mightiest hedge funds?",
+   "summary": "RIP the Oracle of Omaha",
+   "url": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T13:00:32+00:00",
+   "canon": "https://ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
+   "id": "1c255e61a7c7",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI \u2018shake-out\u2019",
+   "summary": "US firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities",
+   "url": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T13:00:08+00:00",
+   "canon": "https://ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
+   "id": "edb8c1ac6377",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "What remains of Trumpism?",
+   "summary": "Not opposition to wars of choice, not economic populism and now not China hawkishness either",
+   "url": "https://www.ft.com/content/598869c4-7be9-42b0-aee5-51fe05a0c1ee?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T12:52:46+00:00",
+   "canon": "https://ft.com/content/598869c4-7be9-42b0-aee5-51fe05a0c1ee?syn-25a6b1a6=1",
+   "id": "34b5fb80c98a",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Dozens die in Iran from alcohol poisoning",
+   "summary": "Alcohol ban has fuelled a lucrative and dangerous black market",
+   "url": "https://www.ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T12:39:06+00:00",
+   "canon": "https://ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
+   "id": "e8d3ba80a8b2",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "UK envoy reassured Trump officials over Burnham\u2019s AI push",
+   "summary": "Varun Chandra spoke to Scott Bessent and Howard Lutnick in an effort to avoid backlash to UK safety initiative",
+   "url": "https://www.ft.com/content/2a7480f8-22ac-4955-9714-a3c4a90a2814?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T12:23:07+00:00",
+   "canon": "https://ft.com/content/2a7480f8-22ac-4955-9714-a3c4a90a2814?syn-25a6b1a6=1",
+   "id": "aeac32f0df3d",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Lack of AI stocks helps London\u2019s FTSE 100 outpace Wall Street",
+   "summary": "UK index beats S&P 500 and Nasdaq 100 over five years thanks to high dividend yields and low weighting in tech",
+   "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T11:56:08+00:00",
+   "canon": "https://ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
+   "id": "6f8e3d6bd3c8",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-02T15:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "id": "93dedeb43b0e",
+   "first_seen": "2026-12-02T15:21:02.915822+00:00"
   }
  ],
- "updated": "2026-12-02T12:14:12.278912+00:00"
+ "updated": "2026-12-02T15:21:02.915822+00:00"
 }
