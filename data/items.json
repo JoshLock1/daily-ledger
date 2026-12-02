@@ -1046,28 +1046,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
-   "summary": "The Federal Reserve on Wednesday released minutes from its October policy meeting at which it voted to hold its benchmark interest rate in a range between 3.75%-4%.",
-   "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-18T19:41:59+00:00",
-   "canon": "https://cnbc.com/2026/11/18/fed-minutes-october-2026.html",
-   "id": "d1294ed67243",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "I watched Trump, Xi and Putin gather in China. Here are my top takeaways",
-   "summary": "U.S. President Donald Trump, Chinese President Xi Jinping and Russian President Vladimir Putin are expected to hold a rare trilateral meeting on Thursday.",
-   "url": "https://www.cnbc.com/2026/11/18/trump-xi-putin-apec-shenzhen-china.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-18T19:47:05+00:00",
-   "canon": "https://cnbc.com/2026/11/18/trump-xi-putin-apec-shenzhen-china.html",
-   "id": "05d639d01668",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "JPMorgan is working on AI agent transactions that don\u2019t involve humans",
    "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
    "url": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
@@ -1574,17 +1552,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Meet the European Central Bank\u2019s new squad",
-   "summary": "A Spaniard, a German and a Frenchwoman",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/18/meet-the-european-central-banks-new-squad",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-18T19:24:30+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/18/meet-the-european-central-banks-new-squad",
-   "id": "10073fc6b99f",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -1629,17 +1596,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-11-18T19:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "id": "174c0f036bd1",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Cook, The U.S. Economy in Global Context",
    "summary": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
@@ -1670,17 +1626,6 @@
    "published": "2026-11-19T14:25:00+00:00",
    "canon": "https://federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
    "id": "3b2b7842125c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Barr, Investing in America\u2019s Underserved Communities",
-   "summary": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
-   "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-   "source": "Federal Reserve Speeches",
-   "tier": "primary",
-   "published": "2026-11-18T18:35:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/speech/barr20261118a.htm",
-   "id": "5581138cf9e2",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -11736,7 +11681,139 @@
    "canon": "https://ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
    "id": "e7a0240e229d",
    "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Five UK trade unions urge PM to ditch plans for third Heathrow runway",
+   "summary": "Letter to Andy Burnham expressed scepticism about job creation claims and fears for environment Five of Britain\u2019s biggest trade unions have urged the prime minister to ditch plans for a third runway at Heathrow . The unions said the government\u2019s own analysis \u201cshows that the economic benefits of expansion are marginal, while the environmental and public health costs are severe.\u201d Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/02/five-uk-trade-unions-urge-pm-to-ditch-plans-for-third-heathrow-runway",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T18:09:21+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/dec/02/five-uk-trade-unions-urge-pm-to-ditch-plans-for-third-heathrow-runway",
+   "id": "670f013ca927",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' \u2013 video",
+   "summary": "US House lawmakers criticized Huang after a nearly 12-hour closed-door interview on Tuesday, saying he was evasive when questioned about the company's AI chip sales and links to China. House foreign affairs committee chair and Republican representative for Florida Brian Mast said Huang applied a wilful blindness for national security in his actions as CEO. The interview comes as Congress examines how Nvidia's advanced AI chips reached China despite US export restrictions and whether tougher controls are needed Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears b",
+   "url": "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T17:10:08+00:00",
+   "canon": "https://theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
+   "id": "ab7bc3046eaa",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+   "summary": "Amazon\u2019s Zoox and Google\u2019s Waymo also operate in Miami.",
+   "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T19:19:00+00:00",
+   "canon": "https://marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+   "id": "8885bbea2a57",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "What Warren Buffett can teach families about estate planning",
+   "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+   "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T19:18:00+00:00",
+   "canon": "https://marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+   "id": "e07617ded4b1",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
+   "summary": "\u201cI was gone for a couple of weeks. Sorry about that,\u201d the Nvidia CEO said in his first public appearance since becoming embroiled in a scandal.",
+   "url": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T19:02:00+00:00",
+   "canon": "https://marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
+   "id": "abc1f2967e8a",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "Sandisk\u2019s stock may be \u2018underestimated\u2019 even after this year\u2019s big rally",
+   "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk\u2019s demand and earnings.",
+   "url": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T18:44:00+00:00",
+   "canon": "https://marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+   "id": "eff67c4c789c",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
+   "summary": "Investors are moving toward a group of slower-growing companies whose profit margins are expected to improve greatly over the next two years amid signs the economy is strengthening.",
+   "url": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T18:24:00+00:00",
+   "canon": "https://marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
+   "id": "075ca433d487",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "Two people arrested in UK on suspicion of helping Iranian intelligence",
+   "summary": "Detentions are the latest of a series of cases involving suspected activity by Islamic republic",
+   "url": "https://www.ft.com/content/06f0aa6c-30b2-46d3-b480-8f56383d515c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T18:54:49+00:00",
+   "canon": "https://ft.com/content/06f0aa6c-30b2-46d3-b480-8f56383d515c?syn-25a6b1a6=1",
+   "id": "228d1925d7b8",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "Erdo\u011fan attacks jailed rival over secret Belgian university degree",
+   "summary": "Turkish opposition leader Ekrem \u0130mamo\u011flu earned an academic qualification in a bid to revive his presidential ambitions",
+   "url": "https://www.ft.com/content/54f5c2c0-ad1c-478a-848f-8c790d4b7a48?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T18:49:50+00:00",
+   "canon": "https://ft.com/content/54f5c2c0-ad1c-478a-848f-8c790d4b7a48?syn-25a6b1a6=1",
+   "id": "daab1c7d4ad4",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "Russia accuses Nato member Albania of aiding Ukraine\u2019s warship attack",
+   "summary": "Kyiv-orchestrated drone campaign sank a Kremlin warship and damaged another of its ships in Libya last month",
+   "url": "https://www.ft.com/content/4dc5cdb3-395c-4554-ac7e-4d2df6467f5a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T18:46:22+00:00",
+   "canon": "https://ft.com/content/4dc5cdb3-395c-4554-ac7e-4d2df6467f5a?syn-25a6b1a6=1",
+   "id": "29ea6c759bd3",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "England\u2019s flawed curriculum shake-up",
+   "summary": "Vocational opportunities should complement, not displace, core academic learning",
+   "url": "https://www.ft.com/content/bea9758f-f430-4ea6-801c-680d7de289ef?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T18:12:09+00:00",
+   "canon": "https://ft.com/content/bea9758f-f430-4ea6-801c-680d7de289ef?syn-25a6b1a6=1",
+   "id": "3dab8b5b49c3",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
+  },
+  {
+   "title": "UK fiscal watchdog open to revising up productivity if AI boost is proven",
+   "summary": "OBR not constrained by decision to cut its forecast should \u2018avalanche\u2019 of new research on technology prompt rethink",
+   "url": "https://www.ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T18:00:24+00:00",
+   "canon": "https://ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d?syn-25a6b1a6=1",
+   "id": "3198029c5594",
+   "first_seen": "2026-12-02T19:56:56.760251+00:00"
   }
  ],
- "updated": "2026-12-02T17:56:24.723556+00:00"
+ "updated": "2026-12-02T19:56:56.760251+00:00"
 }
