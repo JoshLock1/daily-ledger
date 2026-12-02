@@ -1,0 +1,685 @@
+{
+ "headline": "Eurozone inflation is still 3.7% as the ECB approaches a leadership change, oil swings on Hormuz tension, and strain shows in UK housing, Thames Water and the AI trade.",
+ "stories": [
+  {
+   "id": "eurozone-inflation-ecb",
+   "category": "central-banks",
+   "headline": "Eurozone inflation eases to 3.7%, still far above target, as the ECB prepares for Lagarde's exit",
+   "label": "reported",
+   "what_happened": "The Financial Times reports (headline and summary only) that eurozone consumer price inflation eased to 3.7% in November, and that it \"remains far above the ECB's 2% target\". The supplied item does not give the October figure, the market forecast or the breakdown by energy, food and services, so we cannot say how large the easing was or whether it beat expectations. Only one outlet in our evidence reports the number.\n\nSeparately, the Guardian and the FT, both citing Bloomberg News, report that Christine Lagarde, who has recently announced she is stepping down as ECB president in February, is set to be appointed this week as chair of the World Economic Forum, which would change its rules to allow it. This is reported, not yet confirmed by the WEF.\n\nThe ECB's own website published three items: an interview with board member Piero Cipollone (1 December), a Lagarde piece on financial literacy (2 December), and a new digital euro progress report (2 December). Only titles are supplied, so we do not know what any of them say.",
+   "why_happened": "The evidence does not say what drove the November reading. Possible drivers, all unconfirmed here, include energy prices, food and services costs, and base effects (comparison with the same month a year earlier). Oil has fallen sharply in the past month according to our market data, which could help later readings, but price changes feed through consumer prices with a lag.",
+   "why_matters": "An inflation rate of 3.7% is nearly double the ECB's target. The ECB's main tool is its policy interest rate, which sets the cost of borrowing across the euro area. While inflation is this far above target, there is little room to cut rates without risking the credibility of the 2% goal. A change of president in February adds uncertainty about the ECB's communication and tone, although the policy is set by a committee, not by one person.",
+   "what_next": "Watch the next ECB policy meeting and any detail on the breakdown of inflation, especially services and energy. Watch who is named as Lagarde's successor; the evidence supplied does not say. The digital euro report is a reminder that the ECB is progressing a possible central-bank digital currency, but its content is not in our evidence.",
+   "who_affected": "Eurozone households and firms (prices and borrowing costs), euro-area bond and currency markets, and ECB watchers.",
+   "key_takeaway": "Inflation is falling but at 3.7% is still well above 2%, so the ECB's job is unfinished just as its president prepares to leave.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Euro-area inflation at nearly twice target, plus a leadership transition at a major central bank, matters widely, but the evidence is thin (a headline only).",
+   "glossary": [
+    {
+     "term": "Consumer price inflation",
+     "meaning": "The yearly rate of increase in the prices of a typical basket of goods and services bought by households."
+    },
+    {
+     "term": "Base effect",
+     "meaning": "A distortion in the annual rate caused by an unusually high or low price in the same month a year earlier."
+    }
+   ],
+   "connections": [
+    "oil-hormuz-swing"
+   ],
+   "sources": [
+    {
+     "id": "72177d3b7a79",
+     "title": "Eurozone inflation eases to 3.7% in November",
+     "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T10:43:20+00:00"
+    },
+    {
+     "id": "7e10369d0c6b",
+     "title": "Lagarde set to be named World Economic Forum chair",
+     "url": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T10:35:30+00:00"
+    },
+    {
+     "id": "316108533b4b",
+     "title": "UK annual house price growth stalls in November as higher living costs and mortgage rates bite \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T09:01:44+00:00"
+    },
+    {
+     "id": "654dab05e029",
+     "title": "ECB publishes new digital euro progress report",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T09:00:00+00:00"
+    },
+    {
+     "id": "ac8ea5c48a57",
+     "title": "Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T08:40:00+00:00"
+    },
+    {
+     "id": "12cbbc0f6272",
+     "title": "Piero Cipollone: Interview with The Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-01T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "oil-hormuz-swing",
+   "category": "financial-markets",
+   "headline": "Brent crude falls sharply, then rebounds on reports of attacks near the Strait of Hormuz",
+   "label": "reported",
+   "what_happened": "Brent crude, the main international oil benchmark, closed on 30 November at $89.35 a barrel, down 6.38% on the day, 3.48% over five days and 22.22% over a month. Its 52-week range is $58.92 to $118.35, so it is now about 24% below its high but still well above its low.\n\nThe Guardian's business live blog (one outlet) reported on 1 December that oil prices rose nearly 2% as attacks increased in the Strait of Hormuz. That rise is not in our supplied closing data, which ends on 30 November, so we cannot give the new level.\n\nThe cause of the 6.38% fall on 30 November is not stated in any supplied item.",
+   "why_happened": "Not confirmed. Possible explanations include easing supply fears, weaker demand expectations, or a reversal after a spike; none is supported by the evidence. The Hormuz report suggests geopolitical risk remains a live driver of day-to-day moves.",
+   "why_matters": "The Strait of Hormuz is a narrow waterway through which a large share of the world's seaborne oil passes (background). Disruption there tends to lift oil prices and, with a lag, fuel, transport and energy costs for consumers. Oil is a key input into inflation, which links to the ECB and Bank of England debates.",
+   "what_next": "Watch whether the reported attacks escalate or fade, and whether the sharp one-month fall in Brent persists. A rebound would complicate the inflation outlook; a sustained fall would help central banks.",
+   "who_affected": "Oil importers (Europe, Asia), airlines and transport firms, energy producers, central banks and consumers.",
+   "key_takeaway": "Oil is volatile: down 22% in a month yet rising again on Hormuz attack reports, which come from a single outlet.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Oil swings of this size matter for inflation and markets, though the evidence on cause is thin.",
+   "glossary": [
+    {
+     "term": "Brent crude",
+     "meaning": "The benchmark price for oil from the North Sea, used to price much of the world's oil."
+    },
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow sea passage between Iran and Oman through which much of the Gulf's oil exports travel."
+    }
+   ],
+   "connections": [
+    "eurozone-inflation-ecb"
+   ],
+   "sources": [
+    {
+     "id": "316108533b4b",
+     "title": "UK annual house price growth stalls in November as higher living costs and mortgage rates bite \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T09:01:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk-housing-nationwide",
+   "category": "global-economy",
+   "headline": "UK house prices fall for a third month as annual growth stalls; builder Crest Nicholson gets debt breathing space",
+   "label": "confirmed",
+   "what_happened": "Nationwide, a mortgage lender, said UK house prices fell 0.2% in November from October, the third consecutive monthly fall. The average price was \u00a3273,104. Annual growth flatlined, the weakest performance in almost three years. The Guardian attributes this to higher living costs and mortgage rates; the FT calls it the latest sign of a housing market slowdown. Both outlets report the data.\n\nThe Guardian also reports that housebuilder Crest Nicholson has secured a third extension to a waiver on one of its debt tests, giving it two more months to agree a financing deal with banks including Barclays, HSBC, Lloyds and NatWest. It says talks are \"constructive\" and has been renegotiating covenants since April.",
+   "why_happened": "The Guardian cites higher living costs and mortgage rates as the main reasons. Nationwide's explanation is the supplied source for this; we have no additional detail on affordability or transactions.",
+   "why_matters": "Housing is the largest asset for most households and sensitive to interest rates. Falling prices dent confidence and spending, and weaken housebuilders' margins and ability to borrow. Crest Nicholson's repeated waivers show how stress at builders can spread to their lenders.",
+   "what_next": "Watch further house price surveys, mortgage rates, and whether Crest Nicholson agrees a financing deal within the two-month extension. The Nationwide index is one lender's measure; other indices can differ.",
+   "who_affected": "Homeowners, buyers, mortgage lenders, housebuilders and estate agents.",
+   "key_takeaway": "The UK housing market is cooling and a struggling builder is living on extensions.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Noteworthy for UK households and builders but a gradual, rather than sudden, trend.",
+   "glossary": [
+    {
+     "term": "Covenant",
+     "meaning": "A condition in a loan agreement, such as a limit on debt relative to earnings, that a borrower must meet."
+    },
+    {
+     "term": "Waiver",
+     "meaning": "Lenders' agreement not to enforce a covenant breach for a set period."
+    }
+   ],
+   "connections": [
+    "thames-water-rescue"
+   ],
+   "sources": [
+    {
+     "id": "00c471e99b15",
+     "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
+     "url": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T08:24:47+00:00"
+    },
+    {
+     "id": "07232a876d89",
+     "title": "UK house prices fall for third consecutive month, Nationwide says",
+     "url": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T07:54:05+00:00"
+    },
+    {
+     "id": "af99b49d5c62",
+     "title": "Struggling builder Crest Nicholson gets two more months to strike debt deal",
+     "url": "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T10:39:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "thames-water-rescue",
+   "category": "companies",
+   "headline": "Thames Water's creditors table a 'final' rescue offer including a government 'golden share'",
+   "label": "confirmed",
+   "what_happened": "Thames Water's creditors, who include hedge funds Elliott Management and Silver Point Capital (FT), have set out what the Guardian calls their final rescue offer after months of talks. The Guardian reports they would write off \u00a36.4bn, about 40% of their debt, inject \u00a33.5bn of equity and provide access to more than \u00a36.5bn of new debt, and give the government a \"golden share\". The BBC reports they would also set aside \u00a31.5bn to cover future fines and describes the total debt as \u00a317bn.\n\nThe Guardian says the aim is to avoid the government taking Britain's largest water company by customers into public control. Three outlets report this, based on a creditor statement; the government's response is not in our evidence.",
+   "why_happened": "Thames Water is financially distressed with heavy debts. The creditors' offer is an attempt to keep a private-sector solution and avoid state takeover, where they might lose more.",
+   "why_matters": "The outcome sets a precedent for how the costs of a failing regulated utility are split between creditors, customers and taxpayers. It matters for investors in UK infrastructure and for household water bills.",
+   "what_next": "The government's response is the key unknown: accept, negotiate or pursue special administration. Details on customer bills are not in the evidence.",
+   "who_affected": "Thames Water customers, creditors, UK infrastructure investors, government and regulators.",
+   "key_takeaway": "Creditors accept a big write-off to avoid nationalisation, but the government has yet to respond.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Significant for UK utilities and investor confidence, though domestically focused.",
+   "glossary": [
+    {
+     "term": "Golden share",
+     "meaning": "A special share that gives its holder (here the government) veto or special rights regardless of size of stake."
+    },
+    {
+     "term": "Write-off",
+     "meaning": "A creditor agrees to cancel part of a debt it is owed."
+    }
+   ],
+   "connections": [
+    "uk-housing-nationwide"
+   ],
+   "sources": [
+    {
+     "id": "7575f90e93d0",
+     "title": "Thames Water creditors put forward \u00a310bn \u2018final\u2019 rescue offer",
+     "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T08:10:02+00:00"
+    },
+    {
+     "id": "a33dbfc53447",
+     "title": "Thames Water's lenders submit last ditch rescue plan",
+     "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-01T09:37:26+00:00"
+    },
+    {
+     "id": "d6d037a0d5c4",
+     "title": "Thames Water creditors offer government \u2018golden share\u2019 in rescue plan",
+     "url": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T07:55:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-boom-doubts",
+   "category": "financial-markets",
+   "headline": "AI trade shows mixed signals: OpenAI funding doubts, a $500bn miners hit, record Korean chip exports",
+   "label": "reported",
+   "what_happened": "The FT reports (headlines/summaries) that OpenAI's investors are increasingly concerned about its valuation and ability to raise cash; it has struggled to complete a funding round even after scaling back its price tag and target. Separately, the FT says the world's biggest miners have suffered a $500bn hit as the \"AI boom fades\", with the MSCI metals and mining index down more than a quarter since peaking in August.\n\nIn contrast, CNBC reports South Korea's exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.\n\nOn encryption, the FT and BBC report that Anthropic says it found a theoretical way to solve complex maths used in encryption; the BBC says Anthropic states there are no consequences for today's security systems but it raises questions about future security. MarketWatch says rumours of a breakthrough may be premature, analysts say, and other drivers explained Monday's cybersecurity rally.",
+   "why_happened": "Not established by the evidence. The miners' link to AI is the FT's framing (demand for metals tied to data centres), which is an interpretation. Chip demand clearly remains strong in Korean trade data.",
+   "why_matters": "AI investment has been a major driver of equity markets and capital spending. If funding for the largest AI firms becomes harder, suppliers and commodity producers could be affected. Strong chip exports show the physical build-out continues, so signals are divergent.",
+   "what_next": "Watch OpenAI's funding round outcome, the metals index, and further analysis of Anthropic's claim. One-outlet items should be treated with caution.",
+   "who_affected": "AI companies and investors, chipmakers, miners, South Korea's economy, cybersecurity firms.",
+   "key_takeaway": "Demand for AI chips is booming but financing of the biggest AI developers and related commodity stocks is showing strain.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Noteworthy: AI is a major market theme, but evidence is mostly headline-level.",
+   "glossary": [
+    {
+     "term": "Valuation",
+     "meaning": "The price investors put on a company, based on what they will pay for its shares."
+    },
+    {
+     "term": "MSCI metals and mining index",
+     "meaning": "A benchmark tracking the share prices of large listed metals and mining firms."
+    }
+   ],
+   "connections": [
+    "us-china-tech-controls"
+   ],
+   "sources": [
+    {
+     "id": "0ad26c8b9535",
+     "title": "OpenAI investor doubts grow over valuation and cash needs",
+     "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T05:00:22+00:00"
+    },
+    {
+     "id": "a4f603ed916b",
+     "title": "OpenAI\u2019s high-stakes fundraising",
+     "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T05:00:38+00:00"
+    },
+    {
+     "id": "bd1c03fe3b32",
+     "title": "World\u2019s biggest miners suffer $500bn hit as AI boom fades",
+     "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T05:00:28+00:00"
+    },
+    {
+     "id": "970b2efe0664",
+     "title": "South Korea exports more than double in November as chip shipments surge 265%",
+     "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-01T08:27:32+00:00"
+    },
+    {
+     "id": "0eb9be3ae75f",
+     "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+     "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T08:36:20+00:00"
+    },
+    {
+     "id": "fb8cd9684d97",
+     "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-01T08:40:34+00:00"
+    },
+    {
+     "id": "f20e2e705f18",
+     "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
+     "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-11-30T21:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "us-china-tech-controls",
+   "category": "geopolitics",
+   "headline": "US-China tech tensions: new Chinese export and investment controls, a US business warning, and Nvidia's chief faces Congress",
+   "label": "reported",
+   "what_happened": "CNBC reports China has restricted exports of humanoid robots and underlying technology, focusing on the most powerful robots, and has begun enforcing tougher outbound investment rules giving Beijing broader oversight of capital, technology and talent leaving the country. The BBC reports the US issued a rare warning over the risks of doing business in China, despite President Trump touting strong ties with Xi Jinping.\n\nThe BBC and the Guardian report that Nvidia chief executive Jensen Huang faces questions from Congress this week over an alleged Chinese spy, with the Guardian describing a more hostile mood in Washington after last month's midterms. The FT reports that UK-based Nscale's lease agreements with Chinese customers are more extensive than previously understood and face scrutiny amid new US chip controls.",
+   "why_happened": "Each side is tightening control over strategic technology. The Guardian links the hearings to the post-midterm political mood; this is the outlet's interpretation.",
+   "why_matters": "Controls on chips, robots and capital flows fragment global supply chains and raise costs and uncertainty for firms. Nvidia is among the world's most valuable companies, so political risk there could affect markets.",
+   "what_next": "Watch the congressional questioning, any new US chip rules and further Chinese controls.",
+   "who_affected": "Chip and AI firms, multinationals operating in China, robotics makers, investors.",
+   "key_takeaway": "Both Washington and Beijing are tightening technology controls even as leaders talk of good relations.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Noteworthy for global tech and trade; mostly single-source reports.",
+   "glossary": [
+    {
+     "term": "Export controls",
+     "meaning": "Government restrictions on selling certain goods or technology abroad."
+    },
+    {
+     "term": "Neocloud",
+     "meaning": "A cloud computing company specialising in renting AI computing power."
+    }
+   ],
+   "connections": [
+    "ai-boom-doubts"
+   ],
+   "sources": [
+    {
+     "id": "01f616ebc50d",
+     "title": "US issues rare warning over risks of doing business in China",
+     "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-01T01:55:03+00:00"
+    },
+    {
+     "id": "cf2835182999",
+     "title": "China restricts exports of humanoid robots \u2014 and underlying tech",
+     "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+     "source": "CNBC Markets",
+     "tier": "news",
+     "published": "2026-12-01T02:56:04+00:00"
+    },
+    {
+     "id": "9ecb46571c8e",
+     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+     "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-01T05:07:54+00:00"
+    },
+    {
+     "id": "0253d2d55cbb",
+     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-01T07:59:30+00:00"
+    },
+    {
+     "id": "ea156abbc080",
+     "title": "Will big AI regret its big Maga bet? \u2013 podcast",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T03:00:11+00:00"
+    },
+    {
+     "id": "e2d04aee0138",
+     "title": "Nscale\u2019s Chinese AI deals face scrutiny amid new US chip controls",
+     "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T05:00:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ford-cologne-closure",
+   "category": "companies",
+   "headline": "Ford to end car production in Germany with Cologne closure, losing 2,300 jobs",
+   "label": "confirmed",
+   "what_happened": "Ford announced on Tuesday it will close its Cologne Niehl plant in mid-2028, ending 100 years of car production in Germany and cutting 2,300 jobs, according to the FT and the Guardian. The plant made the Fiesta. The Guardian says Ford cut production last year, citing weak demand for the electric Capri and Explorer SUV, and links the closure to Chinese competition and a slowing EV transition.",
+   "why_happened": "The Guardian cites weak EV demand and Chinese competition. Ford's own statement is not supplied.",
+   "why_matters": "It is a further sign of pressure on European carmaking, a major employer, from lower-cost Chinese rivals and a bumpy shift to electric vehicles.",
+   "what_next": "Watch for union and government reactions and further capacity cuts across European auto.",
+   "who_affected": "Cologne workers and suppliers, German industry, European carmakers.",
+   "key_takeaway": "European car manufacturing keeps shrinking under Chinese competition and uncertain EV demand.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Notable for German industry; limited global effect.",
+   "glossary": [
+    {
+     "term": "EV transition",
+     "meaning": "The shift from petrol and diesel cars to electric vehicles."
+    }
+   ],
+   "connections": [
+    "us-china-tech-controls"
+   ],
+   "sources": [
+    {
+     "id": "84f5e9420baf",
+     "title": "Ford to end German car production after 100-year history",
+     "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T11:58:29+00:00"
+    },
+    {
+     "id": "644fc616b4fc",
+     "title": "Ford to end German car production after nearly a century",
+     "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T12:52:57+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Oil, inflation and central banks",
+   "story_ids": [
+    "oil-hormuz-swing",
+    "eurozone-inflation-ecb"
+   ],
+   "mechanism": "Oil prices feed into fuel, transport and energy bills, so sustained moves change headline inflation with a delay. A month-long fall in Brent could ease pressure on the ECB, while renewed Hormuz attacks could reverse that. With eurozone inflation at 3.7%, central banks have little room to ignore energy swings.",
+   "caveats": "The evidence does not say what is driving eurozone inflation or oil's 30 November fall; the link is plausible but unconfirmed."
+  },
+  {
+   "title": "Tighter credit and weaker housing in the UK",
+   "story_ids": [
+    "uk-housing-nationwide",
+    "thames-water-rescue"
+   ],
+   "mechanism": "High borrowing costs and living costs reduce housing demand, hurt builders reliant on bank debt, and make financing of heavily indebted firms harder. Thames Water and Crest Nicholson both show lenders renegotiating rather than enforcing.",
+   "caveats": "These are separate firms with different problems; the link is the common financing environment, which is an interpretation."
+  },
+  {
+   "title": "Technology competition reshapes trade",
+   "story_ids": [
+    "us-china-tech-controls",
+    "ai-boom-doubts",
+    "ford-cologne-closure"
+   ],
+   "mechanism": "Export controls and investment screening fragment tech supply chains, while Chinese competition pressures European manufacturers like Ford. Meanwhile AI financing is under scrutiny even as chip exports surge.",
+   "caveats": "Mostly single-source reports; Ford's closure is attributed partly to Chinese competition by the Guardian only."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "Brent crude",
+   "what_happened": "Closed at $89.35 on 30 November, down 6.38% on the day, 3.48% over five days and 22.22% over a month; 52-week range $58.92-$118.35.",
+   "significance": "A 22% fall in a month is a large move, taking oil well below its peak.",
+   "possible_drivers": [
+    {
+     "driver": "Reported attacks in the Strait of Hormuz lifted oil nearly 2% on 1 December (Guardian)",
+     "status": "confirmed"
+    },
+    {
+     "driver": "Easing supply worries or weaker demand expectations drove the 30 November fall",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Traders are weighing geopolitical risk against other forces; confidence in supply is fragile.",
+   "wider_economy": "Lower oil would ease inflation and consumer costs with a lag; renewed spikes would do the reverse.",
+   "watch_next": "Hormuz developments and the next Brent closes."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "Closed 1 December at 104.729, up 0.32% on the day, 0.39% over five days and 2.8% over a month, at its 52-week high.",
+   "significance": "A dollar at a 52-week high tightens financial conditions for dollar borrowers abroad and makes imports dearer for others.",
+   "possible_drivers": [
+    {
+     "driver": "Safe-haven demand amid geopolitical tension",
+     "status": "possible"
+    },
+    {
+     "driver": "Expectations about US interest rates and inflation (an opinion piece suggests the Fed is focused on US inflation)",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Demand for dollars is strong; the cause is not confirmed in the evidence.",
+   "wider_economy": "A strong dollar weighs on emerging markets and commodity prices priced in dollars.",
+   "watch_next": "Whether it holds above 104.7 and moves in US yields."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "Closed 28 November at $59,124, down 1.24% on the day, 3.41% over five days and 21.95% over a month, near its 52-week low of $58,559. The data lags the live market.",
+   "significance": "A near-low price after a 22% monthly fall points to weak speculative appetite.",
+   "possible_drivers": [
+    {
+     "driver": "Reduced risk appetite, linked to doubts over AI and stretched equities",
+     "status": "possible"
+    },
+    {
+     "driver": "Stronger dollar",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are less willing to hold speculative assets.",
+   "wider_economy": "Limited direct effect; a sign of risk sentiment.",
+   "watch_next": "Whether it breaks below its 52-week low."
+  }
+ ],
+ "market_relationships": "A strong dollar, falling oil and weak bitcoin could together signal a more cautious mood, but this is interpretation. The dollar at a 52-week high often coincides with pressure on dollar-priced assets such as commodities and crypto, though that has not been established here. Oil is the link to inflation: Brent is down 22% in a month, which would help central banks like the ECB over time, though the Hormuz reports show the downside can reverse. Opinion pieces in MarketWatch debate whether US stocks can rally further given the Fed's inflation focus, but these are opinion, not fact.",
+ "reports": [
+  {
+   "title": "Nationwide House Price Index, November",
+   "examines": "Monthly change in UK house prices based on Nationwide's mortgage approvals.",
+   "producer": "Nationwide Building Society, a mortgage lender.",
+   "credibility": "A widely followed index but based on one lender's mortgages, so it can differ from other indices.",
+   "key_findings": "Prices fell 0.2% month on month, third straight fall; average \u00a3273,104; annual growth flatlined, weakest in nearly three years.",
+   "statistics_mean": "Small monthly falls show a cooling market rather than a crash; flat annual growth means prices are no higher than a year ago.",
+   "implications": "Pressure on household wealth, builders and lenders; possible easing in affordability.",
+   "limitations": "One lender's data; monthly numbers are noisy and often revised.",
+   "monitor": "Other house price indices, mortgage rates and approvals.",
+   "sources": [
+    {
+     "id": "00c471e99b15",
+     "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
+     "url": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T08:24:47+00:00"
+    },
+    {
+     "id": "07232a876d89",
+     "title": "UK house prices fall for third consecutive month, Nationwide says",
+     "url": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T07:54:05+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Thinktank analysis of UK defence spending",
+   "examines": "Whether UK defence spending has surpassed its Cold War peak in real terms.",
+   "producer": "An unnamed thinktank, reported by the Guardian.",
+   "credibility": "Unclear: the thinktank is not named in the supplied summary and only one outlet reports it.",
+   "key_findings": "Defence spending rose to \u00a370.5bn in 2025, above the \u00a360.6bn reached in 1984 after adjusting to 2025 prices; the Guardian links this to cuts in aid.",
+   "statistics_mean": "Inflation-adjusted figures allow comparison across decades, but depend on the deflator chosen.",
+   "implications": "Higher defence spending competes with other budget areas and affects borrowing needs.",
+   "limitations": "Methodology and the share of GDP are not given; a share-of-GDP comparison would differ.",
+   "monitor": "Government defence funding plans and fiscal rules.",
+   "sources": [
+    {
+     "id": "1252190b2da5",
+     "title": "UK defence spending exceeded cold war peak as it rose to \u00a370.5bn in 2025, thinktank says",
+     "url": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T09:42:05+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "The 2022 European energy shock and inflation",
+   "story_ids": [
+    "eurozone-inflation-ecb",
+    "oil-hormuz-swing"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In 2022, energy prices surged after Russia's invasion of Ukraine and euro-area inflation peaked at 10.6% in October 2022. The ECB began raising rates in July 2022 after years of negative or near-zero rates.",
+   "conditions_then": "Gas and oil supply disruption, post-pandemic demand recovery and loose policy.",
+   "similarities": "Energy and geopolitics again feed into inflation, and inflation is above target.",
+   "differences": "Inflation is far lower now at 3.7%, and the evidence does not say energy is driving it; oil is down 22% in a month.",
+   "lessons": "Energy shocks can take many months to feed through and fade, so central banks watch for second-round effects.",
+   "not_a_prediction": "History is not a prediction; conditions today differ and this is general background.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-02",
+   "time_uk": "08:40",
+   "region": "Euro area",
+   "event": "Christine Lagarde publishes 'Why financial literacy matters for Europe's future'",
+   "why_matters": "Signals ECB priorities as Lagarde's term nears its end; content not supplied.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": false,
+   "sources": [
+    {
+     "id": "ac8ea5c48a57",
+     "title": "Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T08:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "time_uk": "09:00",
+   "region": "Euro area",
+   "event": "ECB publishes digital euro progress report",
+   "why_matters": "Shows how far the ECB has progressed toward a possible central bank digital currency.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": true,
+   "sources": [
+    {
+     "id": "654dab05e029",
+     "title": "ECB publishes new digital euro progress report",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T09:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time_uk": null,
+   "region": "UK",
+   "event": "First bids due for TG Jones (former WH Smith high street chain)",
+   "why_matters": "Owner Modella suggests a buyer may need to cut stores from about 350 to about 200; a test of UK high street retail.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": false,
+   "sources": [
+    {
+     "id": "8d8d4e2b59b4",
+     "title": "TG Jones owner suggests 100 more stores may need to close",
+     "url": "https://www.theguardian.com/business/2026/dec/01/tg-jones-owner-suggests-100-more-stores-may-need-to-close-modella-capital",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-01T07:00:17+00:00"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "name": "Trimmed-mean and median inflation (underlying inflation measures)",
+  "level": "advanced",
+  "meaning": "Statistical measures of inflation that strip out the most extreme price movements across the basket, rather than excluding fixed categories like food and energy as 'core' inflation does.",
+  "how_it_works": "Take every item in the consumer price basket and rank them by their price change. A trimmed mean discards a set share of the largest increases and largest falls, then averages the rest; the median takes the middle item. Because it varies which items are dropped each month, it does not assume food and energy are always the noisy ones. Central banks such as the Bank of Canada publish such measures (background).",
+  "why_matters": "Headline inflation can be knocked about by one-off swings in oil or food. Underlying measures aim to show the persistent trend that policy should respond to, and can reveal whether price pressures are broad or concentrated.",
+  "example": "If oil falls 20% and a few volatile items rise sharply, headline inflation may jump or drop. A trimmed mean ignores those tails and shows the typical rate across most goods and services.",
+  "relates_to_today": "Eurozone inflation is 3.7% while oil moves sharply; an FT piece today argues the Fed should follow Canada in measuring underlying inflation. Such measures would help judge whether 3.7% reflects temporary energy swings or broad pressure."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-02",
+ "generated": "2026-12-02T09:37:29.304832+00:00",
+ "evidence_items": 208,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}

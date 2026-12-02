@@ -320,17 +320,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Europe plans to catch the next computer chip wave",
-   "summary": "Europe hopes to be a leader in a new generation of computer chips which use light to process data.",
-   "url": "https://www.bbc.co.uk/news/articles/cqglwjd450k0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-18T00:00:24+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cqglwjd450k0o?at_medium=RSS&at_campaign=rss",
-   "id": "26439ca76602",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Welfare cuts: What's been happening with Pip and universal credit?",
    "summary": "The government commissioned a review into Pip last year after it was forced to water down planned cuts to benefits.",
    "url": "https://www.bbc.co.uk/news/articles/cj924xvzrr2o?at_medium=RSS&at_campaign=rss",
@@ -925,28 +914,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Record diesel prices drive UK inflation to 1-year high of 3.6%",
-   "summary": "It put the U.K.'s annual inflation rate at a 1-year high.",
-   "url": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-18T07:57:37+00:00",
-   "canon": "https://cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
-   "id": "c31e4ba326c1",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Japan exports in October surge 20.5%, beating estimates on robust chip shipments",
-   "summary": "Semiconductor shipments spiked almost 50% year on year.",
-   "url": "https://www.cnbc.com/2026/11/18/japan-exports-october-imports-chips.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-18T00:35:31+00:00",
-   "canon": "https://cnbc.com/2026/11/18/japan-exports-october-imports-chips.html",
-   "id": "73c0d6f6d6ce",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
    "summary": "Kevin Warsh sees AI at a turning point. He faces tough questions on jobs and interest rates.",
    "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
@@ -1131,28 +1098,6 @@
    "published": "2026-11-18T15:13:39+00:00",
    "canon": "https://cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
    "id": "2085c00ea8b0",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Putin says EU is losing industry, falling behind competition, ahead of meeting with Trump and Xi",
-   "summary": "Putin used the speech to emphasize Russia's economic resilience despite U.S. sanctions, and played up opportunities for APEC members in the country.",
-   "url": "https://www.cnbc.com/2026/11/18/putin-apec-eu-trump-xi-meeting.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-18T08:29:35+00:00",
-   "canon": "https://cnbc.com/2026/11/18/putin-apec-eu-trump-xi-meeting.html",
-   "id": "a0dc2ed2efec",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Three things to watch as Trump, Xi and Putin meet in China",
-   "summary": "U.S. President Donald Trump, Chinese President Xi Jinping and Russian President Vladimir Putin are set to meet in Shenzhen alongside an APEC leaders' meeting.",
-   "url": "https://www.cnbc.com/2026/11/18/apec-trump-xi-putin-shenzhen.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-18T06:04:39+00:00",
-   "canon": "https://cnbc.com/2026/11/18/apec-trump-xi-putin-shenzhen.html",
-   "id": "b2a0e78596ee",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -1890,28 +1835,6 @@
    "published": "2026-11-20T08:30:00+00:00",
    "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
    "id": "abc7c59f4101",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Boris Vuj\u010di\u0107: Financial Stability Review - November 2026",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-18T09:00:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-   "id": "17153b2f9466",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-18T09:00:00+00:00",
-   "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-   "id": "db2e9ca68d6d",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -10680,7 +10603,524 @@
    "canon": "https://ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
    "id": "61c36adf71a5",
    "first_seen": "2026-12-01T23:47:15.886635+00:00"
+  },
+  {
+   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+   "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T00:09:36+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "id": "b818ed47b06d",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+   "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T05:55:50+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "id": "0626ba429812",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+   "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T04:45:43+00:00",
+   "canon": "https://bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "id": "8367868fa2dc",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Could hackers take control of your car?",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T00:49:42+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "id": "0d37612dcb38",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "New Citizens Advice hub opens after demand",
+   "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet caf\u00e9.",
+   "url": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T06:23:57+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
+   "id": "21d69d15dbbf",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Christmas toy exchange cancelled over venue woes",
+   "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
+   "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T06:14:05+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
+   "id": "80bcf5f91162",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "'Soaring cost has forced us to stop selling fuel'",
+   "summary": "Garage owners in East Taphouse say they can no longer cover their running costs.",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T06:11:33+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss",
+   "id": "76f9c5e73e2d",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Warren Buffett: Not your average billionaire",
+   "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+   "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T05:40:18+00:00",
+   "canon": "https://bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+   "id": "f7f99b2c3fe7",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Tributes pour in for famed investor Warren Buffett, who dies aged 96 \u2013 business live",
+   "summary": "Politicians, business titans and philanthropists express deep respect for \u2018sage of Omaha\u2019 Here is Warren Buffett\u2019s first tax return from 1944 that he filed when he was 14 and delivering newspapers. Buffett bought his first shares when he was 11; and filed his first tax return aged 14. Continue reading...",
+   "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T09:13:20+00:00",
+   "canon": "https://theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
+   "id": "e8bb0eeae457",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Strictly and Star Wars studio Elstree \u2018could shut if homes plan goes ahead\u2019",
+   "summary": "Exclusive: Developer\u2019s plan for 14-storey block of flats poses \u2018direct risk\u2019 to production, says 100-year-old studio The production studio behind Star Wars, EastEnders and Strictly Come Dancing has said it faces closure if plans to build a 14-storey block of flats overlooking the site are approved. Elstree Film Studios in Hertfordshire, which is celebrating its centenary this year, said the plans it had seen for the development of 583 homes could force it to close its 5.3-hectare (13-acre) site permanently. Continue reading...",
+   "url": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T07:00:26+00:00",
+   "canon": "https://theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
+   "id": "7bd5a473828f",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "EVs outsell petrol cars in EU over a full year for the first time",
+   "summary": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries Electric cars have outsold petrol cars in the EU for a full year for the first time, in what analysts have called a milestone in the global shift to cleaner vehicles. Battery electric vehicles (BEVs) rose to 23% of new car registrations in the EU in the 12 months to October 2026, while petrol cars fell to 22%, according to Ember, an energy thinktank. Continue reading...",
+   "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T07:00:23+00:00",
+   "canon": "https://theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+   "id": "92afbf1549d6",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips \u2013 and why it still needs them",
+   "summary": "Allegations Nvidia\u2019s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm\u2019s advanced computing chips were diverted to China in violation of US law. The grilling follows revelations that Huang may have been the target of a Chinese espionage operation, which exploited his affair with a suspected intelligence asset, Alice Huang (no relation). Continue reading...",
+   "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T00:50:46+00:00",
+   "canon": "https://theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+   "id": "ad57fdb92abc",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Wave of \u2018homelessness tycoons\u2019 making millions from housing crisis in England, report finds",
+   "summary": "Councils spent \u00a3768m in a year with intermediary companies renting properties from landlords to house homeless people Soaring demand for temporary accommodation (TA) has spawned a wave of \u201chomelessness tycoons\u201d making millions by acting as middlemen between councils and landlords, a report has found. The research from Reclaiming our Regional Economies found that in 2025-26 councils spent \u00a3768m with 237 intermediary companies that are turning \u201cpublic money into private wealth\u201d through a growing \u201crent-to-rent\u201d market. Continue reading...",
+   "url": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T00:01:15+00:00",
+   "canon": "https://theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
+   "id": "804e6843af1e",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "\u2018A line in the sand\u2019: how Andy Burnham woke up to AI risks",
+   "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to \u201cdraw a line in the sand\u201d over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions\u2019 IT systems over the weekend seemed to have rattled the British prime ministerand he was talking with urgency about preventing \u201cpotentially significant consequences for harm\u201d. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T07:00:26+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+   "id": "5417b67e5d0f",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europe. Isn\u2019t it time we really hit back? | Simon Tisdall",
+   "summary": "Sabotage and disinformation attributed to the Kremlin is sharply increasing. The best defence for democratic Europe is attack No one can say they weren\u2019t warned. Britain\u2019s spy chiefs, security agencies and military leaders have grown alarmingly vocal in the course of the past year over what all agree is the escalating hybrid warfare threat from Russia, and to a lesser extent, Iran and China. Whether the issue is sabotage or arson, defrosting freezers, drone attacks on airports, proxy death squads, spy ships, undersea cable-cutting, political influence-peddling, industrial espionage, online dis",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/02/russia-escalating-hybrid-warfare-europe-hit-back",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T07:00:24+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/02/russia-escalating-hybrid-warfare-europe-hit-back",
+   "id": "1aec558e4ae9",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Millions in Africa are still dying from HIV. Why? Because there is not enough profit in treating it | Owen Jones",
+   "summary": "In the rich world, the virus stopped being a death sentence 30 years ago. But the pharma giants still influence decisions about who benefits from medical progress \u2013 and who doesn\u2019t The virus killed 100 times as many people as terrorism last year. Over half a million people in 2025 \u2013 more than one a minute \u2013 including 61,000 children under the age of 15. Six in 10 of those deaths were in sub-Saharan Africa. Many could have been prevented. But this is no new, devastating virus. It\u2019s HIV, which medical science learned to stop being a death sentence 30 years ago. Right now, those living with HIV c",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/02/millions-africa-dying-hiv-not-enough-profit-treating-it",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T06:00:24+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/02/millions-africa-dying-hiv-not-enough-profit-treating-it",
+   "id": "3f561306592c",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+   "summary": "Rare outage that delayed and canceled thousands of US flights happened after failed installation of fiber optic line The communications outage that saw flights cancelled across the US last month was caused by the bad installation of a new router on a fiber optic line, the head of the Federal Aviation Administration has told Congress. Administrator Bryan Bedford revealed that the installation of a single device in a remote location in El Dorado, Arkansas, created a cascading flood of messages that overwhelmed the FAA network. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T18:36:16+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+   "id": "a85c4be18caa",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "London restaurant wins noise row with neighbour over \u2018chatter and singing\u2019 on terrace",
+   "summary": "Owners of Italian restaurant La Famiglia, which opened in 1975, say complaint from resident who arrived in 2024 was \u2018incredibly difficult\u2019 The clattering of cutlery and the joyful singing of \u201cHappy Birthday\u201d have been heard from the terrace of the cheerful London Italian restaurant La Famiglia since 1975. But these happy noises have become a cause of great anger for one local resident, who moved into a property behind the terrace of the Chelsea restaurant in 2024. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/01/london-italian-restaurant-la-famiglia-wins-noise-row-neighbour",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-01T14:14:28+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/dec/01/london-italian-restaurant-la-famiglia-wins-noise-row-neighbour",
+   "id": "7abfd24c1337",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "\u2018Anybody could be in here. Nobody cares\u2019: how Wetherspoons survives the culture wars \u2013 despite the Tim Martin effect",
+   "summary": "One of Britain\u2019s best-loved pub chains also has one of its most divisive bosses, an ardent Eurosceptic who has threatened to bar Andy Burnham. What keeps the drinkers flocking to its 800-plus locations? We asked regulars in Folkestone Even in this era of culture wars, it takes a lot to get #BoycottWetherspoons trending. It happened in 2019, when the resolutely pro-Brexit stance of JD Wetherspoon\u2019s founder, Tim Martin, stoked the ire of remainers. And it happened again this winter, after one pub, the Star in Gosport, Hampshire, denied entry to some individuals, ostensibly because they were wear",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/02/how-wetherspoons-survives-culture-wars-tim-martin-effect",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T05:00:21+00:00",
+   "canon": "https://theguardian.com/lifeandstyle/2026/dec/02/how-wetherspoons-survives-culture-wars-tim-martin-effect",
+   "id": "fa35454d0b72",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom",
+   "summary": "Billionaire investor gave shareholders his best business advice in his pithy annual letters \u2013 here\u2019s a pick of his sharpest tips Warren Buffett, investor and philanthropist, dies aged 96 Warren Buffett, the billionaire investor who died on Tuesday aged 96, entertained and educated shareholders in his Berkshire Hathaway conglomerate for many years with pithy annual letters outlining the firm\u2019s performance. Every year since 1965, he updated his investors on the journey as Berkshire morphed from a \u201cstruggling northern textile business\u201d with $25m of shareholder equity when Buffett took over, to a ",
+   "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T01:31:11+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+   "id": "ed61bce35cca",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-02T08:28:24+00:00",
+   "canon": "https://cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "id": "af2a444b1f0c",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "The six deals that shaped Buffett\u2019s career",
+   "summary": "How the billionaire\u2019s savvy dealmaking built Berkshire Hathaway into an empire",
+   "url": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T07:33:28+00:00",
+   "canon": "https://ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+   "id": "9969e93a2f61",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "US futures fall after Huang\u2019s testimony in Washington",
+   "summary": "South Korea\u2019s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+   "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T07:00:51+00:00",
+   "canon": "https://ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+   "id": "3281231cec18",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "How tight are US financial conditions, actually?",
+   "summary": "The Federal Reserve can\u2019t outsource monetary policy",
+   "url": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T06:30:01+00:00",
+   "canon": "https://ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1",
+   "id": "e6a51b6bb064",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Nato looks to bolster its deterrence as Russia escalates attacks on Europe",
+   "summary": "Also in this newsletter: Brussels set to overhaul energy security plans",
+   "url": "https://www.ft.com/content/fb3f3669-50b9-4974-9987-13cd34cb9053?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T06:00:01+00:00",
+   "canon": "https://ft.com/content/fb3f3669-50b9-4974-9987-13cd34cb9053?syn-25a6b1a6=1",
+   "id": "8830697ee58f",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "China hits back at US over business \u2018risk\u2019 warning",
+   "summary": "Tensions have been building between the superpowers over access to rare earths and export controls",
+   "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:57:52+00:00",
+   "canon": "https://ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1",
+   "id": "4b0fabcd618a",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Huang admits Nvidia chips were smuggled into China",
+   "summary": "Heads of House committees accuse tech group\u2019s chief of being naive about US national security concerns",
+   "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:14:33+00:00",
+   "canon": "https://ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+   "id": "4d673a749020",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Trump\u2019s diesel deal with Putin \u2018dead in the water\u2019 as last tanker changes course",
+   "summary": "US president\u2019s plan for Russian imports to ameliorate surge in inflation falls flat",
+   "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:01:01+00:00",
+   "canon": "https://ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+   "id": "4262e18f8678",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Donor to Angela Rayner has a stake in freehold investment company",
+   "summary": "Soha Alsadek made the \u00a325,000 donation in April before the MP returned to cabinet as housing secretary",
+   "url": "https://www.ft.com/content/f816ba1b-e538-450c-b1bf-1bc3239eab94?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:21+00:00",
+   "canon": "https://ft.com/content/f816ba1b-e538-450c-b1bf-1bc3239eab94?syn-25a6b1a6=1",
+   "id": "27296aa8eb97",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Palantir chief\u2019s tax residency in Liechtenstein draws scrutiny",
+   "summary": "Alex Karp benefits from a \u2018lump sum\u2019 regime based on living expenses and has secured an exemption from restrictive property laws",
+   "url": "https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:21+00:00",
+   "canon": "https://ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1",
+   "id": "e9fb92dbf56b",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "The sound and the fury of Weil\u2019s collapse",
+   "summary": "The law firm\u2019s internal issues left it utterly unable to cope with the new realities of Big Law",
+   "url": "https://www.ft.com/content/833ce6dd-e6d3-418a-9f14-eb5bc382ae10?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:21+00:00",
+   "canon": "https://ft.com/content/833ce6dd-e6d3-418a-9f14-eb5bc382ae10?syn-25a6b1a6=1",
+   "id": "cf541e222ed3",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Business hopes rise from Spain\u2019s political shift but there is a problem",
+   "summary": "Plans to restrict immigration might affect growth of the economy",
+   "url": "https://www.ft.com/content/d5533585-8387-4584-a663-ba3d428e0ccd?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:21+00:00",
+   "canon": "https://ft.com/content/d5533585-8387-4584-a663-ba3d428e0ccd?syn-25a6b1a6=1",
+   "id": "01e3e2645768",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Qantas turns to weight-saving hollow cutlery on 22-hour Sydney-London flight",
+   "summary": "Innovation is the latest attempt by carriers to save fuel as Iran war drives prices higher",
+   "url": "https://www.ft.com/content/7f63f62b-31d9-4dcb-a8f5-f060589c21f5?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:12+00:00",
+   "canon": "https://ft.com/content/7f63f62b-31d9-4dcb-a8f5-f060589c21f5?syn-25a6b1a6=1",
+   "id": "98d2ab8c228d",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Stamp duty is just another reason to avoid UK shares",
+   "summary": "The planned departure of caterer Compass to the US market reminds investors like me why we hate the damaging transaction tax",
+   "url": "https://www.ft.com/content/bf0f3557-548e-42e6-8d6f-b21b229f9808",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:12+00:00",
+   "canon": "https://ft.com/content/bf0f3557-548e-42e6-8d6f-b21b229f9808",
+   "id": "bc17e032372f",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Ukraine\u2019s shadow war in the Mediterranean",
+   "summary": "The sinking of Russian corvette Merkury exposes covert conflict between Moscow and Kyiv in fractured Libya",
+   "url": "https://www.ft.com/content/e1856f52-c546-4e3a-b7d9-59169351ee94?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:12+00:00",
+   "canon": "https://ft.com/content/e1856f52-c546-4e3a-b7d9-59169351ee94?syn-25a6b1a6=1",
+   "id": "57c2487820df",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "How to stop the scam surge",
+   "summary": "Challenging fraud demands closer co-operation between banks and social media companies",
+   "url": "https://www.ft.com/content/abe6407a-617b-4e3d-a32b-5d0f31110e30?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:12+00:00",
+   "canon": "https://ft.com/content/abe6407a-617b-4e3d-a32b-5d0f31110e30?syn-25a6b1a6=1",
+   "id": "bd18c1d62eef",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "AI makes Black Friday an even darker moment for retailers",
+   "summary": "Advent of discount-hunting agents could make seasonal spend-fest more painful for sector",
+   "url": "https://www.ft.com/content/3386b6f1-619d-4fa9-9600-846649e1ee1b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:12+00:00",
+   "canon": "https://ft.com/content/3386b6f1-619d-4fa9-9600-846649e1ee1b?syn-25a6b1a6=1",
+   "id": "3293d4831f22",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Made in Singapore: meet the local artisans carving out their own space",
+   "summary": "From ceramics and luxury leather goods to bean-to-bar chocolate, the city-state\u2019s independent makers are giving traditional craftsmanship a contemporary twist",
+   "url": "https://www.ft.com/content/2aad918e-e758-4023-a3f3-a497cbaad1d0",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:03+00:00",
+   "canon": "https://ft.com/content/2aad918e-e758-4023-a3f3-a497cbaad1d0",
+   "id": "9dd93db0616f",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Carrickmacross lace: a centuries-old craft with a future",
+   "summary": "Ireland\u2019s lace heritage is being reimagined in couture, thanks to the women devoted to making it by hand",
+   "url": "https://www.ft.com/content/b0650137-6421-4452-b14e-d34173ba79d5",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:03+00:00",
+   "canon": "https://ft.com/content/b0650137-6421-4452-b14e-d34173ba79d5",
+   "id": "7baf427f2295",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "The UK university courses filled entirely by Chinese students",
+   "summary": "Cohort now makes up more than 90 per cent of enrolments on around 20 postgraduate programmes each year",
+   "url": "https://www.ft.com/content/23d9e67e-d274-4065-a10e-005d265b7cea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:03+00:00",
+   "canon": "https://ft.com/content/23d9e67e-d274-4065-a10e-005d265b7cea?syn-25a6b1a6=1",
+   "id": "d0459f1ceeaa",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Downsizing? No, we\u2019re retired and upsizing",
+   "summary": "The full family descending for the festive season is just one argument in the case for more, not less, space",
+   "url": "https://www.ft.com/content/c0f131d9-9749-49d4-bd5a-489e5ef91d5a",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:03+00:00",
+   "canon": "https://ft.com/content/c0f131d9-9749-49d4-bd5a-489e5ef91d5a",
+   "id": "c78ff70c2020",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Sant Ambroeus\u2019s high-fashion birthday party",
+   "summary": "The Milanese restaurant group celebrates two milestones in Paris",
+   "url": "https://www.ft.com/content/c2802e9b-cac6-4e9c-81a6-6b13e535e298",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:03+00:00",
+   "canon": "https://ft.com/content/c2802e9b-cac6-4e9c-81a6-6b13e535e298",
+   "id": "a6d82d68f917",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "The power of the pollera",
+   "summary": "Celebrating the style, sass and skirts of Las Cholitas Luchadoras",
+   "url": "https://www.ft.com/content/5395d353-4b3e-457d-8455-1f6850d619aa",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:03+00:00",
+   "canon": "https://ft.com/content/5395d353-4b3e-457d-8455-1f6850d619aa",
+   "id": "373102a99fa4",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "UK seeks to treat Indian qualifications as equal to ease auditor shortage",
+   "summary": "Recognising accounting qualifications would make it easier for immigrant professionals to lead complex audits",
+   "url": "https://www.ft.com/content/62da2063-507e-4442-ab92-d26d83969a83?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:03+00:00",
+   "canon": "https://ft.com/content/62da2063-507e-4442-ab92-d26d83969a83?syn-25a6b1a6=1",
+   "id": "509f332674ad",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Warren Buffett dies at 96",
+   "summary": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
+   "url": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T05:00:00+00:00",
+   "canon": "https://ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1",
+   "id": "465554604856",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "ECB publishes new digital euro progress report",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-02T09:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "id": "654dab05e029",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
+  },
+  {
+   "title": "Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-02T08:40:00+00:00",
+   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "id": "ac8ea5c48a57",
+   "first_seen": "2026-12-02T09:37:29.304832+00:00"
   }
  ],
- "updated": "2026-12-01T23:47:15.886635+00:00"
+ "updated": "2026-12-02T09:37:29.304832+00:00"
 }
