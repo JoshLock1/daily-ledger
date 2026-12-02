@@ -1068,17 +1068,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Tech outages are causing people to panic-buy. Costco is benefiting, Mizuho says",
-   "summary": "Shoppers are spending more at Costco as tech outages turn into a race to get emergency goods.",
-   "url": "https://www.cnbc.com/2026/11/18/tech-outage-costco-panic-buying.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-18T16:33:14+00:00",
-   "canon": "https://cnbc.com/2026/11/18/tech-outage-costco-panic-buying.html",
-   "id": "0b099b2a6205",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "JPMorgan is working on AI agent transactions that don\u2019t involve humans",
    "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
    "url": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
@@ -1230,28 +1219,6 @@
    "published": "2026-11-19T16:19:45+00:00",
    "canon": "https://theconversation.com/elizabeth-holmes-went-from-a-startup-darling-to-powerful-seductress-these-gendered-portrayals-profited-investors-296733",
    "id": "2af93210310f",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "The philosophical reason AI Christmas ads leave audiences feeling cold",
-   "summary": "In response to AI anxiety, several brands have taken to detailing the human processes behind their animated Christmas ads.",
-   "url": "https://theconversation.com/the-philosophical-reason-ai-christmas-ads-leave-audiences-feeling-cold-296365",
-   "source": "The Conversation Economy",
-   "tier": "analysis",
-   "published": "2026-11-18T16:02:21+00:00",
-   "canon": "https://theconversation.com/the-philosophical-reason-ai-christmas-ads-leave-audiences-feeling-cold-296365",
-   "id": "4ab6fea6270c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Expect to see fewer and smaller potatoes this Christmas \u2013 it\u2019s the \u2018worst harvest since 1950s\u2019",
-   "summary": "Fewer British farmers could stop planting potatoes as prices are constantly in flux. Difficult weather conditions are part of the problem.",
-   "url": "https://theconversation.com/expect-to-see-fewer-and-smaller-potatoes-this-christmas-its-the-worst-harvest-since-1950s-295934",
-   "source": "The Conversation Economy",
-   "tier": "analysis",
-   "published": "2026-11-18T15:46:10+00:00",
-   "canon": "https://theconversation.com/expect-to-see-fewer-and-smaller-potatoes-this-christmas-its-the-worst-harvest-since-1950s-295934",
-   "id": "dbc30f9f61b1",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -11604,7 +11571,172 @@
    "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
    "id": "93dedeb43b0e",
    "first_seen": "2026-12-02T15:21:02.915822+00:00"
+  },
+  {
+   "title": "Decision on Rosebank oil field likely to be pushed into next year",
+   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-02T17:11:36+00:00",
+   "canon": "https://bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "id": "2510de625ef1",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Rosebank oilfield decision looks likely to be postponed until 2027",
+   "summary": "Energy secretary has not yet told regulators whether she wants to approve project that has split Labour party UK politics live \u2013 latest updates The energy secretary has not yet told regulators whether she wants to approve the Rosebank oilfield, the Guardian has learned, meaning the final decision will most likely be postponed until 2027. Government sources had said Miatta Fahnbulleh would announce the final decision before Christmas, after weeks of internal battles within the Labour party over whether to drill in the UK\u2019s biggest undeveloped field. Continue reading...",
+   "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T17:33:54+00:00",
+   "canon": "https://theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+   "id": "c66e43e99166",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+   "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of government warnings to stock up on food and water in case of a disaster, officials are now urging the public to think about how they would access their money if an incident took their bank out of action. Continue reading...",
+   "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T15:27:49+00:00",
+   "canon": "https://theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+   "id": "12433f37e350",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Warren Buffett will be remembered for his killer zingers as much as his economic prowess",
+   "summary": "Berkshire Hathaway boss\u2019s annual shareholder letters contained gems that would be quoted for years When Warren Buffett\u2019s annual letter to Berkshire Hathaway\u2019s shareholders dropped each February, the first journalistic job was to find the zinger \u2013 the often earthy, but always crafted, gem that would be quoted for years. There was always a zinger. \u201cYou only find out who is swimming naked when the tide goes out,\u201d was Buffett\u2019s famous verdict, in his letter covering 2001 , on the dotcom crash and the exposure of the undercapitalised and overhyped losers. Continue reading...",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-02T16:48:36+00:00",
+   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
+   "id": "595429d2fee9",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
+   "summary": "In his testimony, the Nvidia CEO often said, \u201cI don\u2019t know, I do not recall,\u201d according to one House committee chair.",
+   "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T17:47:00+00:00",
+   "canon": "https://marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "id": "27730cb3b2a3",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+   "summary": "\u201cBuying a home is a key event for many couples as they consider engagement,\u201d Signet\u2019s CEO says.",
+   "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-02T16:00:00+00:00",
+   "canon": "https://marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+   "id": "22f5956221e1",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Tackling the UK\u2019s Neet issue is just one part of its bigger economic puzzle",
+   "summary": "The welfare system is going to get even more expensive.",
+   "url": "https://theconversation.com/tackling-the-uks-neet-issue-is-just-one-part-of-its-bigger-economic-puzzle-297170",
+   "source": "The Conversation Economy",
+   "tier": "analysis",
+   "published": "2026-12-02T17:04:19+00:00",
+   "canon": "https://theconversation.com/tackling-the-uks-neet-issue-is-just-one-part-of-its-bigger-economic-puzzle-297170",
+   "id": "8f8a2ba89c85",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "UK decision on Rosebank oilfield unlikely until next year",
+   "summary": "Controversial project has become a symbol of clash between priorities of economic growth and tackling climate change",
+   "url": "https://www.ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T17:38:10+00:00",
+   "canon": "https://ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1",
+   "id": "d2c1b241d0f7",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Prudent banking is undermining our national security",
+   "summary": "Defence companies can struggle to access credit, despite the urgent need to upgrade kit and capacity",
+   "url": "https://www.ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T17:30:33+00:00",
+   "canon": "https://ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
+   "id": "267677c939a9",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Huang urges faster AI development in first public appearance since Nvidia crisis",
+   "summary": "Chief executive appeared to make light of brief exile from chipmaker at Washington conference",
+   "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T17:24:23+00:00",
+   "canon": "https://ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+   "id": "4bc87036dcb8",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "UK and EU plan to award youth mobility places by lottery",
+   "summary": "Unpublished text of Youth Experience Scheme says capitals could allocate visas either by ballot or on a first-come, first-served basis",
+   "url": "https://www.ft.com/content/e00db682-3482-4730-8f94-d69b71628f97?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T16:54:08+00:00",
+   "canon": "https://ft.com/content/e00db682-3482-4730-8f94-d69b71628f97?syn-25a6b1a6=1",
+   "id": "13c3c0068d9c",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "\u2018Pervert glasses\u2019 and my part in their (I hope) downfall",
+   "summary": "Images and videos taken without consent on smart glasses are a gift for those who want to exploit women and girls online",
+   "url": "https://www.ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T16:26:45+00:00",
+   "canon": "https://ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26?syn-25a6b1a6=1",
+   "id": "19e6598eefd0",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Ministry of Defence says it did not overpay for falsely marketed explosives",
+   "summary": "Top civil servant writes to MPs following FT investigation into procurement for Ukraine",
+   "url": "https://www.ft.com/content/3e454289-e7b8-4d50-bb81-9ef526a6cfca?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-02T15:42:54+00:00",
+   "canon": "https://ft.com/content/3e454289-e7b8-4d50-bb81-9ef526a6cfca?syn-25a6b1a6=1",
+   "id": "b2bd29638bc8",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Boris Vuj\u010di\u0107: Effective macroprudential policy in an uncertain world",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-02T17:30:00+00:00",
+   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "id": "75e6430cb2d4",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
+  },
+  {
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-02T16:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "id": "e7a0240e229d",
+   "first_seen": "2026-12-02T17:56:24.723556+00:00"
   }
  ],
- "updated": "2026-12-02T15:21:02.915822+00:00"
+ "updated": "2026-12-02T17:56:24.723556+00:00"
 }
