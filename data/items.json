@@ -914,17 +914,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Peterson: Nvidia\u2019s leadership crisis tests the chipmaker\u2019s role as the \u2018central bank of AI\u2019",
-   "summary": "The tech giant's web of ties to other companies is raising the possibility that it could do far-reaching economic and financial damage.",
-   "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-19T20:21:10+00:00",
-   "canon": "https://cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
-   "id": "0e730761e0d6",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Kalshi daily volume of \u2018perps\u2019 trading begins to top its prediction markets",
    "summary": "The product, the first one beyond event contracts, was introduced in May.",
    "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
@@ -13155,7 +13144,216 @@
    "canon": "https://ft.com/content/3b1d5269-2ed6-452b-9945-f52a70ff1828?syn-25a6b1a6=1",
    "id": "eca9e6a69a1f",
    "first_seen": "2026-12-03T19:59:36.459661+00:00"
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-03T21:35:35+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "id": "d2f71ea38afa",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Sure, the Greens would win seats if Labour approves Rosebank. But the climate vandals would win too | Zack Polanski",
+   "summary": "The decision has reportedly been delayed until next year, but to drill for 500m extra barrels of oil would betray everything our PM has apparently stood for until now Prime ministers face many agonising choices over the course of their leadership. I have sympathy for the sheer weight of decisions that must burden our PM every day, but quite frankly, the decision on whether or not to approve more drilling in the North Sea\u2019s Rosebank oil and gas field should be a no-brainer. It must be stopped. Rosebank will do nothing to lower UK energy bills and would mean burning through our legally binding c",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/03/greens-win-seats-labour-rosebank-climate-vandals",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T12:00:50+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/03/greens-win-seats-labour-rosebank-climate-vandals",
+   "id": "c8d6f37f3306",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "What are the concerns about encryption and what secrets are at stake?",
+   "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are weakening protections for sensitive information. \u201cDo not ignore this,\u201d said one leading cybersecurity figure. Here we answer some key questions about the latest AI advances and what they mean for the security of the digital systems that underpin much of society. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T16:05:57+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+   "id": "fd86c86ddc93",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Nvidia CEO's contentious Senate hearing in three minutes \u2013 video",
+   "summary": "Senators on both sides of the aisle grilled Jensen Huang during a hearing on Thursday. Democratic and Republican lawmakers questioned the Nvidia CEO on his recent reported affairs and national security issues surrounding his company's AI chips appearing in China Continue reading...",
+   "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T19:32:26+00:00",
+   "canon": "https://theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
+   "id": "063f05894a56",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-03T21:28:10+00:00",
+   "canon": "https://cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "id": "69ec80cc8417",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "summary": "Trump said the pair discussed the economy and the labor market.",
+   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-03T21:13:49+00:00",
+   "canon": "https://cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "id": "f932a50ab1f2",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+   "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-03T21:45:58+00:00",
+   "canon": "https://cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "id": "d374f2907838",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Belief in \u2018buying the dip\u2019 is near an all-time high. Why that\u2019s a warning sign for stocks.",
+   "summary": "Investor overconfidence may signal the top of a bull market",
+   "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T21:29:00+00:00",
+   "canon": "https://marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+   "id": "9aedb242cafc",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Congress is fired up about Nvidia. Jensen Huang\u2019s Washington problems are just beginning.",
+   "summary": "Several senators who questioned Nvidia CEO Jensen Huang Thursday have called for more questioning and subpoenas.",
+   "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T21:26:00+00:00",
+   "canon": "https://marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+   "id": "1574795d1c51",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "How Warren Buffett\u2019s stock-selection strategy can live forever",
+   "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway\u2019s long-term return",
+   "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T20:36:00+00:00",
+   "canon": "https://marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+   "id": "cd8cb28e4a35",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Should you worry about AI cracking the encryption on your bank account? Here\u2019s what to know.",
+   "summary": "Tech giants are sounding the alarm on cybersecurity. Here\u2019s what consumers should do \u2014 and not do.",
+   "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T20:32:00+00:00",
+   "canon": "https://marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+   "id": "cea7e77dd90c",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Huang hammered by senators over AI chip smuggling and national security",
+   "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+   "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T21:25:23+00:00",
+   "canon": "https://ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+   "id": "2fa50dea67ff",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
+   "summary": "Manufacturer Eli Lilly says low prices in Japan are contributing to the flow of medicines to overseas markets",
+   "url": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T21:00:10+00:00",
+   "canon": "https://ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
+   "id": "99d0459dd696",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
+   "summary": "Sarah Rogers\u2019 meeting with nationalist politicians has caused unease in the region",
+   "url": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T20:28:19+00:00",
+   "canon": "https://ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
+   "id": "27eee7f91d7f",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+   "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+   "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T20:07:32+00:00",
+   "canon": "https://ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+   "id": "22015fac492b",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Record 2C of warming in November rings alarm on Earth\u2019s stability, say scientists",
+   "summary": "Pacific Ocean warming cycle fuels extreme events",
+   "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T19:37:19+00:00",
+   "canon": "https://ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
+   "id": "2f7fb000ccc4",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Syrian navy chief and military officers killed in Saudi Arabia",
+   "summary": "Incident comes weeks after Damascus began military co-operation with Riyadh as it fights back against Houthi rebels",
+   "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T18:57:27+00:00",
+   "canon": "https://ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
+   "id": "14362601fd59",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Scotland promises \u2018world\u2019s highest tax on private jets\u2019",
+   "summary": "The levy will reach almost \u00a36,000 per passenger for flights on the largest planes",
+   "url": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T18:27:01+00:00",
+   "canon": "https://ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
+   "id": "680882293b04",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
+  },
+  {
+   "title": "Kim Jong Un\u2019s cynical but skilful game",
+   "summary": "The nuclear-armed dictator is given the red-carpet treatment in China",
+   "url": "https://www.ft.com/content/1226e004-32a7-4a05-ad14-1c5134eb124c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T18:23:18+00:00",
+   "canon": "https://ft.com/content/1226e004-32a7-4a05-ad14-1c5134eb124c?syn-25a6b1a6=1",
+   "id": "012106bd3549",
+   "first_seen": "2026-12-03T21:57:32.034333+00:00"
   }
  ],
- "updated": "2026-12-03T19:59:36.459661+00:00"
+ "updated": "2026-12-03T21:57:32.034333+00:00"
 }
