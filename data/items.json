@@ -1574,17 +1574,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
-   "summary": "Speech At the International Monetary Fund and Central Bank of Brazil Conference \u201cA Quarter Century of Inflation Targeting in Latin America: Progress, Challenges, and the Road Ahead,\u201d Bras\u00edlia, Brazil",
-   "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-   "source": "Federal Reserve Speeches",
-   "tier": "primary",
-   "published": "2026-11-19T14:25:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-   "id": "3b2b7842125c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Daniel E. Pinto appointed to the Bank of England\u2019s Financial Policy Committee",
    "summary": "Daniel E. Pinto has been appointed as an external member of the Financial Policy Committee.",
    "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
@@ -12649,7 +12638,205 @@
    "canon": "https://economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
    "id": "93459d5bee1f",
    "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+   "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-03T14:53:09+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "id": "523b930ad856",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Free Christmas Day lunch for those facing hardship",
+   "summary": "Little Marrakesh is arranging a free takeaway meal on Christmas Day.",
+   "url": "https://www.bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-03T15:07:38+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss",
+   "id": "99b9a6f5a7cc",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "The Briefing Room",
+   "summary": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
+   "url": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-03T15:17:00+00:00",
+   "canon": "https://bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
+   "id": "a42f47136c4e",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Boss of Great Britain\u2019s grid operator quits amid concern over power blackouts",
+   "summary": "Fintan Slye resigns weeks after investigation finds \u2018cultural, governance and control issues\u2019 at Neso Business live \u2013 latest updates The boss of Great Britain\u2019s power grid operator will leave his role with immediate effect amid growing concerns about the country\u2019s growing risk of blackouts. The chair of the National Energy System Operator (Neso) said the board had accepted the resignation of the chief executive, Fintan Slye , with immediate effect after eight years at the helm, and that fresh leadership would be in the best interests of the organisation. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T13:19:34+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
+   "id": "3c9e8efc533c",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+   "summary": "European Commission says Facebook and Instagram owner has left users exposed to \u2018risk of severe financial losses\u2019 EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to \u201ca risk of severe financial losses\u201d. The European Commission said Meta was in breach of the EU\u2019s Digital Services Act (DSA) over alleged failings to protect users from scammers. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T14:51:54+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+   "id": "c0116a5607ad",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy \u2013 live",
+   "summary": "Republican senator says hearing will try to determine \u2018who knew what and when\u2019 while Democrat says \u2018these lies are not accidental\u2019 amid concerns Nvidia CEO\u2019s affair created a national security risk for the US Sign up for the Breaking News US email The Senate banking committee where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T15:24:05+00:00",
+   "canon": "https://theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "id": "c0e11f3148a3",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+   "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
+   "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-03T14:40:08+00:00",
+   "canon": "https://cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "id": "995cd4a7e7b8",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-03T14:23:01+00:00",
+   "canon": "https://cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "id": "1391f2390401",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Micron\u2019s stock is now a \u2018buy\u2019 \u2014 and more of Goldman Sachs\u2019s new calls on the chip sector",
+   "summary": "A Goldman Sachs analyst believes that Micron\u2019s stock has been unfairly beaten down, but he\u2019s taking a more cautious view of Seagate shares.",
+   "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T14:07:00+00:00",
+   "canon": "https://marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+   "id": "5011831a63e5",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "This is the most common move investors make when the stock markets swing",
+   "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily \u2014 double last year\u2019s rate, a Fidelity survey finds.",
+   "url": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T14:01:00+00:00",
+   "canon": "https://marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+   "id": "fb59fcd56169",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+   "summary": "The U.S. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace. Now the Federal Reserve would like to see a \u201cGoldilocks\u201d November jobs report that allows the Fed to keep its focus on fighting inflation.",
+   "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T13:53:00+00:00",
+   "canon": "https://marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+   "id": "256a1824502c",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Social Security\u2019s full retirement age is now 67 for everyone \u2014 and it may need to change again",
+   "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
+   "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T13:30:00+00:00",
+   "canon": "https://marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+   "id": "c84f97eef196",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Delayed Leeds tram project estimated to cost up to \u00a35.1bn",
+   "summary": "Government report raises serious concerns about the way the project is being run at mayoral level",
+   "url": "https://www.ft.com/content/584f685f-59b6-4023-be1c-fd1cebae8554?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T14:34:19+00:00",
+   "canon": "https://ft.com/content/584f685f-59b6-4023-be1c-fd1cebae8554?syn-25a6b1a6=1",
+   "id": "d6bfbe3f1d47",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Johannesburg water outage presents new mayor with first test",
+   "summary": "Herman Mashaba has placed overhauling broken services at the centre of his rescue plan for Africa\u2019s richest city",
+   "url": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T14:19:50+00:00",
+   "canon": "https://ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
+   "id": "954c33f0851c",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Can the UAE distance itself from the war in Sudan?",
+   "summary": "With an Emirati bidding to lead the UN and an incoming Democrat-controlled Congress, the Gulf state is under growing scrutiny over its ties to ruthless paramilitaries",
+   "url": "https://www.ft.com/content/91aeba3b-6bfb-4ba9-9973-b62e212ec603?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T14:14:37+00:00",
+   "canon": "https://ft.com/content/91aeba3b-6bfb-4ba9-9973-b62e212ec603?syn-25a6b1a6=1",
+   "id": "2e7fab760628",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Data reveals Reform UK\u2019s reliance on its two crypto mega donors",
+   "summary": "Electoral Commission figures show party received more than \u00a372mn between July and September",
+   "url": "https://www.ft.com/content/a3a75ef3-eba3-4ca8-98af-a6fae7d6797e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T14:03:43+00:00",
+   "canon": "https://ft.com/content/a3a75ef3-eba3-4ca8-98af-a6fae7d6797e?syn-25a6b1a6=1",
+   "id": "499a4ab44050",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "French government bonds rally on Lisnard polling surge",
+   "summary": "Emergence of rightwing presidential hopeful has sparked investor hopes of avoiding Le Pen-M\u00e9lenchon run-off and pushes yields to lowest point since September",
+   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T13:39:51+00:00",
+   "canon": "https://ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+   "id": "a319e3d565ab",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
+  },
+  {
+   "title": "Nvidia\u2019s Jensen Huang grilled by US lawmakers",
+   "summary": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony",
+   "url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T12:37:19+00:00",
+   "canon": "https://ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+   "id": "e03bbd938ec6",
+   "first_seen": "2026-12-03T15:32:31.362423+00:00"
   }
  ],
- "updated": "2026-12-03T12:25:12.811898+00:00"
+ "updated": "2026-12-03T15:32:31.362423+00:00"
 }
