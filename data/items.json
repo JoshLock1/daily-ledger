@@ -1508,39 +1508,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Bond yields are rising everywhere\u2014except China",
-   "summary": "The Chinese central bank has cut interest rates despite itself",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/19/bond-yields-are-rising-everywhere-except-china",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-19T10:04:37+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/19/bond-yields-are-rising-everywhere-except-china",
-   "id": "2a194c24da71",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Europe tightens sanctions on Russia. America loosens them",
-   "summary": "The West\u2019s sanctions regimes are pulling in opposite directions",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/19/europe-tightens-sanctions-on-russia-america-loosens-them",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-19T10:03:23+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/19/europe-tightens-sanctions-on-russia-america-loosens-them",
-   "id": "b104d631a86c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "AI is swallowing maths. Is economics next?",
-   "summary": "The dismal science braces for disruption",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/19/ai-is-swallowing-maths-is-economics-next",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-19T10:01:25+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/19/ai-is-swallowing-maths-is-economics-next",
-   "id": "f51bf015e401",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -12462,7 +12429,227 @@
    "canon": "https://ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1",
    "id": "4bdbe547ef34",
    "first_seen": "2026-12-03T09:47:39.572985+00:00"
+  },
+  {
+   "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+   "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+   "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-03T10:18:30+00:00",
+   "canon": "https://bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+   "id": "887aee648283",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Arm CEO \u2018negotiates hundreds of millions in pay\u2019 after rejecting Nvidia approach",
+   "summary": "Rene Haas affirmed \u2018long-term commitment\u2019 to chip designer hours before Jensen Huang\u2019s reinstatement Business live \u2013 latest updates The boss of Arm has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. The Arm chief executive, Rene Haas, would become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T10:54:15+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
+   "id": "bc88aa81b65d",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Vinted could double its valuation to \u20ac16bn in new fundraising talks",
+   "summary": "App capitalises on popularity of of secondhand clothes shopping, as it takes on eBay and Facebook Marketplace \u2018Give every item a long life\u2019: Vinted boss on how the site is moving beyond fashion Business live \u2013 latest updates Vinted, the secondhand sales app beloved by bargain hunters, is reportedly seeking a far from thrifty price tag of its own \u2013 with investors in fundraising talks that would value the company at \u20ac16bn (\u00a313.4bn). Founded in 2008, the resale platform has become a popular alternative to eBay and Facebook Marketplace in Europe, having expanded into books, electronics and homewar",
+   "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T11:58:19+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+   "id": "aa8b13a49c6c",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "London Green council to propose 30% council tax rise amid \u00a3150m shortfall",
+   "summary": "Exclusive: Lambeth council says it also plans to cut senior managers by 50% and may sell town hall as it calls for Burnham to act A Green council in London is seeking permission from ministers to raise council tax by as much as 30%, with its leaders saying Andy Burnham must acknowledge the financial crunch in local government and offer proper help. Lambeth council in south London said that as well as the council tax increase, it was looking at emergency cost-cutting measures including a 50% reduction in senior management and the possibility of selling its Edwardian town hall in Brixton. Contin",
+   "url": "https://www.theguardian.com/money/2026/dec/03/green-council-lambeth-london-council-tax-rise",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-03T11:00:49+00:00",
+   "canon": "https://theguardian.com/money/2026/dec/03/green-council-lambeth-london-council-tax-rise",
+   "id": "143a1e88e6a3",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+   "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-03T12:00:01+00:00",
+   "canon": "https://cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+   "id": "a77d437d8021",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "The S&P 500 faces a bumpy road to 8,300 next year \u2014 and cyclicals are ready to take the lead, says Citigroup",
+   "summary": "Of the major Wall Street investment banks, Bank of America\u2019s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T12:11:00+00:00",
+   "canon": "https://marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+   "id": "89ebb6bdbb40",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
+   "summary": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
+   "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T10:38:00+00:00",
+   "canon": "https://marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+   "id": "3e6e0b2acf5a",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "\u2018The Hunting Wives\u2019 star Malin Akerman on the private disco in her new Connecticut home",
+   "summary": "Malin Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
+   "url": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-03T10:01:00+00:00",
+   "canon": "https://marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
+   "id": "1c4c57ed72a7",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Russia hits Kyiv shopping centre",
+   "summary": "Daytime strikes increasingly target once-shielded areas of Ukrainian capital",
+   "url": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T12:13:03+00:00",
+   "canon": "https://ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
+   "id": "a1015b48adef",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "ICE detains Russian state journalist",
+   "summary": "Russian embassy in the US has demanded immediate release of Channel One correspondent",
+   "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T12:06:19+00:00",
+   "canon": "https://ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+   "id": "3c7d4aa5e1d0",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Head of Britain\u2019s electricity system operator quits after grid strains",
+   "summary": "Fintan Slye\u2019s resignation comes after a report raised doubts about the organisation\u2019s internal culture",
+   "url": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T12:04:14+00:00",
+   "canon": "https://ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
+   "id": "8b28b0312f5d",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "How much of US power demand is actually real?",
+   "summary": "The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction",
+   "url": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T12:00:07+00:00",
+   "canon": "https://ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
+   "id": "1dc37ca34882",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "It ain\u2019t easy being a European social democrat",
+   "summary": "Their hold on power is becoming untethered from how many votes they actually get",
+   "url": "https://www.ft.com/content/fb10e933-770c-4397-b086-2d0b47e04bce?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T11:00:06+00:00",
+   "canon": "https://ft.com/content/fb10e933-770c-4397-b086-2d0b47e04bce?syn-25a6b1a6=1",
+   "id": "4a5ab1b43ba0",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Making up for Elon Musk\u2019s vandalism of foreign aid",
+   "summary": "More grants and loans from institutions like the World Bank are probably the best way of increasing development finance",
+   "url": "https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T11:00:06+00:00",
+   "canon": "https://ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1",
+   "id": "fc162a715a71",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Israeli opposition party at odds over plan to oust Netanyahu",
+   "summary": "Naftali Bennett\u2019s B\u2019Yachad splits over proposed co-operation with Arab lawmakers as Gadi Eisenkot pushes to form new government",
+   "url": "https://www.ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T10:41:47+00:00",
+   "canon": "https://ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6?syn-25a6b1a6=1",
+   "id": "6a66cd99dffa",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
+   "summary": "Incoming central bank president will face multiple challenges from the start",
+   "url": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T09:58:52+00:00",
+   "canon": "https://ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
+   "id": "c3eb34833ce9",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Powell\u2019s education proposals remove vital measures of accountability",
+   "summary": "While vocational GCSEs are a welcome measure, removing spelling and grammar tests will inevitably result in a dilution of standards",
+   "url": "https://www.ft.com/content/d60ea332-84f3-4c27-b123-6a77f12af4a8?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-03T09:44:20+00:00",
+   "canon": "https://ft.com/content/d60ea332-84f3-4c27-b123-6a77f12af4a8?syn-25a6b1a6=1",
+   "id": "835ab1a8de37",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Is AI to blame for the graduate recession?",
+   "summary": "Trouble may have started with Zoom, not ChatGPT",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-03T12:15:43+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+   "id": "1dccc2233ac8",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Is OPEC about to implode?",
+   "summary": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-03T10:23:19+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+   "id": "7e5e63b61fb7",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
+  },
+  {
+   "title": "Diversifying supply chains is hard\u2014just ask Europe",
+   "summary": "The EU is trying to reduce its economic dependencies on China",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-03T10:19:15+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+   "id": "93459d5bee1f",
+   "first_seen": "2026-12-03T12:25:12.811898+00:00"
   }
  ],
- "updated": "2026-12-03T09:47:39.572985+00:00"
+ "updated": "2026-12-03T12:25:12.811898+00:00"
 }
