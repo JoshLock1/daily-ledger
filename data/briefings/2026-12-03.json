@@ -1,0 +1,588 @@
+{
+ "headline": "Oil jumped again after two tankers hit sea mines in the Strait of Hormuz, just as UK petrol prices recorded their biggest monthly fall. Nvidia's chip-smuggling hearing and the death of Warren Buffett also drew attention.",
+ "stories": [
+  {
+   "id": "hormuz-oil-petrol",
+   "category": "global-economy",
+   "headline": "Oil rebounds after tankers hit mines in Hormuz, even as UK petrol logs a record monthly fall",
+   "label": "confirmed",
+   "what_happened": "UK petrol prices fell by a record 16p a litre in November, according to the Guardian and the BBC. That is the biggest monthly drop on record. The RAC called it \"cold comfort\" because petrol and diesel remain much more expensive than before the US-Israel war with Iran.\n\nThe Guardian adds that global oil prices jumped after two tankers struck sea mines in the Strait of Hormuz on Tuesday night (1 December). That pushed the international benchmark, Brent crude, to $96 a barrel \"after weeks of falls\". Only the Guardian gives the $96 figure and the mine strikes. The supplied market data show Brent closing at $89.35 on 30 November, down 6.38% on the day and 22.22% over a month. That close pre-dates the mine incident, so $96 would be roughly 7% above it (our arithmetic).\n\nThe fuel squeeze is still being felt. The BBC reports garage owners in East Taphouse saying the soaring cost has forced them to stop selling fuel. The FT reports Qantas turning to hollow cutlery to save weight on its 22-hour Sydney-London flight as the Iran war pushes fuel prices higher. The FT also reports that President Trump's plan to import Russian diesel to ease an inflation surge is \"dead in the water\" after the last tanker changed course (headline only, single source). MarketWatch notes that oil and US Treasury yields are rising together again, and argues this could signal good news for growth (opinion; only the headline and a one-line summary were supplied).",
+   "why_happened": "The Guardian attributes the latest jump to the mine strikes in Hormuz, a key route for oil exports. The November pump-price fall reflects earlier declines in crude: Brent was down about 22% over the month to 30 November. Pump prices lag crude, so retail prices can keep falling after wholesale prices turn. The evidence does not give a more detailed breakdown, such as refining margins or tax.",
+   "why_matters": "Energy is a direct input into inflation and, through transport and production costs, into the price of almost everything else. A renewed spike would slow the disinflation that the pump-price fall suggests. It would also complicate central-bank decisions, as in Australia, where growth is slowing while the central bank is trying to curb inflation (see the Australia story). Higher fuel prices act like a tax on households and airlines, and they favour oil producers.",
+   "what_next": "Watch whether Brent holds above $90 or fades as it did through November, and whether more shipping incidents follow in Hormuz. Pump prices usually follow crude with a delay of a few weeks, so the December figures may show how much of November's fall reverses. This is a forecast, not something the evidence confirms.",
+   "who_affected": "UK motorists and hauliers; airlines; independent fuel retailers; oil importers such as the UK and eurozone; central banks watching inflation; oil producers.",
+   "key_takeaway": "Pump prices lag crude oil. November's record fall reflected weeks of falling crude, and the mine strikes have now pushed crude back up.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "Oil feeds into inflation, interest-rate expectations and consumer budgets worldwide, and the shipping risk in Hormuz is a live geopolitical threat.",
+   "glossary": [
+    {
+     "term": "Brent crude",
+     "meaning": "The main international benchmark price for oil, quoted in US dollars per barrel."
+    },
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow waterway between Iran and Oman through which a large share of the world's seaborne oil passes."
+    },
+    {
+     "term": "Treasury yield",
+     "meaning": "The annual return investors earn on US government bonds. It rises when bond prices fall."
+    }
+   ],
+   "connections": [
+    "australia-growth",
+    "ecb-speeches"
+   ],
+   "sources": [
+    {
+     "id": "a44496547b56",
+     "title": "UK petrol prices fall by record 16p a litre in November",
+     "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T06:00:42+00:00"
+    },
+    {
+     "id": "af807894979d",
+     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-03T07:12:58+00:00"
+    },
+    {
+     "id": "4262e18f8678",
+     "title": "Trump\u2019s diesel deal with Putin \u2018dead in the water\u2019 as last tanker changes course",
+     "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T05:01:01+00:00"
+    },
+    {
+     "id": "76f9c5e73e2d",
+     "title": "'Soaring cost has forced us to stop selling fuel'",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-02T06:11:33+00:00"
+    },
+    {
+     "id": "98d2ab8c228d",
+     "title": "Qantas turns to weight-saving hollow cutlery on 22-hour Sydney-London flight",
+     "url": "https://www.ft.com/content/7f63f62b-31d9-4dcb-a8f5-f060589c21f5?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T05:00:12+00:00"
+    },
+    {
+     "id": "04e07362256f",
+     "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+     "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-01T22:22:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-china-chips",
+   "category": "companies",
+   "headline": "Nvidia's Jensen Huang grilled over chips diverted to China as markets wobble",
+   "label": "reported",
+   "what_happened": "On Tuesday (1 December) Nvidia chief executive Jensen Huang testified before US lawmakers for about 12 hours (BBC). The questions concerned allegations that the company's advanced chips were diverted to China in breach of US law, and events that caused what the BBC calls his short-lived departure from the company. The FT reports that Huang admitted Nvidia chips were smuggled into China. It also says the heads of House committees accused him of being naive about US national security concerns. The BBC says Republicans called him evasive and spoke of \"wilful blindness\". Only the FT reports the admission, so treat that wording as single-sourced.\n\nThe Guardian says the allegations have rocked the AI industry and sent global stock markets reeling. It also reports that Huang may have been the target of a Chinese espionage operation that exploited an affair with a suspected intelligence asset. The FT's newsletter says Huang denies giving sensitive information to the alleged spy.\n\nThe market reaction was mixed. The FT reported US futures falling after the testimony. MarketWatch, however, said shares of \"neocloud\" companies, which rent out AI computing capacity, such as CoreWeave and Nebius, rose strongly on reassuring comments from Huang and on deal announcements in the sector. Separately, the FT reports that China hit back at a US warning about business \"risk\", with tensions building over rare earths and export controls.",
+   "why_happened": "The hearing follows the allegations and the spy scandal. The Guardian's headline says China still needs banned AI chips, which is why smuggling, leasing and stockpiling occur. The evidence does not set out a full causal account of the market moves. The supplied items say only that the testimony and the AI-sector deal news arrived together.",
+   "why_matters": "Nvidia is a central supplier of AI hardware, so rules on where its chips can go affect its sales, the AI investment boom and US-China relations. Tougher enforcement could limit revenue and raise compliance costs. It could also prompt retaliation, such as on rare earths, which feed into many manufacturing supply chains.",
+   "what_next": "Possible next steps are further congressional action or enforcement and Chinese responses on export controls. These are speculation, as the evidence announces no dates. Watch whether the AI-infrastructure shares keep their gains and how Nvidia itself trades.",
+   "who_affected": "Nvidia and its shareholders; AI infrastructure firms; semiconductor supply chains; US-China trade; investors in US technology shares.",
+   "key_takeaway": "Chip export controls are now a market risk in themselves. The reaction was mixed, with futures down but some AI-infrastructure shares up.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "It involves the world's key AI chip supplier and US-China technology tensions, but the financial consequences are not yet clear.",
+   "glossary": [
+    {
+     "term": "Neocloud",
+     "meaning": "A newer cloud-computing company specialising in renting out AI computing power, such as CoreWeave and Nebius."
+    },
+    {
+     "term": "Export controls",
+     "meaning": "Government limits on selling sensitive technology, such as advanced chips, to certain countries."
+    },
+    {
+     "term": "Futures",
+     "meaning": "Contracts whose prices before the market opens indicate where shares are likely to start trading."
+    }
+   ],
+   "connections": [],
+   "sources": [
+    {
+     "id": "4d673a749020",
+     "title": "Huang admits Nvidia chips were smuggled into China",
+     "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T05:14:33+00:00"
+    },
+    {
+     "id": "8367868fa2dc",
+     "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-02T04:45:43+00:00"
+    },
+    {
+     "id": "ad57fdb92abc",
+     "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips \u2013 and why it still needs them",
+     "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-02T00:50:46+00:00"
+    },
+    {
+     "id": "3281231cec18",
+     "title": "US futures fall after Huang\u2019s testimony in Washington",
+     "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T07:00:51+00:00"
+    },
+    {
+     "id": "72b08ac0d9d6",
+     "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+     "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-01T21:58:00+00:00"
+    },
+    {
+     "id": "61c36adf71a5",
+     "title": "FirstFT: Jensen Huang says he did not give sensitive information to alleged Chinese spy",
+     "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-01T21:53:04+00:00"
+    },
+    {
+     "id": "4b0fabcd618a",
+     "title": "China hits back at US over business \u2018risk\u2019 warning",
+     "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T05:57:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "buffett-dies",
+   "category": "companies",
+   "headline": "Warren Buffett, who built Berkshire Hathaway, dies at 96",
+   "label": "confirmed",
+   "what_happened": "Warren Buffett died on Tuesday (1 December) aged 96, as reported by the FT, the Guardian, the BBC, CNBC and MarketWatch. He led Berkshire Hathaway for more than 60 years, according to the Guardian. He was nicknamed the \"Oracle of Omaha\". His annual shareholder letters, written every year since 1965, were famous for plain-English advice. The Guardian says Berkshire went from a \"struggling northern textile business\" with $25m of shareholder equity when he took over to a giant conglomerate. The BBC says he was the world's seventh-richest person according to Forbes and had pledged to give away most of his fortune. The FT describes the death as the end of an era for Berkshire.\n\nThe items supplied are tributes and retrospectives. They give no market-moving details, such as share-price reaction or succession arrangements, beyond noting that he was a former chairman.",
+   "why_happened": "Not applicable. This is a death, not an economic event. The evidence does not say what the cause was.",
+   "why_matters": "Buffett was a symbol of long-term, value-oriented investing, and Berkshire is a very large holder of US businesses and cash. His death matters for the culture and governance of the group, though the supplied items say little about operational consequences. The evidence supplied does not say how Berkshire shares reacted, so we offer no view on that.",
+   "what_next": "Look for Berkshire statements on its direction and its share-price response. The evidence announces nothing specific.",
+   "who_affected": "Berkshire Hathaway shareholders and employees; investors who follow his approach; philanthropic causes he funded.",
+   "key_takeaway": "A defining figure of modern investing has died. The economic consequences depend on how Berkshire proceeds, which the evidence does not yet cover.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "High symbolic significance and relevance to a large US company, but no evidence yet of wider economic consequences.",
+   "glossary": [
+    {
+     "term": "Conglomerate",
+     "meaning": "A company that owns many businesses in different industries."
+    }
+   ],
+   "connections": [],
+   "sources": [
+    {
+     "id": "465554604856",
+     "title": "Warren Buffett dies at 96",
+     "url": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T05:00:00+00:00"
+    },
+    {
+     "id": "3c388c70d24b",
+     "title": "Warren Buffett, America\u2019s legendary investor, dies at 96",
+     "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T11:11:38+00:00"
+    },
+    {
+     "id": "a4f1b8d9d76b",
+     "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+     "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-02T00:06:02+00:00"
+    },
+    {
+     "id": "907697c6f34d",
+     "title": "Warren Buffett, the world\u2019s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+     "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-01T23:37:00+00:00"
+    },
+    {
+     "id": "fe5ee1810af8",
+     "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-02T09:37:40+00:00"
+    },
+    {
+     "id": "9969e93a2f61",
+     "title": "The six deals that shaped Buffett\u2019s career",
+     "url": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T07:33:28+00:00"
+    },
+    {
+     "id": "ed61bce35cca",
+     "title": "Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom",
+     "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-02T01:31:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "berkeley-housing",
+   "category": "companies",
+   "headline": "Housebuilder Berkeley warns of an 'exceptionally challenging' market; shares plunge as much as 30%",
+   "label": "reported",
+   "what_happened": "The Guardian reports that Berkeley, a London-focused housebuilder and one of Britain's largest, has warned of an \"exceptionally challenging\" business environment. It says prospective buyers are struggling to afford homes and are deterred by economic and geopolitical uncertainty. Shares fell by as much as 30%. Berkeley expects sales prices to be about 2% below its previous forecasts. The Guardian says it is the latest housebuilder to warn about a worsening housing market.\n\nThis comes from a single source, the Guardian. The supplied summary is truncated, so further details such as profit guidance are not available.",
+   "why_happened": "The company cites affordability and uncertainty. The evidence does not detail the role of mortgage rates, tax or the Iran-related energy shock, though those are plausible contributors (speculation).",
+   "why_matters": "Housebuilders are a gauge of consumer confidence and borrowing costs. Lower prices and a slow market affect construction jobs, government housing targets and household wealth.",
+   "what_next": "Watch other housebuilders' updates and UK mortgage and house-price data. No dates are in the evidence.",
+   "who_affected": "Housebuilders and their shareholders; would-be buyers; construction supply chains; London property markets.",
+   "key_takeaway": "Affordability and uncertainty are weighing on UK home sales, and one of the sector's largest names has said so.",
+   "vs_expectations": "Below the company's own earlier forecasts: sale prices about 2% lower than previously expected.",
+   "importance": 4,
+   "importance_reason": "A sharp share fall at a major UK builder signals weak housing demand, but the evidence comes from one outlet and the economic reach is mostly domestic.",
+   "glossary": [
+    {
+     "term": "Affordability",
+     "meaning": "How easily typical households can pay for housing given prices, incomes and mortgage costs."
+    }
+   ],
+   "connections": [
+    "hormuz-oil-petrol"
+   ],
+   "sources": [
+    {
+     "id": "6d0380c71b53",
+     "title": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
+     "url": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-02T09:40:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "australia-growth",
+   "category": "central-banks",
+   "headline": "Australian growth slows to 1.9%, a more-than-one-year low, complicating the central bank's tightening",
+   "label": "reported",
+   "what_happened": "CNBC reports that Australia's economic growth slowed to 1.9% in the third quarter, the lowest in more than a year and below estimates. CNBC says this complicates the case for the central bank to press ahead with policy tightening, meaning interest-rate rises, in its effort to curb inflation. The headline does not say if 1.9% is an annual rate, though it is presumably the year-on-year figure. No consensus forecast figure is supplied.",
+   "why_happened": "The evidence does not break down the causes. Possible factors include the effect of earlier rate rises and weaker global conditions (speculation).",
+   "why_matters": "This is the classic central-bank dilemma. Weak growth argues for pausing, but high inflation argues for further tightening. Energy-price swings like those in the oil story make the choice harder, since they push inflation around independent of domestic demand.",
+   "what_next": "Watch the central bank's next decision and the next inflation figures. No dates are in the evidence.",
+   "who_affected": "Australian households with mortgages; the Australian dollar; businesses; global investors in Australian assets.",
+   "key_takeaway": "Slowing growth gives the central bank a reason to pause its rate rises while inflation gives it a reason to continue.",
+   "vs_expectations": "Below expectations, according to CNBC (the figures are not supplied).",
+   "importance": 4,
+   "importance_reason": "A notable miss in a mid-sized advanced economy that may change the policy path, but with limited global reach.",
+   "glossary": [
+    {
+     "term": "Policy tightening",
+     "meaning": "A central bank raising interest rates or otherwise making borrowing more expensive to slow demand and inflation."
+    }
+   ],
+   "connections": [
+    "hormuz-oil-petrol"
+   ],
+   "sources": [
+    {
+     "id": "af2a444b1f0c",
+     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+     "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-02T08:28:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ecb-speeches",
+   "category": "central-banks",
+   "headline": "ECB publishes digital euro progress report and a Lane speech on the euro yield curve, 2026 versus 2019",
+   "label": "confirmed",
+   "what_happened": "On 2 December the ECB published several items. These were a new digital euro progress report, a speech by chief economist Philip Lane titled \"The euro yield curve: 2026 versus 2019\", an interview with Lane in Die Zeit, a Christine Lagarde speech on financial literacy, and a speech by Boris Vuj\u010di\u0107 on macroprudential policy in an uncertain world.\n\nOnly the titles were supplied, with no text. We therefore cannot say what Lane concluded about the yield curve, what the digital euro report found, or what Vuj\u010di\u0107 recommended. Nothing here should be read as a policy signal.",
+   "why_happened": "These are routine publications and speeches, and the evidence gives no reason for their timing.",
+   "why_matters": "Lane's choice of comparing 2026 with 2019 suggests the ECB is thinking about how the shape of the euro yield curve differs from the pre-pandemic period. That is of interest to anyone studying how long-term borrowing costs behave. This is our inference from the title only.",
+   "what_next": "Read the speeches directly on the ECB website for content. The evidence contains no scheduled ECB decision date.",
+   "who_affected": "Eurozone borrowers, banks and bond investors; those following the digital euro project.",
+   "key_takeaway": "The ECB's output on 2 December included a yield-curve comparison with 2019, but without the text we can't say what it concluded.",
+   "vs_expectations": null,
+   "importance": 3,
+   "importance_reason": "Potentially informative central-bank commentary, but content is unavailable.",
+   "glossary": [
+    {
+     "term": "Yield curve",
+     "meaning": "A chart of the interest rates on government bonds of different maturities, from short to long."
+    },
+    {
+     "term": "Macroprudential policy",
+     "meaning": "Rules and tools aimed at keeping the whole financial system stable, for example limits on bank lending."
+    },
+    {
+     "term": "Digital euro",
+     "meaning": "A proposed central-bank digital form of euro cash for everyday payments."
+    }
+   ],
+   "connections": [
+    "hormuz-oil-petrol"
+   ],
+   "sources": [
+    {
+     "id": "93dedeb43b0e",
+     "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T15:00:00+00:00"
+    },
+    {
+     "id": "654dab05e029",
+     "title": "ECB publishes new digital euro progress report",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T09:00:00+00:00"
+    },
+    {
+     "id": "e7a0240e229d",
+     "title": "Philip R. Lane: Interview with Die Zeit",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T16:00:00+00:00"
+    },
+    {
+     "id": "ac8ea5c48a57",
+     "title": "Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T08:40:00+00:00"
+    },
+    {
+     "id": "75e6430cb2d4",
+     "title": "Boris Vuj\u010di\u0107: Effective macroprudential policy in an uncertain world",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-02T17:30:00+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Oil, inflation and central banks",
+   "story_ids": [
+    "hormuz-oil-petrol",
+    "australia-growth",
+    "ecb-speeches"
+   ],
+   "mechanism": "Shipping risk in Hormuz lifts crude oil. Higher crude feeds through, with a lag, to pump prices and then to broader costs. That raises inflation and pushes central banks towards keeping rates high or raising them. Where growth is already slowing, as in Australia, the policy choice is harder. Higher expected policy rates also tend to lift bond yields, which in turn affect the cost of mortgages and housebuilders' demand.",
+   "caveats": "Several steps are interpretation. The supplied items confirm the oil, pump-price and growth facts, not the full chain. Pump prices were falling in November, so the net effect on inflation is uncertain."
+  },
+  {
+   "title": "Housing demand under pressure",
+   "story_ids": [
+    "berkeley-housing",
+    "hormuz-oil-petrol"
+   ],
+   "mechanism": "Higher living costs and uncertainty reduce what buyers can afford and their willingness to commit. Berkeley cites affordability and uncertainty, and falling prices cut builders' revenue and valuations.",
+   "caveats": "Berkeley's statement is single-sourced and does not mention oil. The link to energy costs is our hypothesis."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "Brent crude",
+   "what_happened": "Brent closed at $89.35 on 30 November, down 6.38% on the day, 3.48% over five days and 22.22% over one month. The 52-week range is $58.92 to $118.35. The Guardian reports it jumped to $96 after tankers hit mines in Hormuz on Tuesday night, so the close above is stale.",
+   "significance": "Oil is still well below its 52-week high but far above its low, so the war premium has not fully gone. The one-month fall of about 22% shows how quickly the price has been moving.",
+   "possible_drivers": [
+    {
+     "driver": "Two tankers struck sea mines in the Strait of Hormuz, lifting crude (Guardian).",
+     "status": "confirmed"
+    },
+    {
+     "driver": "Earlier falls reflecting easing supply fears or weaker demand.",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Markets are very sensitive to Gulf shipping news, and risk premiums can return quickly.",
+   "wider_economy": "Feeds into fuel costs, inflation expectations and airline and haulage margins.",
+   "watch_next": "Whether Brent holds above $90 and further shipping incidents."
+  },
+  {
+   "market": "Gold (USD/oz)",
+   "what_happened": "Gold closed at $3,659 on 2 December, up 0.86% on the day and 2.73% over five days but down 7.82% over a month. The 52-week range is $3,515.40 to $5,318.40, so the price is about 31% below its peak (our arithmetic).",
+   "significance": "A bounce within a sharp downtrend. Gold has not held its earlier highs.",
+   "possible_drivers": [
+    {
+     "driver": "A stronger dollar, which makes gold dearer for non-dollar buyers.",
+     "status": "possible"
+    },
+    {
+     "driver": "Higher bond yields raising the opportunity cost of holding gold, which pays no income.",
+     "status": "possible"
+    },
+    {
+     "driver": "Safe-haven demand after the Hormuz incident.",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are not buying gold as a one-way safe haven at the moment, but the latest uptick may reflect some renewed caution.",
+   "wider_economy": "Gold often reflects views on real interest rates and the dollar.",
+   "watch_next": "Whether the price stays above its 52-week low of $3,515."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "The index closed at 104.729 on 1 December, up 0.32% on the day, 0.39% over five days and 2.8% over a month. That is exactly its 52-week high (range 96.22 to 104.729).",
+   "significance": "A strong dollar tightens financial conditions for the world, particularly for borrowers in dollars.",
+   "possible_drivers": [
+    {
+     "driver": "Higher US Treasury yields rising alongside oil (MarketWatch headline).",
+     "status": "possible"
+    },
+    {
+     "driver": "Safe-haven flows during geopolitical stress.",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Demand for dollars is strong. The cause is not confirmed in the evidence.",
+   "wider_economy": "Pressures importers and emerging markets, and weighs on commodities priced in dollars.",
+   "watch_next": "Whether the index extends beyond its 52-week high."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "Bitcoin closed at $59,124 on 28 November, down 1.24% on the day, 3.41% over five days and 21.95% over a month. It sits close to its 52-week low of $58,559 (high $86,603). The data are several days old.",
+   "significance": "A large monthly drop suggests weaker appetite for speculative assets.",
+   "possible_drivers": [
+    {
+     "driver": "Higher yields and a stronger dollar reducing risk appetite.",
+     "status": "possible"
+    },
+    {
+     "driver": "Wider nervousness over technology and AI shares.",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Risk appetite in speculative assets is subdued.",
+   "wider_economy": "Limited direct effect, but a signal of investor sentiment.",
+   "watch_next": "Whether it breaks its 52-week low."
+  }
+ ],
+ "market_relationships": "Today's picture can be read as a mix of energy-driven inflation worries and tighter financial conditions, but this is interpretation. Oil rose again after the Hormuz incident (Guardian), and MarketWatch says Treasury yields are rising with it. A strong dollar at a 52-week high tends to follow when US yields rise relative to others, and it normally weighs on gold and bitcoin, both of which are well below their recent highs. The exception is a modest gold bounce, which may reflect safe-haven buying. MarketWatch suggests that oil and yields rising together may reflect strong demand rather than a pure supply shock. The supplied evidence does not settle that, and the Hormuz mine strikes look more like a supply disruption. The two readings imply opposite things for growth and policy, so which one dominates matters. The market data have different close dates (28 November to 2 December), so cross-asset comparisons are approximate.",
+ "reports": [
+  {
+   "title": "EVs outsell petrol cars in the EU over a full year for the first time (Ember)",
+   "examines": "Share of new car registrations in the EU by powertrain over the 12 months to October 2026.",
+   "producer": "Ember, an energy thinktank, as reported by the Guardian.",
+   "credibility": "Ember is a known energy-data organisation, but we have only the Guardian summary, not the report.",
+   "key_findings": "Battery electric vehicles reached 23% of new EU registrations in the 12 months to October 2026, while petrol cars fell to 22%. The Guardian says EV sales reached record market shares in 49 countries.",
+   "statistics_mean": "A 12-month rolling share smooths out seasonal swings, so this is a durable milestone rather than a one-month spike. One percentage point is a narrow lead.",
+   "implications": "Falling petrol-car share reduces long-run exposure to oil prices, which is relevant given today's oil moves. Pressure on carmakers and fuel retailers grows.",
+   "limitations": "We do not know the treatment of hybrids or diesel, nor the full methodology.",
+   "monitor": "Future monthly EU registrations and the gap between EV and petrol share.",
+   "sources": [
+    {
+     "id": "92afbf1549d6",
+     "title": "EVs outsell petrol cars in EU over a full year for the first time",
+     "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-02T07:00:23+00:00"
+    }
+   ]
+  },
+  {
+   "title": "'Homelessness tycoons' report",
+   "examines": "Council spending on temporary accommodation for homeless people through private intermediary companies in England.",
+   "producer": "Reclaiming our Regional Economies, as reported by the Guardian.",
+   "credibility": "Single source, via the Guardian, from a campaigning research group. We have not seen the methodology.",
+   "key_findings": "In 2025-26 councils spent \u00a3768m with 237 intermediary companies that rent properties from landlords to house homeless people. The report says this turns \"public money into private wealth\" through a growing rent-to-rent market.",
+   "statistics_mean": "\u00a3768m across 237 firms averages roughly \u00a33.2m each (our arithmetic), though the distribution is unlikely to be even.",
+   "implications": "It highlights the fiscal cost of the housing shortage and raises questions about value for money in temporary accommodation.",
+   "limitations": "The report's framing is critical. We have no response from the companies or councils, and the summary is truncated.",
+   "monitor": "Government or council responses, and further data on temporary-accommodation costs.",
+   "sources": [
+    {
+     "id": "804e6843af1e",
+     "title": "Wave of \u2018homelessness tycoons\u2019 making millions from housing crisis in England, report finds",
+     "url": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-02T00:01:15+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "Oil-supply scares: the 1990 Gulf crisis",
+   "story_ids": [
+    "hormuz-oil-petrol"
+   ],
+   "macro_series": [],
+   "what_happened_then": "After Iraq invaded Kuwait in August 1990, oil prices roughly doubled within a few months. They fell back sharply once it became clear that supply would be protected.",
+   "conditions_then": "The world economy was slowing and some countries were heading into recession. Energy was a larger share of output than it is today in most advanced economies.",
+   "similarities": "A geopolitical shock around Gulf supply produced fast price spikes and equally fast reversals, as with Brent's 22% monthly fall followed by a jump.",
+   "differences": "Today's shock involves a war with Iran and shipping mines rather than an invasion. EVs are taking market share in Europe. The inflation and interest-rate backdrop also differs.",
+   "lessons": "Price spikes tied to disruptions often prove temporary if supply routes reopen, but they can still hurt growth and complicate central-bank decisions in the meantime.",
+   "not_a_prediction": "History is not a prediction. This comparison is for context only and does not suggest that today's events will follow the same path.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [],
+ "concept": {
+  "name": "Supply shocks versus demand shocks (and the oil\u2013yield correlation)",
+  "level": "advanced",
+  "meaning": "A demand shock is a change in how much people and firms want to buy. A supply shock is a change in how much can be produced or delivered at a given cost. Telling them apart matters because each moves prices and output differently.",
+  "how_it_works": "In a demand-driven expansion, spending rises, so growth, inflation, oil prices and bond yields all tend to rise together. Oil and yields moving up together in that case signal strength. In a supply shock, such as a shipping disruption, oil rises because less is available. Prices go up but output tends to fall, and yields can rise only because investors expect inflation or tighter policy. The same positive correlation between oil and yields can therefore mean opposite things. Economists look at what else is moving, such as shares, wages, and inflation expectations, and at the cause of the move, to tell which is dominant.",
+  "why_matters": "Central banks can offset a demand shock with interest rates, but a supply shock forces a trade-off between inflation and growth. A policy mistake is more likely if the cause is misread.",
+  "example": "If oil rises because the economy is booming, higher rates are a reasonable response. If it rises because tankers are hit by mines, higher rates may deepen a slowdown without producing more oil.",
+  "relates_to_today": "MarketWatch argues that oil and Treasury yields rising together could signal good news, which is a demand-side reading. The Guardian's account of mine strikes in Hormuz is a supply-side event. Australia's weak 1.9% growth adds to the supply-shock dilemma."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-03",
+ "generated": "2026-12-03T09:47:39.572985+00:00",
+ "evidence_items": 191,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
