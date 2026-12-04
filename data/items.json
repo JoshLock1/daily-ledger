@@ -1431,17 +1431,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-11-20T15:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "id": "ac2aba6f484a",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Cook, The U.S. Economy in Global Context",
    "summary": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
@@ -1505,17 +1494,6 @@
    "published": "2026-11-23T10:00:00+00:00",
    "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
    "id": "b5ba451bacf7",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Major Economic Indicators Latest Numbers",
-   "summary": "Consumer Price Index (CPI): +0.4% in Oct 2026 News Release Historical Data Unemployment Rate: 4.1% in Oct 2026 News Release Historical Data Payroll Employment: +165,000(p) in Oct 2026 News Release Historical Data Average Hourly Earnings: +$0.14(p) in Oct 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +3.6% in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +1.1% in Oct 2026 News Release Historical Data U",
-   "url": "https://www.bls.gov/bls/",
-   "source": "BLS Latest Numbers",
-   "tier": "primary",
-   "published": "2026-11-20T15:03:24+00:00",
-   "canon": "https://bls.gov/bls",
-   "id": "e3fe1deb493f",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -14332,7 +14310,128 @@
    "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
    "id": "812f21e03e86",
    "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Wall Street to launch all-night share trading",
+   "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-04T13:26:00+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "id": "4b09c7e65bcd",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "How much \u00a3\u00a3 on a Secret Santa present?",
+   "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received...",
+   "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-04T15:31:24+00:00",
+   "canon": "https://bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
+   "id": "8da8ec46ae66",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "What has gone wrong at UK social housing specialist Vistry Group?",
+   "summary": "Housebuilder blames worsening housing market \u2013 but analysts say shift in focus in 2023 may have sowed seeds of financial woes The Cotswolds is best known for its villages of quaint, old cottages built from the local honey-coloured stone, but about five miles from Stroud, fields have given way to a large new development of red-brick modern houses. The new community of Great Oldbury, which is located in swathe of green close to the M5 motorway, is now home to 1,350 households, with a further 600 properties planned. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T16:00:00+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group",
+   "id": "02d2dea43a31",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "What\u2019s next for Nvidia and its beleaguered CEO Jensen Huang?",
+   "summary": "The scandal has brought about rare bipartisan unity and fury \u2013 this may only be the beginning of congressional action The six biggest moments from Jensen Huang\u2019s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the senators indicated this inquiry was just the beginning. It was clear the lawmakers\u2019 scrut",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T13:15:27+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+   "id": "347c564efbb4",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "Nvidia\u2019s stock slides as report says the company may miss its 10-Q filing deadline",
+   "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T14:59:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "id": "81207adfa246",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "There are now enough \u2018buy\u2019 signals to bet on a stock market rally \u2014 but there\u2019s one problem",
+   "summary": "Some recommendations to take advantage of the \u201cbuy\u201d signals for the S&P 500 and other stocks using options.",
+   "url": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T14:47:00+00:00",
+   "canon": "https://marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
+   "id": "75cb6f11615d",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "A new memory stock could soon be headed to the U.S. market",
+   "summary": "Japan\u2019s Kioxia is targeting a U.S. listing, following in SK Hynix\u2019s footsteps.",
+   "url": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T14:29:00+00:00",
+   "canon": "https://marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
+   "id": "003391c0ecbb",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "Nvidia\u2019s leadership turmoil reveals the urgent need for better big tech governance",
+   "summary": "The AI economy is too important to be run as a collection of fiefdoms.",
+   "url": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764",
+   "source": "The Conversation Economy",
+   "tier": "analysis",
+   "published": "2026-12-04T14:28:39+00:00",
+   "canon": "https://theconversation.com/nvidias-leadership-turmoil-reveals-the-urgent-need-for-better-big-tech-governance-297764",
+   "id": "886e7880b984",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "BA owner braced for ruling in \u00a3500mn Avios tax case",
+   "summary": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points",
+   "url": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T15:04:07+00:00",
+   "canon": "https://ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+   "id": "5ce6132973c1",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "We know what works in schools: this government plan is not it",
+   "summary": "Powell\u2019s proposed curriculum changes will cloud the clear focus on high academic standards which secured a better education for England\u2019s young people",
+   "url": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T14:50:50+00:00",
+   "canon": "https://ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
+   "id": "a8472f56d174",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
+  },
+  {
+   "title": "Hizbollah stages protests across Lebanon over disarmament drive",
+   "summary": "Demonstrators block roads and clash with security forces in growing stand-off over government push to disarm militant group",
+   "url": "https://www.ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T14:38:27+00:00",
+   "canon": "https://ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b?syn-25a6b1a6=1",
+   "id": "3782d40d8b59",
+   "first_seen": "2026-12-04T16:06:25.302431+00:00"
   }
  ],
- "updated": "2026-12-04T14:23:41.146531+00:00"
+ "updated": "2026-12-04T16:06:25.302431+00:00"
 }
