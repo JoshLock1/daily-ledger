@@ -14717,7 +14717,29 @@
    "canon": "https://federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
    "id": "327c2133d1d7",
    "first_seen": "2026-12-04T21:55:07.878599+00:00"
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-04T21:13:36+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "id": "0327a8b5d591",
+   "first_seen": "2026-12-04T22:57:20.791841+00:00"
+  },
+  {
+   "title": "Nvidia finds \u2018material weakness\u2019 in controls over financial reporting",
+   "summary": "Chip group says it is \u2018unable to file\u2019 quarterly report as board\u2019s probe into chief executive Jensen Huang widens",
+   "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T22:28:41+00:00",
+   "canon": "https://ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+   "id": "a37917740b1b",
+   "first_seen": "2026-12-04T22:57:20.791841+00:00"
   }
  ],
- "updated": "2026-12-04T21:55:07.878599+00:00"
+ "updated": "2026-12-04T22:57:20.791841+00:00"
 }
