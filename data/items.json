@@ -815,17 +815,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-   "summary": "Kevin Warsh sees AI at a turning point. He faces tough questions on jobs and interest rates.",
-   "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-20T21:07:08+00:00",
-   "canon": "https://cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
-   "id": "079c5b3f3829",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Kalshi daily volume of \u2018perps\u2019 trading begins to top its prediction markets",
    "summary": "The product, the first one beyond event contracts, was introduced in May.",
    "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
@@ -889,17 +878,6 @@
    "published": "2026-11-21T06:00:02+00:00",
    "canon": "https://cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
    "id": "2887b361f82c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Warsh wants Fed officials to talk less. Instead, they\u2019re talking more",
-   "summary": "Fed officials have been rushing to the microphones lately while the Fed chairman stays on the sidelines.",
-   "url": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-20T21:10:48+00:00",
-   "canon": "https://cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
-   "id": "fe126ff0085a",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -1362,17 +1340,6 @@
    "published": "2026-11-24T19:00:00+00:00",
    "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
    "id": "a22a480c189f",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "summary": "Federal Reserve announces College Fed Challenge winners",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-11-20T21:15:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "id": "925bb88942da",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -14695,7 +14662,62 @@
    "canon": "https://ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
    "id": "452b9c488ff7",
    "first_seen": "2026-12-04T20:54:54.820667+00:00"
+  },
+  {
+   "title": "Chancellor confirms \u00a31.2bn miners' pension cash move",
+   "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-04T20:51:29+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+   "id": "7e231266e448",
+   "first_seen": "2026-12-04T21:55:07.878599+00:00"
+  },
+  {
+   "title": "The winners and losers of November\u2019s job market, in 3 charts",
+   "summary": "The Bureau of Labor Statistics\u2019 jobs report released Friday estimates 6,000 job losses",
+   "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T21:21:00+00:00",
+   "canon": "https://marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+   "id": "4f0d6c182e32",
+   "first_seen": "2026-12-04T21:55:07.878599+00:00"
+  },
+  {
+   "title": "US Supreme Court allows firing squad execution of former soldier",
+   "summary": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
+   "url": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T20:47:13+00:00",
+   "canon": "https://ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
+   "id": "b94642a81d3f",
+   "first_seen": "2026-12-04T21:55:07.878599+00:00"
+  },
+  {
+   "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+   "summary": "Brazilian president\u2019s policy shift escalates fight with Argentina over the South American customs bloc\u2019s future",
+   "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T20:16:00+00:00",
+   "canon": "https://ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+   "id": "9bdb97578731",
+   "first_seen": "2026-12-04T21:55:07.878599+00:00"
+  },
+  {
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "source": "Federal Reserve Press Releases",
+   "tier": "primary",
+   "published": "2026-12-04T21:30:00+00:00",
+   "canon": "https://federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "id": "327c2133d1d7",
+   "first_seen": "2026-12-04T21:55:07.878599+00:00"
   }
  ],
- "updated": "2026-12-04T20:54:54.820667+00:00"
+ "updated": "2026-12-04T21:55:07.878599+00:00"
 }
