@@ -1,0 +1,620 @@
+{
+ "headline": "A reported mine strike in the Strait of Hormuz jolts oil back up just as UK petrol posts a record fall, while AI dominates the rest of the news: an encryption warning from Big Tech, the Nvidia chief's Senate grilling and a split verdict on software earnings.",
+ "stories": [
+  {
+   "id": "hormuz-oil-petrol",
+   "category": "geopolitics",
+   "headline": "Oil jumps after reported mine strikes in the Strait of Hormuz, just as UK petrol records its biggest monthly fall",
+   "label": "reported",
+   "what_happened": "UK petrol prices fell by a record 16p a litre in November, according to the BBC and The Guardian, which both reported the RAC's figures (confirmed by two outlets). The RAC called the drop 'cold comfort' because petrol and diesel remain well above their levels before the US-Israel war on Iran.\n\nThe Guardian also reports that global oil prices jumped after two tankers struck sea mines in the Strait of Hormuz on Tuesday night, lifting the international crude benchmark (Brent) to $96 a barrel 'after weeks of falls'. Only the Guardian item in our evidence reports the mine strikes, so treat the incident as reported rather than independently confirmed. Our market data show Brent at $89.35 on 30 November (down 22.2% over a month), so the $96 figure implies a rebound of roughly $7 from that close.\n\nThree FT headlines add colour. Shipowners are resorting to 'double oil transfers' (moving cargo between vessels) to evade Iranian threats while still exporting through Hormuz. Exxon and Chevron are holding back capital spending despite the war windfall, preferring to pay down debt and return cash to shareholders. And an Economist piece asks whether OPEC could 'implode', noting that months after the Emirati exit, Iraq is questioning the value of the cartel. We only have headlines and summaries for these, not the full articles.",
+   "why_happened": "Pump prices have fallen because crude fell sharply over the past month (Brent down about 22% to 30 November), and retail fuel prices follow wholesale costs with a lag. The renewed jump is attributed by the Guardian to the mine strikes. Other drivers behind the earlier decline are not given in the evidence, so we do not assert one.",
+   "why_matters": "Oil is the most direct channel from Middle East conflict to everyday inflation. A record monthly fall in petrol is a genuine relief for UK households and the Bank of England, but a rebound in crude could reverse some of it within weeks. Meanwhile the oil majors' restraint on capital spending suggests they do not treat the high prices as permanent, and the Economist's OPEC question points to a weakening of the producers' ability to manage supply. Together these affect how durable any oil price level is.",
+   "what_next": "Watch whether Brent holds near $96 and whether further shipping incidents are confirmed by official sources. Pump prices usually lag crude, so a sustained crude rise would probably show up in December or January pump data. (Forecast/interpretation, not a prediction from the evidence.)",
+   "who_affected": "UK motorists and hauliers, airlines and other fuel-heavy industries, oil importers, shipowners and insurers using Hormuz, US oil majors, OPEC members.",
+   "key_takeaway": "Pump prices are falling, but the oil price they follow has just turned up again on a reported Hormuz incident; the relief may be short-lived.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "Energy prices and a key shipping chokepoint have wide consequences for inflation and markets, though the mine incident rests on one outlet in our evidence.",
+   "glossary": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow waterway between Iran and Oman through which a large share of the world's seaborne oil passes."
+    },
+    {
+     "term": "Brent",
+     "meaning": "The international benchmark price for crude oil, quoted in dollars per barrel."
+    },
+    {
+     "term": "OPEC",
+     "meaning": "The Organization of the Petroleum Exporting Countries, a cartel of oil producers that coordinates output to influence prices."
+    }
+   ],
+   "connections": [
+    "uk-household-pressure",
+    "software-earnings-ai"
+   ],
+   "sources": [
+    {
+     "id": "a44496547b56",
+     "title": "UK petrol prices fall by record 16p a litre in November",
+     "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T06:00:42+00:00"
+    },
+    {
+     "id": "af807894979d",
+     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-03T07:12:58+00:00"
+    },
+    {
+     "id": "6651fa555f32",
+     "title": "Shipowners resort to double oil transfers to evade Iranian threats",
+     "url": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-03T05:00:05+00:00"
+    },
+    {
+     "id": "331c31721a14",
+     "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
+     "url": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T23:05:45+00:00"
+    },
+    {
+     "id": "7e5e63b61fb7",
+     "title": "Is OPEC about to implode?",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+     "source": "The Economist Finance (headlines only)",
+     "tier": "analysis",
+     "published": "2026-12-03T10:23:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-encryption-warning",
+   "category": "global-economy",
+   "headline": "Big Tech and the NSA warn that AI advances threaten today's encryption; cybersecurity shares jump and bitcoin slumps",
+   "label": "reported",
+   "what_happened": "A coalition of technology companies including Anthropic, Microsoft, OpenAI and Google called on organisations to adopt advanced encryption 'as soon as possible', according to the Guardian and the BBC. The Guardian says there are growing fears that rapid AI progress could undermine the encryption that underpins online banking, sensitive government data and national infrastructure.\n\nThe FT reports that the US National Security Agency said discoveries by AI companies show a 'significant' risk to cryptographic systems. MarketWatch reports that cybersecurity stocks jumped and bitcoin slumped after the warning. The supplied items do not specify what exactly the AI discoveries are or how soon the risk could materialise, so we cannot say how imminent the danger is.\n\nPolitically, UK cabinet minister Heidi Alexander said Prime Minister Andy Burnham would use the upcoming G20 summit in Miami to press leaders for international AI guardrails. Separately, US senator Bernie Sanders declared AI a 'national emergency' on the Senate floor on Wednesday.",
+   "why_happened": "The stated cause is the companies' and the NSA's assessment that AI developments pose a risk to cryptographic systems. The market reaction is MarketWatch's reported link; whether bitcoin's fall is caused by this warning is an interpretation, since the coin was already falling (our latest data, 28 November, show it down 22% over a month and near its 52-week low).",
+   "why_matters": "Encryption is the basis of digital finance and state security. If markets begin to price a real threat, it favours cybersecurity vendors and raises compliance costs for banks and utilities. Cryptocurrencies rely on cryptography (background), which is one plausible reason bitcoin reacted, though that is speculation here.",
+   "what_next": "Expect further guidance from governments and standards bodies, and G20 discussion of AI guardrails. Watch for technical detail on the threat, since it is currently thin in the evidence.",
+   "who_affected": "Banks, governments, critical infrastructure operators, cybersecurity firms, crypto holders, AI companies facing regulatory pressure.",
+   "key_takeaway": "AI is now being discussed as a systemic security risk, not only a productivity story, and markets reacted within hours, but the evidence does not yet explain the technical specifics.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Wide potential consequences for finance and infrastructure, but details and timing are unclear and the market reaction figures are not in our data.",
+   "glossary": [
+    {
+     "term": "Encryption",
+     "meaning": "Mathematical scrambling of data so that only holders of the right key can read it."
+    },
+    {
+     "term": "Cryptographic systems",
+     "meaning": "The combined methods and standards used to secure data and verify identities and transactions."
+    }
+   ],
+   "connections": [
+    "nvidia-huang-hearing",
+    "software-earnings-ai"
+   ],
+   "sources": [
+    {
+     "id": "89df5275f166",
+     "title": "US technology giants urge switch to advanced encryption \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T09:28:30+00:00"
+    },
+    {
+     "id": "da87c38e8128",
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-03T09:38:03+00:00"
+    },
+    {
+     "id": "959f2d4ffa83",
+     "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+     "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-03T09:31:00+00:00"
+    },
+    {
+     "id": "6f5634439f67",
+     "title": "Tech firms and US warn of urgent encryption threat",
+     "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-03T07:08:11+00:00"
+    },
+    {
+     "id": "9838783334d9",
+     "title": "'Better safer than sorry': Bernie Sanders declares AI a \u2018national emergency\u2019 \u2013 video",
+     "url": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-02T21:12:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-hearing",
+   "category": "companies",
+   "headline": "Nvidia's Jensen Huang faces a public Senate hearing over an alleged Chinese spy and export controls",
+   "label": "reported",
+   "what_happened": "Nvidia chief executive Jensen Huang testified publicly on Thursday before the US Senate banking committee, the first time he has faced lawmakers publicly since being reinstated as CEO, according to the Guardian and the FT. Senators said they wanted to establish 'who knew what and when', and he was questioned about his relationship with a suspected Chinese asset, how Nvidia chips ended up in China and whether the company fully complied with US export controls.\n\nThe BBC says Huang returned as CEO on 23 November after being forced to resign the previous month. The BBC also reports, citing Democratic congressman Gregory Meeks, that suspected spy Alice Huang asked Jensen Huang for a job at Nvidia. The Guardian reports that lawmakers said Nvidia's top lawyer, Tim Teter, 'absolutely' contradicted Huang at points in closed-door testimony; the FT reports Republican John Moolenaar criticised Teter's 'alarming cluelessness' as part of 'a pattern of disregard for national security'.\n\nThese are lawmakers' characterisations and allegations. The evidence does not show any finding of wrongdoing, and the supplied items do not report the outcome of the hearing or any market reaction.",
+   "why_happened": "The hearings stem from concern in Congress that Nvidia's advanced AI chips reached China despite US export controls and that the CEO's personal relationship created a national security risk. The details of the underlying events are only partly reported in the evidence.",
+   "why_matters": "Nvidia is central to the AI investment boom, and export controls are a main tool of US technology policy toward China. Governance questions at the company, and possible tighter enforcement, could affect chip supply, sales to China and investor confidence in the wider AI sector.",
+   "what_next": "Further congressional testimony or investigations are possible; the evidence does not say what penalties, if any, are being considered. Watch for statements on export compliance and for Nvidia's board response.",
+   "who_affected": "Nvidia and its shareholders, AI-chip customers, Chinese technology firms, US-China trade policy, the broader tech sector.",
+   "key_takeaway": "A political and governance storm at the world's most important AI chip company is now being played out in public, but the substantive facts remain allegations.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Concerns a systemically important company and US technology policy, but outcomes are unknown.",
+   "glossary": [
+    {
+     "term": "Export controls",
+     "meaning": "Government restrictions on selling sensitive technology, such as advanced chips, to certain countries."
+    }
+   ],
+   "connections": [
+    "ai-encryption-warning"
+   ],
+   "sources": [
+    {
+     "id": "c0e11f3148a3",
+     "title": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy \u2013 live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T15:24:05+00:00"
+    },
+    {
+     "id": "f21daa73b7c5",
+     "title": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
+     "url": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-03T05:00:00+00:00"
+    },
+    {
+     "id": "a1619a3d2faa",
+     "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-02T23:42:43+00:00"
+    },
+    {
+     "id": "da554f6c74bc",
+     "title": "US lawmakers say Nvidia\u2019s top lawyer \u2018absolutely\u2019 contradicted Huang in closed-door testimony",
+     "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T01:38:26+00:00"
+    },
+    {
+     "id": "f7284122ba38",
+     "title": "US lawmaker blasts Nvidia\u2019s top lawyer for \u2018alarming cluelessness\u2019",
+     "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-03T03:13:30+00:00"
+    },
+    {
+     "id": "887aee648283",
+     "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+     "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-03T10:18:30+00:00"
+    },
+    {
+     "id": "c5d55c9671e0",
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-03T00:31:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "software-earnings-ai",
+   "category": "companies",
+   "headline": "Software earnings split: Salesforce falls on a slowdown warning while Snowflake jumps on accelerating growth",
+   "label": "reported",
+   "what_happened": "MarketWatch reports Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade; its stock sank, with investors worried about slowing growth as current-quarter sales projections came in light. The headline links the reaction to Wall Street's fears about AI growth.\n\nSnowflake's stock rose after a 'blowout' sales forecast outweighed an earnings miss. MarketWatch says Snowflake accelerated product-revenue growth for a fourth straight quarter, although less profitable AI workloads weighed on earnings.\n\nThese are single-outlet (MarketWatch) accounts and give no figures on the size of the share moves.",
+   "why_happened": "Markets reward forward guidance more than past results. Salesforce's growth boost came partly from acquisitions that are now fading (per MarketWatch), while Snowflake's usage-based business appears to be benefiting from AI demand. Why investors link Salesforce to AI fears is an interpretation by MarketWatch.",
+   "why_matters": "The split shows investors discriminating between software firms that gain from AI workloads and those that may be squeezed by it. Snowflake's note that AI work is less profitable also hints that AI revenue may not carry the margins of older products.",
+   "what_next": "Watch other software firms' guidance and whether 'AI growth' concerns spread. The S&P 500 is 5.3% below its 52-week high, so the market is sensitive to growth warnings (our data).",
+   "who_affected": "Software and cloud companies, their investors, businesses buying AI services.",
+   "key_takeaway": "In AI-era software, guidance on growth and margins matters more than beating estimates.",
+   "vs_expectations": "Salesforce beat earnings and revenue estimates but guided lower; Snowflake missed on earnings but forecast strong sales (MarketWatch).",
+   "importance": 4,
+   "importance_reason": "Informative about AI sentiment but confined to two companies.",
+   "glossary": [
+    {
+     "term": "Guidance",
+     "meaning": "A company's own forecast for future sales or profit, which often moves the share price more than the latest results."
+    },
+    {
+     "term": "Product revenue",
+     "meaning": "Revenue from selling a company's main service, excluding things like consulting."
+    }
+   ],
+   "connections": [
+    "ai-encryption-warning",
+    "nvidia-huang-hearing"
+   ],
+   "sources": [
+    {
+     "id": "08d2f3fb2d46",
+     "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
+     "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-02T21:49:00+00:00"
+    },
+    {
+     "id": "3e6e0b2acf5a",
+     "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
+     "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-03T10:38:00+00:00"
+    },
+    {
+     "id": "56989b2f38f0",
+     "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
+     "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-02T21:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk-pensions-superfund",
+   "category": "financial-markets",
+   "headline": "UK defined benefit pension funds' holdings of British shares hit a record low as BlackRock eyes a 'superfund'",
+   "label": "reported",
+   "what_happened": "The FT reports that UK defined benefit pension schemes' allocation to London-listed equities has fallen to a record low of 0.65% of total assets, despite government calls for more domestic investment. Separately, the FT reports BlackRock plans to launch a 'superfund' to compete for British pensions, rivalling North American firms Apollo and Brookfield.\n\nBoth are FT headline summaries from a single source, so detail is limited.",
+   "why_happened": "The evidence does not state causes. Background: mature DB schemes have for years shifted from shares into bonds to match their liabilities, which is likely part of the reason (background, not stated in the items).",
+   "why_matters": "Pension money is a large pool of capital. Low domestic equity ownership affects London's market liquidity and the government's wish to channel savings into UK growth. A consolidator buying up small schemes could change who manages that money.",
+   "what_next": "Watch for government policy aimed at steering pension investment toward UK assets, and for details of BlackRock's plan.",
+   "who_affected": "Pension scheme members and sponsors, the London stock market, asset managers, the UK government.",
+   "key_takeaway": "UK pensions own almost no UK shares, and big asset managers are positioning to consolidate the sector.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Structural issue for UK capital markets, but based on headlines only.",
+   "glossary": [
+    {
+     "term": "Defined benefit (DB) scheme",
+     "meaning": "A pension that promises a set retirement income, with the sponsoring employer bearing the investment risk."
+    },
+    {
+     "term": "Consolidator / superfund",
+     "meaning": "A vehicle that takes over several pension schemes to run them at scale."
+    }
+   ],
+   "connections": [],
+   "sources": [
+    {
+     "id": "8cf6a1f69bde",
+     "title": "UK pension funds\u2019 exposure to British stocks falls to record low",
+     "url": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-03T05:00:15+00:00"
+    },
+    {
+     "id": "40fb80c7e485",
+     "title": "BlackRock to launch \u2018superfund\u2019 to vie for British pensions",
+     "url": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T21:29:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk-household-pressure",
+   "category": "global-economy",
+   "headline": "Burnham's government plans cost-of-living 'micro policies' as councils and utilities report financial strain",
+   "label": "reported",
+   "what_happened": "The FT reports that UK prime minister Andy Burnham plans 150 cost-of-living 'micro policies', stressing 'everyday fixes' to ease household pressure. The Guardian reports that Lambeth council, run by the Greens, is seeking permission from ministers to raise council tax by as much as 30% amid a \u00a3150m shortfall, and is considering a 50% cut in senior managers and a possible sale of its town hall.\n\nThames Water, Britain's largest water company, reported a drop of nearly two-thirds in half-year profit after tax to \u00a3127m, which it linked to costs caused by summer heatwaves, and admitted serious pollution incidents are still rising. A Guardian opinion column (Aditya Chakrabortty) argues the housing market is undergoing a 'silent crash' that will become louder next year; that is opinion, not established fact.",
+   "why_happened": "The pressures reflect a mix of local government finance gaps, utility costs and fuel prices still elevated since the Iran war (per the RAC via the BBC). The evidence does not provide a single cause.",
+   "why_matters": "Household budgets, local services and utility finances are all under stress, which limits the government's room for manoeuvre and could shape political and fiscal choices. The petrol price fall helps, but the oil rebound could weaken it.",
+   "what_next": "Watch ministerial response to Lambeth's request, Thames Water's future (the Guardian says it is struggling to avoid government control) and the content of the micro policies.",
+   "who_affected": "UK households, local councils, water customers and creditors, the UK government.",
+   "key_takeaway": "UK cost-of-living pressure is shifting from fuel to local taxes and utilities, and government is responding with small measures.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Notable UK domestic stress but mostly headline-level and single-source.",
+   "glossary": [
+    {
+     "term": "Council tax",
+     "meaning": "A local property-based tax in Britain that funds local services; rises above a threshold need central government permission."
+    }
+   ],
+   "connections": [
+    "hormuz-oil-petrol"
+   ],
+   "sources": [
+    {
+     "id": "bb50bd7f05dc",
+     "title": "Burnham plans 150 cost-of-living \u2018micro policies\u2019",
+     "url": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-02T21:00:01+00:00"
+    },
+    {
+     "id": "143a1e88e6a3",
+     "title": "London Green council to propose 30% council tax rise amid \u00a3150m shortfall",
+     "url": "https://www.theguardian.com/money/2026/dec/03/green-council-lambeth-london-council-tax-rise",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T11:00:49+00:00"
+    },
+    {
+     "id": "00d04a8b8227",
+     "title": "Thames Water reports rise in serious pollution as heatwaves hit profits",
+     "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T08:26:07+00:00"
+    },
+    {
+     "id": "40517f504075",
+     "title": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T07:00:44+00:00"
+    },
+    {
+     "id": "a44496547b56",
+     "title": "UK petrol prices fall by record 16p a litre in November",
+     "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T06:00:42+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Oil, petrol and the UK household squeeze",
+   "story_ids": [
+    "hormuz-oil-petrol",
+    "uk-household-pressure"
+   ],
+   "mechanism": "A shipping risk in Hormuz lifts crude; crude feeds wholesale fuel costs; pump prices follow with a lag; household budgets and the government's cost-of-living politics respond. November's record petrol fall shows the downside leg of this chain, and the reported mine strikes show how quickly it can reverse.",
+   "caveats": "The mine strike rests on one outlet in our evidence, and Brent figures in the market data end on 30 November."
+  },
+  {
+   "title": "AI as both growth story and risk",
+   "story_ids": [
+    "ai-encryption-warning",
+    "nvidia-huang-hearing",
+    "software-earnings-ai"
+   ],
+   "mechanism": "AI spending lifts chipmakers and some software firms, but the same technology raises security fears, political scrutiny of chip supply and doubts about which software businesses will keep their margins. Markets are sorting winners from losers day by day.",
+   "caveats": "Links between stories are interpretive; the evidence does not show one causing the other."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "Gold (USD/oz)",
+   "what_happened": "Closed at 3,788.60 on 3 December, up 2.97% on the day and 7.15% over five days, but down 3.85% over a month and well below its 52-week high of 5,318.40 (about 29% under).",
+   "significance": "A near-3% daily gain is large for gold and suggests a sudden demand for safety or a fall in a competing asset's appeal.",
+   "possible_drivers": [
+    {
+     "driver": "Safe-haven buying after reported Hormuz mine strikes",
+     "status": "possible"
+    },
+    {
+     "driver": "Concern about AI and encryption risks",
+     "status": "possible"
+    },
+    {
+     "driver": "Moves in the dollar or yields (not in supplied data for 3 December)",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are seeking protection, though no source in the evidence states the cause.",
+   "wider_economy": "Higher gold can reflect worries about inflation, geopolitics or financial stability.",
+   "watch_next": "Whether the rebound holds and how it behaves against the dollar and bond yields."
+  },
+  {
+   "market": "Brent crude",
+   "what_happened": "The last close in our data is 30 November at $89.35, down 6.38% that day and 22.22% over a month. The Guardian says Brent has since risen to $96 after the reported tanker mine strikes.",
+   "significance": "A sharp monthly fall has been challenged by a geopolitical jolt.",
+   "possible_drivers": [
+    {
+     "driver": "Reported mine strikes in the Strait of Hormuz",
+     "status": "confirmed"
+    },
+    {
+     "driver": "Prior decline's causes",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Oil remains highly sensitive to Gulf shipping risk.",
+   "wider_economy": "Feeds into fuel costs, inflation expectations and company costs.",
+   "watch_next": "Fresh closing prices and any confirmation of the shipping incident."
+  },
+  {
+   "market": "S&P 500",
+   "what_happened": "Closed at 7,405.98 on 3 December, up 0.06% on the day and 3.11% over five days, but down 2.15% over a month and below its 52-week high of 7,818.93.",
+   "significance": "A modest recovery within a month that is still down.",
+   "possible_drivers": [
+    {
+     "driver": "Mixed AI-related earnings and headlines (Salesforce, Snowflake, Nvidia)",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are cautiously positive but not decisive.",
+   "wider_economy": "Equity levels affect household wealth and corporate funding.",
+   "watch_next": "Tech earnings and the Nvidia story."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "At 104.729 on 1 December, up 0.32% on the day and 2.8% over a month, equal to its 52-week high.",
+   "significance": "A strong dollar tightens financial conditions for dollar borrowers abroad.",
+   "possible_drivers": [
+    {
+     "driver": "Safe-haven demand (unconfirmed)",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Demand for dollars is strong, though data lag by two days.",
+   "wider_economy": "Makes imports such as oil costlier for non-US buyers.",
+   "watch_next": "Updated closes."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "Latest close in our data is 28 November at $59,124, down 1.24% on the day, 21.95% over a month and just above its 52-week low of $58,559. MarketWatch says it slumped further on 3 December after the encryption warning.",
+   "significance": "Trading near yearly lows with a new narrative risk.",
+   "possible_drivers": [
+    {
+     "driver": "Big Tech/NSA encryption warning",
+     "status": "possible"
+    },
+    {
+     "driver": "Pre-existing downtrend",
+     "status": "confirmed"
+    }
+   ],
+   "what_it_suggests": "Weak risk appetite in crypto.",
+   "wider_economy": "Limited direct effect on the broader economy.",
+   "watch_next": "Whether it breaks below its 52-week low."
+  }
+ ],
+ "market_relationships": "Today's picture is a set of loosely linked moves, so interpretations here are flagged as such. Oil's reported rebound after the Hormuz incident would normally push inflation expectations up and could support gold, which jumped almost 3% (interpretation; no source ties the two). A dollar at a 52-week high, as of 1 December, usually pressures commodities priced in dollars, so gold's rise against that backdrop suggests a demand for protection strong enough to overcome it. Equities are steady on the day despite the oil move, with investors apparently more focused on company-specific AI news. Bitcoin's weakness diverges from gold, indicating the two are not currently trading as equivalent havens. Several data points are stale (Brent 30 November, dollar 1 December, bitcoin 28 November), so cross-market comparisons are rough.",
+ "reports": [
+  {
+   "title": "Global economy to add 89 million net new jobs by 2032, but a skills gap looms",
+   "examines": "How AI and other forces will reshape the global labour market by 2032.",
+   "producer": "Not named in the supplied summary; reported by CNBC.",
+   "credibility": "Cannot be assessed fully without the producer and method; forward projections are inherently uncertain.",
+   "key_findings": "AI will reshape millions of roles; 89 million net new jobs are projected by 2032; 64% of workers may need training to keep pace.",
+   "statistics_mean": "'Net' means jobs created minus jobs lost, so the total hides large churn between sectors. '64% may need training' is a share of workers, not a forecast of job losses.",
+   "implications": "Policymakers and employers face reskilling needs; the headline job gain does not mean workers will move smoothly into new roles.",
+   "limitations": "Only a headline summary is available; the method, geography and assumptions are not given.",
+   "monitor": "The full report's methodology and any employer or government response.",
+   "sources": [
+    {
+     "id": "6c1eae8e0c2d",
+     "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+     "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-03T02:44:30+00:00"
+    }
+   ]
+  },
+  {
+   "title": "English universities regulator warns of 15% fall in foreign students",
+   "examines": "Financial risk to English universities from falling international enrolment.",
+   "producer": "England's universities regulator (per the FT headline summary).",
+   "credibility": "An official regulator, though we have only a headline.",
+   "key_findings": "A 15% fall in foreign students could hit institutions by more than \u00a31bn; the regulator urges them to stop 'over-optimistic' financial planning.",
+   "statistics_mean": "The \u00a31bn figure is an estimated revenue shortfall, not a confirmed loss.",
+   "implications": "Universities may cut costs or struggle financially, affecting local economies and the services-export sector.",
+   "limitations": "FT headline only; time period and assumptions not supplied.",
+   "monitor": "Official student-visa and enrolment data and university budget statements.",
+   "sources": [
+    {
+     "id": "4bdbe547ef34",
+     "title": "English universities watchdog warns of 15% fall in foreign students",
+     "url": "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-03T00:01:02+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "The 1980s 'Tanker War' in the Gulf",
+   "story_ids": [
+    "hormuz-oil-petrol"
+   ],
+   "macro_series": [],
+   "what_happened_then": "During the Iran-Iraq war in the 1980s, both sides attacked commercial ships in the Gulf, and mines were later laid. In 1987-88 the US escorted Kuwaiti tankers to protect shipping.",
+   "conditions_then": "Oil markets were oversupplied and prices were comparatively low, so attacks raised insurance and shipping costs more than they caused lasting price spikes.",
+   "similarities": "Mines and attacks on tankers threaten flows through the same waterway region, and insurance and routing costs rise.",
+   "differences": "Today's supply, demand, spare capacity and military setup differ, and the current conflict involves the US and Israel directly against Iran.",
+   "lessons": "Shipping risk can raise costs and cause volatility even when physical oil flows continue; the market backdrop determines how big a price effect results.",
+   "not_a_prediction": "History is not a prediction; this comparison is background context only.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-04",
+   "time_uk": "08:15",
+   "region": "Euro area",
+   "event": "ECB Press: Boris Vuj\u010di\u0107 speech, 'The AI opportunity for the euro area and the ECB'",
+   "why_matters": "A policymaker's view on how AI may affect euro-area productivity and central bank work. Content not yet in our evidence.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": false,
+   "sources": [
+    {
+     "id": "f7b4d79aa807",
+     "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-04T08:15:00+00:00"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "name": "Crack spread (and why petrol prices lag crude)",
+  "level": "intermediate",
+  "meaning": "The crack spread is the gap between the price of refined products such as petrol and diesel and the price of the crude oil used to make them. It approximates a refiner's gross margin.",
+  "how_it_works": "Refiners buy crude and 'crack' it into fuels. When crude prices fall, pump prices often fall more slowly because retailers and refiners hold stock bought at higher prices and because margins can widen, a pattern often described as 'rockets and feathers' (prices rise like rockets, fall like feathers). The spread also moves when refining capacity or fuel demand changes, independently of crude.",
+  "why_matters": "It explains why headline crude moves do not translate one-for-one into pump prices, and why consumer price relief can arrive late or incompletely. It also shows that fuel inflation has two components: the raw material and the processing/retail margin.",
+  "example": "Suppose crude falls 20% over a month but petrol at the pump falls by less; part of the gap may be a wider crack spread or older, costlier stock still being sold. A record fall then means the lagged pass-through has finally arrived. (Illustrative, not actual data.)",
+  "relates_to_today": "UK petrol fell a record 16p a litre in November after crude dropped 22% over the month to 30 November (market data), yet remains above pre-war levels. With Brent reportedly rebounding to $96, the lag works in reverse: pump prices may stay sticky for a while, then rise."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T08:35:00.472843+00:00",
+ "evidence_items": 201,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
