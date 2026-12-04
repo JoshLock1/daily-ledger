@@ -958,28 +958,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "The bull market has a new problem. The 'smart money' is selling",
-   "summary": "Companies are shifting from share buybacks to stock issuance, adding new supply. Anthropic\u2019s $81 billion IPO puts that demand to the test.",
-   "url": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-20T14:15:29+00:00",
-   "canon": "https://cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
-   "id": "5f512f5c78c0",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia",
-   "summary": "Analysts note few concrete outcomes from the high-profile trilateral and other meetings for APEC in Shenzhen this week.",
-   "url": "https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-20T13:29:50+00:00",
-   "canon": "https://cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
-   "id": "a514005a0e78",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "JPMorgan is working on AI agent transactions that don\u2019t involve humans",
    "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
    "url": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
@@ -1472,17 +1450,6 @@
    "published": "2026-11-20T17:15:00+00:00",
    "canon": "https://federalreserve.gov/newsevents/speech/cook20261120a.htm",
    "id": "8d55837dc3b7",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Waller, Opening Remarks",
-   "summary": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
-   "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-   "source": "Federal Reserve Speeches",
-   "tier": "primary",
-   "published": "2026-11-20T13:25:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/speech/waller20261120a.htm",
-   "id": "4e8139b42336",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -14156,7 +14123,216 @@
    "canon": "https://bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
    "id": "f468edfe0a1b",
    "first_seen": "2026-12-04T12:07:56.545573+00:00"
+  },
+  {
+   "title": "US unexpectedly sheds 6,000 jobs in November",
+   "summary": "Economists had expected the economy to add 90,000 in the month.",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-04T14:22:07+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "id": "2ce1c08b52d6",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Designer Sir Paul Smith pledges estate to foundation",
+   "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+   "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-04T12:37:44+00:00",
+   "canon": "https://bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+   "id": "c77ea2eda3ed",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Jensen Huang Senate hearing exposes Republicans\u2019 growing rift with Trump",
+   "summary": "Lawmakers appear to be breaking with Trump\u2019s reign after dozens of Republican candidates lost midterm races Republican lawmakers fiercely grilled Jensen Huang, the Nvidia CEO , during Senate testimony this week, exposing a growing appetite within the party to break with Donald Trump after their midterm defeat. For more than roughly three hours , top Republicans allied with the US president pressed Huang on his affair with a suspected Chinese spy, his behavior as Nvidia\u2019s executive and his knowledge of chip smuggling. At times, they accused Huang of being uncommunicative and feigning naivety. C",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T12:08:21+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
+   "id": "818f203b31f8",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+   "summary": "Analysis finds percent of firms with plans to cut plastic and toxic chemical use dropped from 44% in 2024 to 10% in 2026 After years of progress, many top US retailers are abandoning commitments to reduce plastic and toxic chemical use, a new analysis by the Toxic Free Future non-profit has found . In 2024, 44% of leading retailers it reviewed had public plans to cut their use of products with plastic and toxic substances, but, two years later, that figure has plummeted to 10%. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T13:00:53+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+   "id": "e13728e622e2",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-04T13:57:27+00:00",
+   "canon": "https://cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "id": "a92d1981e349",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+   "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-04T14:22:36+00:00",
+   "canon": "https://cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "id": "42f7e1f5a625",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan\u2019s real-estate bust, says Bank of America strategist",
+   "summary": "Michael Hartnett wants to see the Fed\u2019s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027.",
+   "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T13:31:00+00:00",
+   "canon": "https://marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+   "id": "6123d9a86073",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
+   "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d",
+   "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T13:15:00+00:00",
+   "canon": "https://marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "id": "64d9db3c5d5c",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Read this before giving an AI agent access to your bank account. You\u2019ll be on the hook if it misuses your money.",
+   "summary": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
+   "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T13:09:00+00:00",
+   "canon": "https://marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
+   "id": "e39ce077e41c",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+   "summary": "Get ready for the jobs report as another blow may have landed on the AI trade.",
+   "url": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T12:34:00+00:00",
+   "canon": "https://marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
+   "id": "81527209fa2f",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Micron\u2019s stock tends to look cheapest right before a bust. Is this time different?",
+   "summary": "A simple math exercise shows just how resilient Micron shares would be if the boom in memory-chip prices subsided.",
+   "url": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T12:29:00+00:00",
+   "canon": "https://marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
+   "id": "e96a24419529",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances",
+   "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+   "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T12:28:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+   "id": "70068ead9928",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
+   "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
+   "url": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T12:11:00+00:00",
+   "canon": "https://marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+   "id": "4e1f29e3d995",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "US economy unexpectedly loses 6,000 jobs in November",
+   "summary": "Report comes ahead of Federal Reserve meeting next week",
+   "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T13:55:04+00:00",
+   "canon": "https://ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+   "id": "7856abe9d60a",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Burnham\u2019s AI tipping point",
+   "summary": "Plus, a curriculum shake-up and \u2018micro\u2019 cost of living measures",
+   "url": "https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T13:35:48+00:00",
+   "canon": "https://ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?syn-25a6b1a6=1",
+   "id": "726d1c65e4e6",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "UK housebuilders are paying the price for fire safety foot-dragging",
+   "summary": "Groups have underestimated the extent of problems that emerged after the Grenfell tragedy and have been slow to take action",
+   "url": "https://www.ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T12:53:43+00:00",
+   "canon": "https://ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd?syn-25a6b1a6=1",
+   "id": "dcfb00386667",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "China steps up to avoid UN climate science body running out of funding",
+   "summary": "\u2018We won a battle but we have not won the war,\u2019 diplomat warns over IPCC fight",
+   "url": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T12:38:49+00:00",
+   "canon": "https://ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
+   "id": "795bc69c412a",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "What\u2019s the matter with Britain? Martin Wolf talks to economist John Van Reenen",
+   "summary": "The LSE professor and government adviser on managing innovation \u2014 and why the UK could be well placed to benefit from AI",
+   "url": "https://www.ft.com/content/f59c350a-6b03-4671-9da7-ee7f78bb7874?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T12:30:02+00:00",
+   "canon": "https://ft.com/content/f59c350a-6b03-4671-9da7-ee7f78bb7874?syn-25a6b1a6=1",
+   "id": "6593f72bce62",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
+  },
+  {
+   "title": "Philip R. Lane: The next decade of the EU\u2019s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-04T13:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "id": "812f21e03e86",
+   "first_seen": "2026-12-04T14:23:41.146531+00:00"
   }
  ],
- "updated": "2026-12-04T12:07:56.545573+00:00"
+ "updated": "2026-12-04T14:23:41.146531+00:00"
 }
