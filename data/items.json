@@ -265,17 +265,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Trump threatens ban on US firms building AI data centres overseas",
-   "summary": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
-   "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-20T20:54:12+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-   "id": "f685cf3b2b3a",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
    "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
    "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
@@ -900,17 +889,6 @@
    "published": "2026-11-21T06:00:02+00:00",
    "canon": "https://cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
    "id": "2887b361f82c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-   "summary": "Odds that the S&P 500 will cross 8,000, which were once north of 70%, are extremely low on platform Kalshi.",
-   "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-20T19:59:03+00:00",
-   "canon": "https://cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-   "id": "46fc544e28cf",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -14651,7 +14629,73 @@
    "canon": "https://ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104",
    "id": "e83c095b9e40",
    "first_seen": "2026-12-04T19:11:55.518144+00:00"
+  },
+  {
+   "title": "State pension and child maintenance sites back online after cyber-attack",
+   "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-04T19:29:18+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "id": "f3426f20023f",
+   "first_seen": "2026-12-04T20:54:54.820667+00:00"
+  },
+  {
+   "title": "AI isn\u2019t coming for your job. It\u2019s creating new ones instead.",
+   "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it\u2019s destroying.",
+   "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T20:22:00+00:00",
+   "canon": "https://marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+   "id": "c36a687ff2bb",
+   "first_seen": "2026-12-04T20:54:54.820667+00:00"
+  },
+  {
+   "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+   "summary": "Fresh questions about OpenAI\u2019s growth trajectory are hanging over Oracle\u2019s stock and credit markets.",
+   "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T20:16:00+00:00",
+   "canon": "https://marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+   "id": "749c4e2a94df",
+   "first_seen": "2026-12-04T20:54:54.820667+00:00"
+  },
+  {
+   "title": "Housing costs aren\u2019t just a Gen Z problem \u2014 their parents also pay a price when young adults buy homes",
+   "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+   "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T20:15:00+00:00",
+   "canon": "https://marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+   "id": "341ac9f009e3",
+   "first_seen": "2026-12-04T20:54:54.820667+00:00"
+  },
+  {
+   "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+   "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+   "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T19:35:00+00:00",
+   "canon": "https://marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+   "id": "4d04564647ae",
+   "first_seen": "2026-12-04T20:54:54.820667+00:00"
+  },
+  {
+   "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+   "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+   "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-04T20:00:08+00:00",
+   "canon": "https://ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+   "id": "452b9c488ff7",
+   "first_seen": "2026-12-04T20:54:54.820667+00:00"
   }
  ],
- "updated": "2026-12-04T19:11:55.518144+00:00"
+ "updated": "2026-12-04T20:54:54.820667+00:00"
 }
