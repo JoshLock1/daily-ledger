@@ -15278,7 +15278,40 @@
    "canon": "https://marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
    "id": "e4d0cb0a026a",
    "first_seen": "2026-12-05T18:54:43.276888+00:00"
+  },
+  {
+   "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+   "summary": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in the cryptography, the encoding that keeps data secure. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-05T19:15:21+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+   "id": "c331a264e70a",
+   "first_seen": "2026-12-05T21:50:58.073832+00:00"
+  },
+  {
+   "title": "US military executes Fort Hood murderer by firing squad",
+   "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+   "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T21:07:45+00:00",
+   "canon": "https://ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+   "id": "93eb979e9e2f",
+   "first_seen": "2026-12-05T21:50:58.073832+00:00"
+  },
+  {
+   "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+   "summary": "Carmaker will invest \u20ac7bn in its vehicle assembly and component facilities",
+   "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T20:00:16+00:00",
+   "canon": "https://ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+   "id": "5ea0139a52b3",
+   "first_seen": "2026-12-05T21:50:58.073832+00:00"
   }
  ],
- "updated": "2026-12-05T20:52:48.826357+00:00"
+ "updated": "2026-12-05T21:50:58.073832+00:00"
 }
