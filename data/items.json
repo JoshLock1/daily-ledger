@@ -232,17 +232,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Can AI really help spot Black Friday deals? We put it to the test",
-   "summary": "We put four AI models to the test to see if they could save us money on a new TV.",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-21T00:06:11+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-   "id": "7dcf66a94f19",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Italian jeweller and businessman Paolo Bulgari dies aged 89",
    "summary": "In a statement to Italian media, his family remember him as \"the greatest jeweller of our time\".",
    "url": "https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
@@ -683,17 +672,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "\u2018Like an invisible stealth tax\u2019: ways to shield your cash from UK inflation",
-   "summary": "With living costs set to rise higher in 2027, here\u2019s how you can help your savings and pension keep up with soaring prices For many of us, it is when we go to the supermarket that we really notice the impact of inflation. The trolley-load of groceries that used to cost \u00a380 has broken the \u00a3100 barrier , and some of the packets look smaller than they were. But inflation also acts as an invisible stealth tax on savings cash, silently taking a bite out of many people\u2019s nest-eggs. When it is running high, the odds are that your savings are being eroded. Continue reading...",
-   "url": "https://www.theguardian.com/money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-21T07:00:52+00:00",
-   "canon": "https://theguardian.com/money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living",
-   "id": "b5e0c0cac617",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "\u2018National scandal\u2019: residents in England rally against surge in mega-warehouse developments",
    "summary": "Campaigners call out \u2018greed\u2019 of developers after 95% of \u2018megashed\u2019 planning applications approved in last 10 years When a planning application for a lot next to his new home landed in his letterbox, Jon Davis was crestfallen. He had just moved into the property in Bingham, Nottinghamshire, with his wife and toddler in June. Continue reading...",
    "url": "https://www.theguardian.com/politics/2026/nov/21/national-scandal-residents-in-england-rally-against-surge-in-mega-warehouse-developments",
@@ -867,17 +845,6 @@
    "published": "2026-11-23T23:28:19+00:00",
    "canon": "https://cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
    "id": "b66c1971f5f2",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "How China is using summits to expand its global influence",
-   "summary": "Chinese President Xi Jinping has helped coordinate yet another photo-op of global significance.",
-   "url": "https://www.cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-21T06:00:02+00:00",
-   "canon": "https://cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
-   "id": "2887b361f82c",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -14739,7 +14706,359 @@
    "canon": "https://ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
    "id": "a37917740b1b",
    "first_seen": "2026-12-04T22:57:20.791841+00:00"
+  },
+  {
+   "title": "Thousands of toys on offer from \u00a31 at charity sale",
+   "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+   "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-05T07:16:33+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+   "id": "abf536324ee6",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+   "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-05T01:32:28+00:00",
+   "canon": "https://bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "id": "0603f607a9c0",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "FT journalists escalate row over order to return to office four days a week",
+   "summary": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not \u2018presented a business case\u2019 for move Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Members of the FT\u2019s union have overwhelmingly voted to take the dispute to Acas, the government-backed workplace conciliation service, the final stage under the FT and National Union of Journalists house agreement. Continue reading...",
+   "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-05T07:00:20+00:00",
+   "canon": "https://theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+   "id": "1b6830cda978",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Trump champions tech CEOs a day after Jensen Huang\u2019s crushing Senate grilling",
+   "summary": "US president makes remarks on \u2018greatest legends\u2019 at groundbreaking ceremony for Arizona semiconductor plant Donald Trump on Friday praised tech CEOs as \u201cvisionaries\u201d at a groundbreaking ceremony for a semiconductor factory in Arizona just one day after Nvidia\u2019s chief faced a fierce public castigation in Washington. \u201cI want to just say that the people I just introduced, they\u2019re the greatest legends,\u201d Trump said. \u201cWe\u2019ll add Elon [Musk] and a couple of others in there. They\u2019re visionaries \u2026 they\u2019re the greatest maybe that the world has ever known.\u201d Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T23:51:28+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
+   "id": "c6f8480178af",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Chancellor unlocks \u00a31.2bn miners\u2019 pension pot after decades of campaigning",
+   "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a \u2018historic injustice\u2019 Thousands of former miners will receive higher pensions after the government agreed to release \u00a31.2bn to their scheme, marking the end of a \u201chistoric injustice\u201d after decades of campaigning. The chancellor, John Healey, announced on Friday he would unlock a \u00a31.2bn fund held by the government and generated by miners\u2019 pensions. This amount will be transferred into the Mineworkers\u2019 Pension Scheme (MPS), benefiting more than 100,000 former miners. Continue reading...",
+   "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T23:38:44+00:00",
+   "canon": "https://theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+   "id": "2bd31e96571d",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Burnham delays water industry bill after demanding route to public ownership",
+   "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after Andy Burnham demanded a more radical rewrite to pave the way for public ownership. The environment secretary, Angela Eagle, has been redrafting key parts of the legislation, which will reshape regulation in England and Wales and make it easier for the state to take control of failing companies such as Thames Water. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T19:37:56+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+   "id": "257fa0b86b6f",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Last-minute scramble to inject more AI policies into Burnham\u2019s 10-year plan",
+   "summary": "Issue rises to top of government agenda as King Charles calls for \u2018real urgency\u2019 at palace event with tech leaders Government officials are scrambling to update Andy Burnham\u2019s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world was at a \u201ctipping point\u201d on AI safety and King Charles said we had \u201clittle time to lose\u201d. Sources have told the Guardian that those close to the drafting process have been adding in last-minute changes to boost the government\u2019s policies, particularly when it comes to building domestic AI capability in ",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T17:12:59+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+   "id": "ca9fd5e64248",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Wetherspoon pubs offer good value, if you forget about Brexit | Letters",
+   "summary": "Readers respond to an article by Steve Rose on how the business founded by Tim Martin endures Re your article on the Wetherspoon chain\u2019s success ( \u2018Anybody could be in here. Nobody cares\u2019: how Wetherspoons survives the culture wars \u2013 despite the Tim Martin effect, 2 December ), I\u2019ve given up on airports and expensive travel insurance in favour of exploring my home country. Each Wetherspoon hotel \u2013 55 of them \u2013 is above or near one of the Wetherspoon pubs. They are providing my husband and me with fantastic destinations in the centre of great market towns. Parking is convenient and there are al",
+   "url": "https://www.theguardian.com/business/2026/dec/04/jd-wetherspoon-pubs-offer-good-value-if-you-forget-about-brexit",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T17:31:09+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/04/jd-wetherspoon-pubs-offer-good-value-if-you-forget-about-brexit",
+   "id": "ebf914f44e5e",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists\u2019 predictions",
+   "summary": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked down slightly to 4.0%, according to new data published on Friday. The labor department also revised down employment figures from the past two months by a combined 78,000 fewer jobs than was previously reported. September employment came down to 3,000 new jobs from 60,000, and October saw 144,000 new jobs, down from 165,000. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T13:41:07+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+   "id": "f8270fa01ee0",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
+   "summary": "President calls actor \u2018amazing man\u2019 days after airport in southern California voted to drop name over racist remarks Donald Trump signed an executive order renaming a national forest and a mountain peak in California after John Wayne after Orange county stripped the actor\u2019s name from its airport because of the actor\u2019s history of racist remarks. Trump signed the order while speaking at the Ronald Reagan presidential library in southern California with Wayne\u2019s family joining him on stage. He said the order changes the name of San Bernardino national forest to John Wayne national forest, and rena",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-05T01:37:51+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+   "id": "bd1f1dc8432a",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "\u2018They\u2019re all trying to outsmart each other\u2019: how AI is distorting the jobs market for seekers and recruiters alike",
+   "summary": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking \u201cOpen different doors. You may find a \u2018you\u2019 there that you never knew was yours,\u201d reads my latest job application rejection letter from yet another recruiter. \u201cAnything can happen,\u201d promises the slightly mangled Mary Poppins quote. As a 36-year-old who once worked in communications, I\u2019ve applied for jobs across three separate decades, which means I\u2019ve seen some rejection letters in my time. They used to be short, sometimes brutally so. Sometimes I\u2019d never",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-04T14:00:56+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+   "id": "686713f2d5e5",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
+   "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+   "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-05T03:07:00+00:00",
+   "canon": "https://marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+   "id": "8d4789ac2ed2",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+   "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+   "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-05T02:02:00+00:00",
+   "canon": "https://marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "id": "494e7b2ea5f3",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+   "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T23:38:00+00:00",
+   "canon": "https://marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "id": "7b18deee39da",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+   "summary": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+   "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-04T23:07:00+00:00",
+   "canon": "https://marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+   "id": "855b00fe890d",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "UK pharma bill set to fall despite deal with Trump to spend more",
+   "summary": "NHS spending on newer medicines is forecast to drop around 1% this year",
+   "url": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:15+00:00",
+   "canon": "https://ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1",
+   "id": "6e8ccee25631",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "The rise of the populist right is not a mystery",
+   "summary": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
+   "url": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:15+00:00",
+   "canon": "https://ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
+   "id": "c317b63c3482",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Re-industrialising Britain means quantum not \u2018nostalgia\u2019, says Reynolds",
+   "summary": "Business secretary wants to double down on fields that provide well-paid jobs, but is wary of EU rules tying up thriving sectors",
+   "url": "https://www.ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:07+00:00",
+   "canon": "https://ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c?syn-25a6b1a6=1",
+   "id": "b1118aff9787",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Airtel Money shows London still has emerging-market pull",
+   "summary": "Addition of Africa-focused fintech to FTSE 100 proves the UK doesn\u2019t always lose when companies vote with their feet",
+   "url": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:06+00:00",
+   "canon": "https://ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
+   "id": "a087a2ed0494",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "\u2018Stab in the back\u2019: Renault clashes with Paris over EU car parts rules",
+   "summary": "Carmaker warns some of its EVs will fall foul of \u2018Made in Europe\u2019 content rules unless implementation from 2028 is delayed",
+   "url": "https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:06+00:00",
+   "canon": "https://ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1",
+   "id": "7b10ec1983df",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "It\u2019s time to abolish stamp duty \u2014 a 300-year-old drag on growth",
+   "summary": "A tax designed to last only four years is well into its fourth century and over time has been charged on everything from playing cards to hats",
+   "url": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:06+00:00",
+   "canon": "https://ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1",
+   "id": "6cd1aac6ade3",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
+   "summary": "Zameer Choudrey has been a board member of United Bank Limited, Pakistan\u2019s largest bank by assets, since 2002",
+   "url": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:06+00:00",
+   "canon": "https://ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1",
+   "id": "61979ff3a86b",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Global pension plans shift away from US assets",
+   "summary": "Trump administration policies and market concentration risks push investors towards Europe and emerging markets",
+   "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:01:06+00:00",
+   "canon": "https://ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+   "id": "f72dd139d43d",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Warren Buffett and the triumph of the casino",
+   "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+   "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:00:56+00:00",
+   "canon": "https://ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+   "id": "7b17726a3762",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "GCSE shake-up threatens foreign language degrees, say academics",
+   "summary": "Proposed changes to school performance measures would widen pupils\u2019 subject choices",
+   "url": "https://www.ft.com/content/0dd574bf-849c-45aa-ab97-782ec9d537a6",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:00:51+00:00",
+   "canon": "https://ft.com/content/0dd574bf-849c-45aa-ab97-782ec9d537a6",
+   "id": "f05726f2abd0",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "How panettone conquered Christmas",
+   "summary": "Once a humble Milanese speciality, panettone is now a \u20ac2bn global obsession, with top chefs, artisan bakers and supermarkets competing for a slice. Has the craze gone too far?",
+   "url": "https://www.ft.com/content/5868c85c-f597-4442-8d4a-68bd8ce7f5f5",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:00:41+00:00",
+   "canon": "https://ft.com/content/5868c85c-f597-4442-8d4a-68bd8ce7f5f5",
+   "id": "a7efbb303ce8",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "The improbable maths of Elon Musk\u2019s mega-merger",
+   "summary": "The directors hammering out a deal between Tesla and SpaceX have to please two sets of shareholders",
+   "url": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:00:05+00:00",
+   "canon": "https://ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1",
+   "id": "447031409b4b",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "James Graham on why we need Writers\u2019 Block",
+   "summary": "The Standard of Living playwright joins the call for more affordable housing",
+   "url": "https://www.ft.com/content/f27d8e29-11fb-40b7-937c-4ed893c36cd1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T05:00:05+00:00",
+   "canon": "https://ft.com/content/f27d8e29-11fb-40b7-937c-4ed893c36cd1",
+   "id": "3839ae323318",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Alleged assassination plot fuels febrile mood in Indonesian politics",
+   "summary": "Shock and incredulity in Jakarta as president alleges vast conspiracy including wiretap against him",
+   "url": "https://www.ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T04:20:53+00:00",
+   "canon": "https://ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83?syn-25a6b1a6=1",
+   "id": "b9f1cce982be",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Jensen Huang\u2019s closed-door House testimony: five takeaways",
+   "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
+   "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T04:18:42+00:00",
+   "canon": "https://ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+   "id": "1cb8e6336a16",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "Nvidia filing delay raises new questions for chip group",
+   "summary": "Improper \u2018tone at the top\u2019 casts doubt over quality of financial reporting",
+   "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T02:50:21+00:00",
+   "canon": "https://ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+   "id": "17a6365726a0",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
+  },
+  {
+   "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+   "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+   "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-05T01:57:11+00:00",
+   "canon": "https://ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+   "id": "999a0b28ffe0",
+   "first_seen": "2026-12-05T08:21:23.450784+00:00"
   }
  ],
- "updated": "2026-12-04T22:57:20.791841+00:00"
+ "updated": "2026-12-05T08:21:23.450784+00:00"
 }

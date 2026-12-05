@@ -1,0 +1,649 @@
+{
+ "headline": "US employers unexpectedly cut jobs in November just before a Fed meeting, while AI-related worries hit tech shares and bitcoin and India raised interest rates sharply.",
+ "stories": [
+  {
+   "id": "us-jobs-november",
+   "category": "global-economy",
+   "headline": "US economy unexpectedly loses 6,000 jobs in November, days before the Federal Reserve meets",
+   "label": "confirmed",
+   "what_happened": "The US economy lost 6,000 jobs in November, according to reports on Friday 4 December from the Financial Times and the BBC. Economists had expected a gain of 90,000 (BBC). A CNBC preview published the evening before put the consensus slightly lower, at 86,000, so the exact forecast depends on the survey, but every version pointed to growth, not a fall.\n\nThe figure is the monthly change in 'nonfarm payrolls', the official count of paid jobs outside agriculture. It follows a strong October, which CNBC's preview said had shown a surge of 165,000. The swing from a large gain to a small loss is sharp. A single month's figure is also noisy and is usually revised later, so one report should not be treated as a trend.\n\nThe FT notes the report arrives ahead of a Federal Reserve meeting next week; the evidence supplied does not give the exact date or any market-implied expectation for the decision. Separately, CNBC reports that President Trump said he received a phone call from Warsh before the meeting and that the two discussed the economy and the labour market. This is Trump's own account, reported by one outlet (CNBC), and the supplied material does not say what, if anything, was agreed.\n\nThe supplied evidence does not include the unemployment rate, wage growth or the revisions to earlier months, which are needed to judge how serious the weakness is.",
+   "why_happened": "The evidence does not explain the miss. Possible explanations, none confirmed here, include genuine hiring caution by firms, payback after October's unusually large gain, or statistical noise and later revision. It is too early to say which applies.",
+   "why_matters": "The US labour market is one of the main inputs into the Fed's decisions on interest rates. A negative number when economists expected a solid gain raises the chance the Fed sees the economy cooling and leans towards cutting rates, although it will also weigh inflation, which the supplied evidence does not cover. Rate expectations feed into mortgage costs, the dollar, equity valuations and borrowing costs worldwide.",
+   "why_matters_placeholder": null,
+   "what_next": "The Fed meeting next week is the key event. Watch the unemployment rate and revisions in the full jobs report, the Fed's written statement and projections, and how the chair describes the balance between jobs and prices. The next monthly jobs report will show whether November was an aberration. All of this is forecast territory: the data do not dictate the Fed's choice.",
+   "who_affected": "US workers and employers; the Federal Reserve; holders of US government bonds and the dollar; global investors; emerging markets sensitive to US rates.",
+   "key_takeaway": "A forecast gain of about 90,000 jobs turned into a loss of 6,000, which puts the labour market at the centre of next week's Fed meeting. One month of data is a signal, not a verdict.",
+   "vs_expectations": "Well below expectations: -6,000 against a forecast gain of about 90,000 (BBC) or 86,000 (CNBC preview).",
+   "importance": 7,
+   "importance_reason": "A large downside surprise in the world's biggest economy's jobs data, immediately before a central bank meeting, has wide consequences for rates and markets.",
+   "glossary": [
+    {
+     "term": "Nonfarm payrolls",
+     "meaning": "The monthly official count of the net change in paid jobs in the US, excluding farm work."
+    },
+    {
+     "term": "Consensus forecast",
+     "meaning": "The average of economists' predictions before a data release; markets react to the gap between it and the actual figure."
+    }
+   ],
+   "connections": [
+    "ai-selloff-openai",
+    "india-rbi-hike"
+   ],
+   "sources": [
+    {
+     "id": "7856abe9d60a",
+     "title": "US economy unexpectedly loses 6,000 jobs in November",
+     "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T13:55:04+00:00"
+    },
+    {
+     "id": "2ce1c08b52d6",
+     "title": "US unexpectedly sheds 6,000 jobs in November",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-04T14:22:07+00:00"
+    },
+    {
+     "id": "69ec80cc8417",
+     "title": "The big November jobs report will be released Friday. Here's what to expect",
+     "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-03T21:28:10+00:00"
+    },
+    {
+     "id": "f932a50ab1f2",
+     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+     "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-03T21:13:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-selloff-openai",
+   "category": "financial-markets",
+   "headline": "Tech shares slide on reports that OpenAI is missing revenue targets, as Anthropic is fast-tracked into the Nasdaq-100",
+   "label": "reported",
+   "what_happened": "The Guardian, citing the Wall Street Journal, reports that OpenAI, the maker of ChatGPT, is missing its internal revenue targets. It has struggled to grow sales since September and is behind plan for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2. This is a single-source claim (the WSJ, relayed by the Guardian) and the company's response is not in the evidence. The Guardian links it to a technology sell-off, and the FT said Wall Street was set to open lower on 'new AI fears', with Asian markets falling and OpenAI investor SoftBank among the biggest decliners.\n\nThe same day brought a contrasting signal of enthusiasm. The FT reports that Anthropic will join the Nasdaq-100 index in December after the exchange operator loosened its entry requirements. MarketWatch says it is being fast-tracked just weeks after its market debut and that its shares have been 'on a tear'. TeraWulf, described as Anthropic's data-centre partner, is looking to raise $5bn in bonds to pay for a Kentucky facility (FT headline).\n\nThe market data supplied for the S&P 500 is the 3 December close, 7,405.98 (+0.06% on the day, +3.11% over five days, but -2.15% over a month), so it does not yet show Friday's moves.",
+   "why_happened": "The reported cause of the sell-off is the OpenAI revenue story (confirmed only as reported by the WSJ via the Guardian and FT framing). Other drivers are possible but not established in the evidence, including bitcoin weakness and broader unease about the high valuations and heavy spending on AI infrastructure.",
+   "why_matters": "A large share of recent stock-market gains and corporate investment has rested on the assumption that AI revenues will grow fast enough to repay enormous spending on chips and data centres. If a leading developer is falling short of its sales plans, that assumption is questioned. A MarketWatch piece the same day also warns that belief in 'buying the dip' is near an all-time high, which it argues can be a sign of overconfidence (an opinion). Conversely, index inclusion for Anthropic means funds that track the Nasdaq-100 will have to buy its shares, a mechanical source of demand unrelated to the company's business performance.",
+   "what_next": "Watch Friday's US close and Monday's open, any OpenAI response, the Anthropic index inclusion date, and how the Fed meeting and weak jobs data interact with the tech mood. Bond-market appetite for AI infrastructure deals such as TeraWulf's will be a gauge of financing conditions.",
+   "who_affected": "Technology shareholders and index funds; OpenAI, SoftBank, Nvidia and other AI suppliers; data-centre developers and their bondholders; Asian markets.",
+   "key_takeaway": "The AI trade sent two signals on the same day: a report of OpenAI missing revenue targets hit tech shares, while Anthropic's index fast-track showed investor appetite. Only the first is a single-source report.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "AI spending is a major driver of equity markets and investment, but the trigger is one outlet's report and the full market reaction is not yet in the data.",
+   "glossary": [
+    {
+     "term": "Nasdaq-100",
+     "meaning": "An index of 100 large non-financial companies listed on the Nasdaq exchange, tracked by many funds."
+    },
+    {
+     "term": "Index inclusion effect",
+     "meaning": "The forced buying by passive funds when a stock joins an index, which can lift the price regardless of fundamentals."
+    },
+    {
+     "term": "Flotation (IPO)",
+     "meaning": "First sale of a company's shares to the public on a stock exchange."
+    }
+   ],
+   "connections": [
+    "bitcoin-encryption",
+    "nvidia-huang-hearing",
+    "us-jobs-november"
+   ],
+   "sources": [
+    {
+     "id": "f51f5f4dfa94",
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T09:02:39+00:00"
+    },
+    {
+     "id": "522522069453",
+     "title": "Stocks hit as OpenAI \u2018missing revenue targets\u2019, and encryption fears hurt bitcoin \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T08:19:48+00:00"
+    },
+    {
+     "id": "f6920b76b84a",
+     "title": "Wall Street set to open lower after new AI fears spook investors",
+     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T08:18:53+00:00"
+    },
+    {
+     "id": "f2836549874f",
+     "title": "Anthropic to join Nasdaq 100 in December",
+     "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T08:03:12+00:00"
+    },
+    {
+     "id": "136373d656ab",
+     "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+     "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-04T02:34:00+00:00"
+    },
+    {
+     "id": "c1f441aa04be",
+     "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+     "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T04:00:32+00:00"
+    },
+    {
+     "id": "b8ad163cad26",
+     "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
+     "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-04T08:11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bitcoin-encryption",
+   "category": "financial-markets",
+   "headline": "Bitcoin falls to a two-year low as fears grow that AI could break encryption",
+   "label": "reported",
+   "what_happened": "The BBC reports that bitcoin hit a two-year low on Friday after some of the world's biggest technology firms urged organisations to update their encryption systems. The FT reports that crypto executives see an 'existential' risk for bitcoin from the encryption threat, viewing it as uniquely vulnerable because no single person or group has decision-making power to push through a fix. The FT newsletter also says banks are braced for a multibillion-dollar bill to overhaul cyber security.\n\nMarketWatch frames the concern for ordinary savers and says the fix would be costly, comparing it with the Y2K overhaul. Its premise is that hackers could steal data now and unlock it years later once the technology to do so exists. The evidence does not say that any encryption has actually been broken; the worry concerns future capabilities.\n\nThe supplied market data for bitcoin is the 28 November close, $59,124 (-21.95% over a month, 52-week low $58,559), so Friday's low is not in the table. Gold closed at $3,754 on 4 December (-0.45% on the day, +3.15% over five days, but -7.83% over a month).",
+   "why_happened": "The stated trigger (BBC) is warnings from large tech firms about encryption. Bitcoin's one-month fall of about 22% predates that, so other drivers such as the wider risk-off mood in tech are possible but unconfirmed.",
+   "why_matters": "Bitcoin's security rests on cryptography, and its value on trust that the code will keep working. Because it has no central owner, upgrading it requires broad agreement, which may be slow. For banks, the issue is the cost and complexity of replacing encryption across the whole financial system. This is a cost story as well as a risk story.",
+   "what_next": "Watch for concrete migration plans from banks, regulators and the bitcoin developer community, and whether other 'hard' assets such as gold attract attention. Treat the 'existential' framing as industry opinion, not settled fact.",
+   "who_affected": "Bitcoin and crypto holders; banks and payment firms; technology suppliers of security; consumers whose data is stored.",
+   "key_takeaway": "Bitcoin has dropped to a two-year low on a security fear about the future, not a present breach. The cost of upgrading encryption could become a real expense for banks.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Meaningful for crypto and bank costs, but the threat is prospective and the evidence is mostly press and opinion.",
+   "glossary": [
+    {
+     "term": "Encryption",
+     "meaning": "Mathematical scrambling of data so only holders of the right key can read it; it protects banking, messaging and cryptocurrency."
+    },
+    {
+     "term": "Harvest now, decrypt later",
+     "meaning": "Collecting encrypted data today in order to unlock it years later when more powerful tools exist."
+    }
+   ],
+   "connections": [
+    "ai-selloff-openai"
+   ],
+   "sources": [
+    {
+     "id": "63ae024cf5eb",
+     "title": "Bitcoin hits two-year low over AI encryption fears",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-04T07:59:34+00:00"
+    },
+    {
+     "id": "7dbcf5abaaf2",
+     "title": "Crypto executives see \u2018existential\u2019 risk for bitcoin amid encryption threat",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T05:00:23+00:00"
+    },
+    {
+     "id": "12d094152169",
+     "title": "FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security",
+     "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T05:31:51+00:00"
+    },
+    {
+     "id": "cea7e77dd90c",
+     "title": "Should you worry about AI cracking the encryption on your bank account? Here\u2019s what to know.",
+     "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-03T20:32:00+00:00"
+    },
+    {
+     "id": "4e3c5398e073",
+     "title": "Hackers could steal your data and unlock it years later \u2014 unless a Y2K-style tech overhaul happens",
+     "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-03T22:26:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "india-rbi-hike",
+   "category": "central-banks",
+   "headline": "India's central bank raises rates by 50 basis points, its biggest rise in four years, as inflation climbs",
+   "label": "confirmed",
+   "what_happened": "The Reserve Bank of India raised its policy interest rate by 50 basis points (half a percentage point), a bigger move than economists expected, according to CNBC and the FT. The FT calls it the biggest rate rise in four years. CNBC says retail inflation in October reached 6.09% and that several economists expect it to stay around that level until mid-2027.\n\nThe FT says the RBI is extending its tightening against a backdrop of strong economic growth, foreign inflows and a rebound in the rupee. The evidence does not give the new level of the policy rate.",
+   "why_happened": "The stated reason is inflation risk, with above-6% inflation. The FT adds strong growth and foreign inflows as context. Whether higher energy prices earlier in the year contributed is not stated in the evidence.",
+   "why_matters": "India is a large, fast-growing economy, and a surprise-sized rise signals that its central bank prioritises price stability even with growth strong. It contrasts with the US, where a negative jobs figure may push the other way. Diverging policy moves can affect currencies and capital flows.",
+   "what_next": "Watch the next Indian inflation reading, the rupee, and whether the RBI signals more rises. Forecasts that inflation stays elevated until mid-2027 are economists' predictions, not certainties.",
+   "who_affected": "Indian borrowers, businesses and savers; foreign investors in Indian assets; the rupee.",
+   "key_takeaway": "The RBI hiked 50 bp, more than expected, because inflation is above 6%, even as the US labour market weakens.",
+   "vs_expectations": "Above expectations: a sharper-than-expected 50 bp rise (CNBC).",
+   "importance": 5,
+   "importance_reason": "A significant policy move in a major emerging economy, but with limited direct global spillover in the evidence.",
+   "glossary": [
+    {
+     "term": "Basis point",
+     "meaning": "One hundredth of a percentage point; 50 basis points is half a percentage point."
+    },
+    {
+     "term": "Policy rate",
+     "meaning": "The interest rate set by a central bank that anchors borrowing costs across the economy."
+    }
+   ],
+   "connections": [
+    "us-jobs-november"
+   ],
+   "sources": [
+    {
+     "id": "38eb046a3ec6",
+     "title": "Who are the winners and losers from the Scottish Budget?",
+     "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-04T06:26:00+00:00"
+    },
+    {
+     "id": "0f3e66d82b13",
+     "title": "India warns on inflation and makes biggest rate rise in four years",
+     "url": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T06:51:05+00:00"
+    },
+    {
+     "id": "6226baae2e99",
+     "title": "US doubles down on threats to major shipping nations over carbon tax",
+     "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T05:00:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-hearing",
+   "category": "geopolitics",
+   "headline": "Nvidia's Jensen Huang grilled by senators over AI chip smuggling and national security",
+   "label": "confirmed",
+   "what_happened": "Nvidia chief executive Jensen Huang faced a three-hour public Senate Banking Committee hearing on Thursday 3 December, according to the BBC, FT, Guardian and MarketWatch. The BBC reports he said AI chips were smuggled into China. Senators pressed him on the company's knowledge of clients' alleged smuggling and on his relationship with a woman suspected to be a Chinese spy, which US intelligence is said by the Guardian to regard as an espionage scandal.\n\nThe Guardian says Huang resigned after reports of affairs and was reinstated last week, with the Trump administration pushing for his return. MarketWatch says several senators have called for more questioning and subpoenas. Lawmakers from both parties were critical. A Guardian commentary arguing that the administration considers Nvidia indispensable is opinion.",
+   "why_happened": "Congress is scrutinising export controls on advanced chips and the security risks linked to Nvidia's leadership. Why the administration backed Huang's reinstatement is characterised only in opinion pieces.",
+   "why_matters": "Nvidia is central to the AI investment boom, so political risk to its leadership or sales to China touches the whole AI supply chain and the stocks tied to it. Tougher enforcement of export rules could affect revenues and US\u2013China relations.",
+   "what_next": "Watch for subpoenas, further hearings, and any tightening of export-control enforcement. The outcome is uncertain.",
+   "who_affected": "Nvidia and its shareholders; chip customers and resellers; US\u2013China trade; AI-linked equities.",
+   "key_takeaway": "The hearing adds a political layer of risk to the AI trade, separate from the revenue worries around OpenAI.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Concerns a systemically important company and US\u2013China technology policy, but no formal measures yet.",
+   "glossary": [
+    {
+     "term": "Export controls",
+     "meaning": "Government limits on selling sensitive technology, such as advanced chips, to certain countries."
+    },
+    {
+     "term": "Subpoena",
+     "meaning": "A legal order compelling someone to testify or provide documents."
+    }
+   ],
+   "connections": [
+    "ai-selloff-openai"
+   ],
+   "sources": [
+    {
+     "id": "2fa50dea67ff",
+     "title": "Huang hammered by senators over AI chip smuggling and national security",
+     "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-03T21:25:23+00:00"
+    },
+    {
+     "id": "1574795d1c51",
+     "title": "Congress is fired up about Nvidia. Jensen Huang\u2019s Washington problems are just beginning.",
+     "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-03T21:26:00+00:00"
+    },
+    {
+     "id": "d2f71ea38afa",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-03T21:35:35+00:00"
+    },
+    {
+     "id": "1dd6bcbdb5c0",
+     "title": "The six biggest moments from Jensen Huang\u2019s grilling in Congress",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T21:28:46+00:00"
+    },
+    {
+     "id": "c6a10d1f88ab",
+     "title": "Jensen Huang accused of having \u2018sold out\u2019 US during tense Senate hearing",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-03T21:54:11+00:00"
+    },
+    {
+     "id": "35d75a037e0b",
+     "title": "Trump seems more than willing to hand control to the Huang gang",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T07:00:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "energy-costs-uk-gulf",
+   "category": "global-economy",
+   "headline": "UK household energy price cap to jump 26% in January even as crude oil has fallen sharply; Gulf insurance costs surge",
+   "label": "reported",
+   "what_happened": "The Guardian reports that the energy price cap for households in Great Britain will jump 26% in January. It says the chancellor, John Healey, will write to the 20 million households in council tax bands A to D who are due the \u00a3100 energy payment announced in the October Budget, urging people to consider fixed-rate tariffs.\n\nSeparately, the FT reports that insurance prices have surged in Gulf countries, with Google buying political violence cover for its data centres in Saudi Arabia, and that repair bills are expected to exceed $200bn. The evidence does not detail the events behind the damage estimate.\n\nThe supplied market data show Brent crude at $89.35 at the 30 November close, down 22.22% over a month and well below its 52-week high of $118.35. That data is a few days old. A Guardian opinion piece argues the UK should let go of the dream of being an oil nation.",
+   "why_happened": "The evidence does not explain the 26% rise. Regulated caps are normally set on wholesale costs observed over an earlier window, so retail prices can keep rising after wholesale prices fall. That is general background, not a statement from the evidence about this particular rise.",
+   "why_matters": "Household energy bills are a large and visible part of living costs and feed into measured inflation. A large rise lifts costs for families even if crude has fallen, and the government is trying to cushion this through targeted payments and advice to fix tariffs.",
+   "what_next": "Watch the January cap taking effect, whether fixed tariffs are cheaper than the cap, and whether oil continues to fall. Gulf insurance costs matter for the risk premium on regional energy and technology investment.",
+   "who_affected": "UK households, especially those outside bands A to D; energy suppliers; insurers; Gulf infrastructure investors.",
+   "key_takeaway": "Retail energy prices respond to wholesale prices with a delay, so a big January bill rise can coincide with falling crude oil.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Important to UK household finances, but the details behind the rise and the Gulf damage are thin in the evidence.",
+   "glossary": [
+    {
+     "term": "Price cap",
+     "meaning": "A regulator-set limit on the unit price suppliers can charge households on standard tariffs in Great Britain."
+    },
+    {
+     "term": "Political violence cover",
+     "meaning": "Insurance that pays out for damage from events such as war, terrorism or civil unrest."
+    }
+   ],
+   "connections": [
+    "us-jobs-november"
+   ],
+   "sources": [
+    {
+     "id": "5358356b7a2a",
+     "title": "The chancellor wants us all to fix our energy bills. But what\u2019s the best deal for you?",
+     "url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T07:00:38+00:00"
+    },
+    {
+     "id": "1982e9c0b06e",
+     "title": "Google data centres in Saudi Arabia buy political violence cover",
+     "url": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T05:00:04+00:00"
+    },
+    {
+     "id": "c9596c569a4f",
+     "title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T06:00:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "vistry-credit-insurers",
+   "category": "companies",
+   "headline": "Credit insurers reportedly withdraw cover for suppliers to UK housebuilder Vistry",
+   "label": "reported",
+   "what_happened": "The Guardian's business blog, citing the Financial Times, reports that Allianz Trade, Coface and Atradius, the world's three biggest trade credit insurers, have told insurance brokers they will wind down existing policies covering suppliers to Vistry as concern grows over the housebuilder's financial health. Vistry shares fell 3% at the start of trading, towards a record low.\n\nThis is a single-source report (FT via the Guardian) and the evidence does not include comment from Vistry or the insurers.",
+   "why_happened": "The stated cause is concern over Vistry's financial health. The evidence does not give details of its finances.",
+   "why_matters": "Trade credit insurance lets suppliers sell on credit knowing they will be paid if the buyer fails. Without it, suppliers may demand upfront payment or cut deliveries, which strains the builder's cash and can slow construction. Withdrawal by all three major insurers is a notable signal about perceived risk.",
+   "what_next": "Watch for a Vistry statement, supplier behaviour and share-price moves. The wider question is whether other UK housebuilders face similar scrutiny, which the evidence does not address.",
+   "who_affected": "Vistry shareholders, suppliers and subcontractors; UK housebuilding; credit insurers.",
+   "key_takeaway": "Insurers pulling cover is a market-based warning that can itself deepen a company's difficulties.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "A significant company-specific risk signal in UK housing, but based on one report.",
+   "glossary": [
+    {
+     "term": "Trade credit insurance",
+     "meaning": "Insurance that protects a supplier against non-payment by customers it has sold to on credit."
+    }
+   ],
+   "connections": [],
+   "sources": [
+    {
+     "id": "522522069453",
+     "title": "Stocks hit as OpenAI \u2018missing revenue targets\u2019, and encryption fears hurt bitcoin \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T08:19:48+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Weak US jobs, AI nerves and the rate outlook",
+   "story_ids": [
+    "us-jobs-november",
+    "ai-selloff-openai",
+    "bitcoin-encryption"
+   ],
+   "mechanism": "A negative jobs number raises the possibility of lower US interest rates, which usually helps shares by lowering the discount rate on future earnings. But weak jobs can also signal weaker demand, which hurts profits. At the same time, the AI-related worries (OpenAI's reported revenue shortfall, the encryption fears hitting bitcoin) concern the most expensive and most richly valued part of the market. The combination makes the Fed meeting next week a test of whether investors believe in rate relief or fear a slowdown. This is interpretation: the evidence does not show how investors positioned.",
+   "caveats": "The market data lags: the S&P 500 close is from 3 December, before the jobs report and the sell-off reports. Causation is not established."
+  },
+  {
+   "title": "Diverging central banks",
+   "story_ids": [
+    "us-jobs-november",
+    "india-rbi-hike"
+   ],
+   "mechanism": "India is tightening because inflation is above 6% while growth and capital inflows are strong. The US faces falling employment. Diverging policy affects exchange rates and capital flows. The dollar index closed at a 52-week high of 104.7 on 1 December, though its data is before the jobs report.",
+   "caveats": "Different economies, different inflation problems; no direct causal link between the two decisions."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "S&P 500",
+   "what_happened": "Closed at 7,405.98 on 3 December, up 0.06% on the day and 3.11% over five days, but down 2.15% over a month and about 5% below its 52-week high of 7,818.93.",
+   "significance": "The index looked steady before Friday's jobs data and AI-related sell-off reports, which are not in this figure. The FT said Wall Street was set to open lower.",
+   "possible_drivers": [
+    {
+     "driver": "Reported OpenAI revenue shortfall and tech sell-off",
+     "status": "possible"
+    },
+    {
+     "driver": "Weak US jobs report altering rate expectations",
+     "status": "possible"
+    },
+    {
+     "driver": "Earlier five-day rebound from a weaker month",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors were cautiously recovering before the news; confidence in AI-led growth looks fragile.",
+   "wider_economy": "Equity prices affect household wealth, corporate funding costs and investment plans.",
+   "watch_next": "Friday's close and Monday's open."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "Closed at $59,124 on 28 November, down 1.24% on the day and 21.95% over a month, near its 52-week low of $58,559. The BBC reports a two-year low on Friday.",
+   "significance": "The fall suggests weakening appetite for speculative assets.",
+   "possible_drivers": [
+    {
+     "driver": "Encryption warnings from major tech firms (BBC)",
+     "status": "confirmed"
+    },
+    {
+     "driver": "Broader risk aversion in tech",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are questioning crypto's long-term security and risk profile.",
+   "wider_economy": "Limited direct effect, but it affects crypto-linked firms and sentiment toward speculative investments.",
+   "watch_next": "Developer and industry responses on a security upgrade."
+  },
+  {
+   "market": "Gold (USD/oz)",
+   "what_happened": "Closed at $3,754.10 on 4 December, down 0.45% on the day, up 3.15% over five days, down 7.83% over a month and far below its 52-week high of $5,318.40.",
+   "significance": "Gold has rebounded recently but remains well off its peak.",
+   "possible_drivers": [
+    {
+     "driver": "Shifts in rate expectations after weak jobs data",
+     "status": "possible"
+    },
+    {
+     "driver": "Dollar strength",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "No clear flight to safety on the day; the move is small.",
+   "wider_economy": "Gold reflects demand for protection from inflation, currency and geopolitical risk.",
+   "watch_next": "Fed meeting outcome and the dollar."
+  },
+  {
+   "market": "Brent crude",
+   "what_happened": "At $89.35 on 30 November (the latest close supplied), down 6.38% on the day and 22.22% over a month, versus a 52-week high of $118.35.",
+   "significance": "A large monthly drop eases inflation pressure if sustained, though the data is several days old.",
+   "possible_drivers": [
+    {
+     "driver": "Not stated in the evidence",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Energy-cost pressures may be easing at the wholesale level.",
+   "wider_economy": "Lower crude eventually reaches fuel and energy bills with a lag, as the UK price-cap story shows.",
+   "watch_next": "Updated closes."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "Closed at 104.729 on 1 December, up 0.32% on the day and 2.8% over a month, at its 52-week high.",
+   "significance": "A strong dollar tightens global financial conditions.",
+   "possible_drivers": [
+    {
+     "driver": "Not stated in the evidence",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Demand for dollars was strong before the jobs report.",
+   "wider_economy": "Affects emerging-market borrowers and commodity prices.",
+   "watch_next": "Reaction to the jobs data and the Fed."
+  }
+ ],
+ "market_relationships": "The supplied market closes are on different dates (S&P 3 December, gold 4 December, dollar 1 December, Brent 30 November, bitcoin 28 November), so cross-asset comparisons must be made with caution. Interpretation, not confirmed fact: a weak US jobs figure would normally lower expected US interest rates, which tends to support gold and shares but weaken the dollar. Against that, the AI-related sell-off pushes in the opposite direction for tech shares and bitcoin. The dollar at a 52-week high before the jobs data and gold 30% below its 52-week high show how much the picture may shift as fresh data arrive. Falling crude oil eases inflation worries at the wholesale level, which would give central banks more room, but the lag into retail prices means households do not feel it quickly.",
+ "reports": [
+  {
+   "title": "UBS billionaires report",
+   "examines": "The number and combined wealth of the world's billionaires.",
+   "producer": "UBS (Swiss bank), via the BBC",
+   "credibility": "A major bank with wealth-management interests; widely quoted, but we have only the BBC summary.",
+   "key_findings": "The number of billionaires has hit a record high and their combined wealth is almost $20tn.",
+   "statistics_mean": "The total is a sum of estimated net worth, which moves with asset prices, so it is sensitive to share valuations.",
+   "implications": "Shows how concentrated wealth has become after gains in asset markets.",
+   "limitations": "Methodology and the year-on-year change are not in the evidence; wealth estimates are approximate.",
+   "monitor": "Whether falling tech and crypto prices reduce these totals.",
+   "sources": [
+    {
+     "id": "adb8d15b0782",
+     "title": "Number of billionaires hits record high, banking giant says",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-04T01:51:56+00:00"
+    }
+   ]
+  },
+  {
+   "title": "UK datacentre electricity analysis",
+   "examines": "The scale of electricity needed if planned UK datacentres are built.",
+   "producer": "The Guardian and SourceMaterial, in a collaboration with European media outlets analysing documents on 2,900 active and planned facilities",
+   "credibility": "Journalistic analysis of planning documents; it relies on developers' stated plans.",
+   "key_findings": "Plans for 140 UK datacentres could use 153 TWh of electricity a year if realised, which would be over half the electricity the whole country used in 2025. The UK pipeline is Europe's biggest.",
+   "statistics_mean": "A terawatt hour is a billion kilowatt hours. The figure is a projection if all plans are built, and many may not be.",
+   "implications": "Raises questions about power grid capacity, energy prices and the affordability of AI expansion.",
+   "limitations": "Plans are not guaranteed projects; actual demand depends on what is built and how efficiently it runs.",
+   "monitor": "Grid connection decisions and how many projects proceed.",
+   "sources": [
+    {
+     "id": "ca84ab5ea540",
+     "title": "Thirst for power: plans for 140 datacentres in UK could see sector use half country\u2019s electricity",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T07:00:38+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "AI spending boom and the telecoms/dot-com investment cycle",
+   "story_ids": [
+    "ai-selloff-openai"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In the late 1990s, investors poured money into internet and telecom companies, and firms built vast network capacity. When revenue growth did not match expectations in 2000\u201301, share prices fell sharply and some capacity-heavy companies failed.",
+   "conditions_then": "Rapid adoption of a new technology, high valuations and heavy borrowing to build infrastructure.",
+   "similarities": "Large spending on infrastructure ahead of revenue, bond financing of data centres, and concern when a leading firm misses revenue goals.",
+   "differences": "Today's leading AI firms and their suppliers have real and growing revenues, and the evidence shows continued investor demand, such as Anthropic's index inclusion. The scale and financing structures differ.",
+   "lessons": "Markets can swing sharply when revenue growth appears to lag the capital spending behind it, even when the technology itself is useful.",
+   "not_a_prediction": "History is not a prediction; this comparison is illustrative and one missed target does not indicate a repeat.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [],
+ "concept": {
+  "name": "Breakeven employment growth",
+  "level": "advanced",
+  "meaning": "The number of net new jobs per month needed to keep the unemployment rate unchanged, given how fast the labour force is growing.",
+  "how_it_works": "The labour force grows through population growth, immigration and changes in people's willingness to work. If jobs grow faster than the labour force, unemployment falls; if slower, it rises. The breakeven level is therefore not a fixed number and is estimated, not observed. When immigration slows or the population ages, the breakeven falls, so a modest job gain can still be consistent with a stable labour market. The reverse also holds, which means that weak payrolls need to be read alongside the unemployment rate.",
+  "why_matters": "Central banks care about slack in the labour market, not job counts alone. A weak payroll number may signal less if the breakeven is low, while a decent number may disguise rising unemployment if the breakeven is high.",
+  "example": "If the labour force grows by 50,000 a month, then 50,000 new jobs keep unemployment steady; 90,000 would reduce it, and a loss of 6,000 would raise it.",
+  "relates_to_today": "November's payrolls fell by 6,000 against an expected rise of about 90,000. Whether this counts as alarming depends on the unemployment rate and the breakeven, neither of which is in today's evidence. The Fed will weigh both next week."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-05",
+ "generated": "2026-12-05T08:21:23.450784+00:00",
+ "evidence_items": 184,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
