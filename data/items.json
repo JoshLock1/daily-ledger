@@ -760,17 +760,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Tech outages are fueling a new doomsday economy",
-   "summary": "Recent technology outages have left some worried about AI cyberattacks and the U.S. electricity grid. The doomsday economy is heating up as a result.",
-   "url": "https://www.cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-21T15:04:56+00:00",
-   "canon": "https://cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html",
-   "id": "52a6581c120e",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Kalshi daily volume of \u2018perps\u2019 trading begins to top its prediction markets",
    "summary": "The product, the first one beyond event contracts, was introduced in May.",
    "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
@@ -15245,7 +15234,18 @@
    "canon": "https://ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
    "id": "b5beff392335",
    "first_seen": "2026-12-05T14:14:59.864852+00:00"
+  },
+  {
+   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-05T13:54:33+00:00",
+   "canon": "https://cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "id": "856c207d957f",
+   "first_seen": "2026-12-05T15:49:44.877545+00:00"
   }
  ],
- "updated": "2026-12-05T14:14:59.864852+00:00"
+ "updated": "2026-12-05T15:49:44.877545+00:00"
 }
