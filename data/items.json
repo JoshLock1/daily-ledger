@@ -661,17 +661,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "\u2018Little room for error\u2019: what a debt-laden cloud computing company says about the AI boom",
-   "summary": "\u2018Poster child of AI bubble\u2019 CoreWeave symbolises increasingly risky business model of datacentre buildout The Egyptians had pyramids. The Roman empire had roads. The early 21st-century tech bros have massive buildings full of expensive glass and metal blocks providing the substratum for a powerful inhuman intelligence. Building all those datacentres is taking a while, locals everywhere are angry about them and it is unclear whether the inhuman intelligence inside them is actually going to make their backers rich. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-21T13:00:01+00:00",
-   "canon": "https://theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom",
-   "id": "85c8df5e7e6d",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "'I'm going to be a better CEO': Jensen Huang rejoins Nvidia after Trump intervention \u2013 video",
    "summary": "Jensen Huang received a hero's welcome during his return to Nvidia\u2019s headquarters on Monday. Hours earlier he\u2019d been reinstated as the CEO of the world\u2019s most valuable chip company, after a whiplash series of events that involved a romantic affair with a suspected Chinese spy, a drastic plummet in the stock market, and an intervention from Donald Trump Nvidia rejoices at Jensen Huang\u2019s second coming as White House takes victory lap Jensen Huang reinstated as Nvidia CEO after Trump intervenes Continue reading...",
    "url": "https://www.theguardian.com/technology/video/2026/nov/24/jensen-huang-rejoins-nvidia-after-trump-intervention-video",
@@ -15135,7 +15124,73 @@
    "canon": "https://ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
    "id": "dc651abdddee",
    "first_seen": "2026-12-05T11:55:10.633890+00:00"
+  },
+  {
+   "title": "Community cafe tackles food poverty and isolation",
+   "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-05T12:20:06+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+   "id": "441bcd78976f",
+   "first_seen": "2026-12-05T13:04:07.472190+00:00"
+  },
+  {
+   "title": "\u2018I used to put my kids in the car\u2019: the problems faced by female delivery drivers",
+   "summary": "Childcare and access to toilets are among the issues cited by women working in the sector in the UK \u201cPlease can I use your toilet?\u201d Catherine Meechan asks a member of staff at a restaurant where she was collecting a bag of food. \u201cNo,\u201d is the sharp answer. \u201cI could understand it if the place had been full of customers, or if there was a whole queue of delivery drivers waiting to use the toilet,\u201d she says. \u201cBut it was completely empty.\u201d Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-05T12:00:26+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
+   "id": "bfdb49aed9e2",
+   "first_seen": "2026-12-05T13:04:07.472190+00:00"
+  },
+  {
+   "title": "\u2018It\u2019s just an empty tax\u2019: small retailers reel from Trump tariffs as holiday season heats up",
+   "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports. Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsin, said the 18 months since the first tariffs were enacted in April 2025 had been \u201ca huge struggle\u201d. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-05T12:00:26+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+   "id": "c3c66e3cb848",
+   "first_seen": "2026-12-05T13:04:07.472190+00:00"
+  },
+  {
+   "title": "These big stocks have enticing dividend yields \u2014 but are those payouts safe?",
+   "summary": "A look at companies\u2019 cash flow can provide comfort \u2014 or raise red flags for possible dividend cuts.",
+   "url": "https://www.marketwatch.com/story/these-big-stocks-have-enticing-dividend-yields-but-are-those-payouts-safe-a5be4526?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-05T13:02:00+00:00",
+   "canon": "https://marketwatch.com/story/these-big-stocks-have-enticing-dividend-yields-but-are-those-payouts-safe-a5be4526?mod=mw_rss_topstories",
+   "id": "3d7a63b34d22",
+   "first_seen": "2026-12-05T13:04:07.472190+00:00"
+  },
+  {
+   "title": "Washington wants Jensen Huang out at Nvidia \u2014 and Wall Street is betting he survives",
+   "summary": "After a wild week of congressional testimony, the disconnect between lawmakers and financiers could not be greater.",
+   "url": "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-05T13:00:00+00:00",
+   "canon": "https://marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176?mod=mw_rss_topstories",
+   "id": "aae6c518cfd0",
+   "first_seen": "2026-12-05T13:04:07.472190+00:00"
+  },
+  {
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+   "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-05T12:30:00+00:00",
+   "canon": "https://marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+   "id": "6dfdecb93407",
+   "first_seen": "2026-12-05T13:04:07.472190+00:00"
   }
  ],
- "updated": "2026-12-05T11:55:10.633890+00:00"
+ "updated": "2026-12-05T13:04:07.472190+00:00"
 }
