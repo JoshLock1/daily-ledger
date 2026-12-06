@@ -1145,17 +1145,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "How much more air can come out of the AI trade?",
-   "summary": "Markets are troubled\u2014for good reason",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-22T19:44:21+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
-   "id": "8b9e8d447382",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
@@ -15817,7 +15806,40 @@
    "canon": "https://theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
    "id": "988e8823953b",
    "first_seen": "2026-12-06T18:54:13.518130+00:00"
+  },
+  {
+   "title": "Washington the focus with Fed rate decision and shutdown threat",
+   "summary": "US government shutdown threat, Nobel Prizes awarded, GDP updates",
+   "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-06T18:15:09+00:00",
+   "canon": "https://ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
+   "id": "1dabb4687fec",
+   "first_seen": "2026-12-06T19:57:22.009007+00:00"
+  },
+  {
+   "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh\u2019s central business district",
+   "summary": "Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital",
+   "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-06T17:57:45+00:00",
+   "canon": "https://ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
+   "id": "6bd7eb5ea2e5",
+   "first_seen": "2026-12-06T19:57:22.009007+00:00"
+  },
+  {
+   "title": "The stock market has become impossible to value",
+   "summary": "Soaring earnings are confounding the usual gauges",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-06T18:19:02+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+   "id": "80e4fb96ddf7",
+   "first_seen": "2026-12-06T19:57:22.009007+00:00"
   }
  ],
- "updated": "2026-12-06T18:54:13.518130+00:00"
+ "updated": "2026-12-06T19:57:22.009007+00:00"
 }
