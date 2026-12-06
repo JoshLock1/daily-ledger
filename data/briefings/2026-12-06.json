@@ -1,0 +1,680 @@
+{
+ "headline": "Nvidia's accounting and governance troubles deepen and Gulf tensions flare again, while a weak US jobs print meets reports that the Fed is still leaning towards rate rises.",
+ "stories": [
+  {
+   "id": "nvidia-filing-delay",
+   "category": "companies",
+   "headline": "Nvidia says it cannot file its quarterly report after finding a 'material weakness' in financial controls",
+   "label": "confirmed",
+   "what_happened": "Late on Friday 4 December, after US markets had closed, Nvidia said it had found a 'material weakness' in its controls over financial reporting and was 'unable to file' its quarterly report, as a board investigation into chief executive Jensen Huang widened (Financial Times headlines, a37917740b1b). A follow-up FT piece said an improper 'tone at the top' casts doubt over the quality of the company's financial reporting (17a6365726a0). MarketWatch described the delay as a 'key filing' and noted that it was acknowledged moments before a transcript of Mr Huang's closed-door House testimony was released (8d4789ac2ed2).\n\nThe transcript, released by two House committees late on Friday, shows Mr Huang said 'I do not recall' 138 times and 'I don't know' 122 times across nearly 12 hours of questioning (Guardian beb3f409d2e4; BBC 89deadb41427). The committees are examining national-security risks in Nvidia's operations and his relationship with a woman suspected of being a Chinese spy. The FT's summary says he denied additional affairs but said his devices were left accessible to her (1cb8e6336a16). These are the committees' characterisations and the testimony as reported; they are not findings of wrongdoing.\n\nPolitical reaction is mixed. President Trump, speaking at an Arizona semiconductor plant groundbreaking, praised tech CEOs as 'visionaries', and the BBC reports he said Mr Huang must be protected and called chips 'the most powerful weapon in the world' (0603f607a9c0; c6f8480178af). A MarketWatch column argues Washington wants Mr Huang out while Wall Street is betting he survives; that is opinion, not a market measurement (aae6c518cfd0). Only the FT headlines and MarketWatch snippet supply the filing detail; we have no Nvidia statement text.",
+   "why_happened": "The evidence does not give the specific accounting failing. It links the control weakness to 'tone at the top' and to the board's widening probe of the CEO. Whether the weakness is about the investigation itself or something separate has not been stated in the supplied material.",
+   "why_matters": "A 'material weakness' is a formal finding that a company's controls could allow a significant misstatement to go undetected. A late quarterly filing can trigger problems with lenders, exchange rules and investor confidence, although the evidence does not say whether any of those apply here. Nvidia is one of the largest AI-linked companies, so doubts about its reporting affect how investors value the whole AI hardware chain. The combination of political scrutiny and an accounting question is unusual for a company of this size.",
+   "what_next": "Watch for when Nvidia files the delayed report, any board action on Mr Huang, whether auditors comment, and how the shares open on Monday. The Friday equity fall predates the announcement, so Monday is the first market test. This is a forecast of what to watch, not a prediction of the outcome.",
+   "who_affected": "Nvidia shareholders, AI-related suppliers and customers, index investors with heavy exposure to US large-cap technology, and US-China technology policy.",
+   "key_takeaway": "Nvidia's problem has moved from a political and reputational one to a financial-reporting one, which is harder for investors to dismiss.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "Large, systemically important company; governance and accounting doubts at this scale are rare, but market impact is not yet observable.",
+   "glossary": [
+    {
+     "term": "Material weakness",
+     "meaning": "A deficiency in internal controls over financial reporting serious enough that there is a reasonable possibility a material misstatement would not be prevented or caught in time."
+    },
+    {
+     "term": "Tone at the top",
+     "meaning": "The ethical culture set by senior management and the board, which shapes how rigorously controls are followed."
+    },
+    {
+     "term": "Quarterly report",
+     "meaning": "A filing, required of US listed companies, giving unaudited financial results for a three-month period."
+    }
+   ],
+   "connections": [
+    "us-jobs-fed",
+    "ai-labour-market"
+   ],
+   "sources": [
+    {
+     "id": "a37917740b1b",
+     "title": "Nvidia finds \u2018material weakness\u2019 in controls over financial reporting",
+     "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-04T22:28:41+00:00"
+    },
+    {
+     "id": "17a6365726a0",
+     "title": "Nvidia filing delay raises new questions for chip group",
+     "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-05T02:50:21+00:00"
+    },
+    {
+     "id": "beb3f409d2e4",
+     "title": "Jensen Huang said \u2018I don\u2019t recall\u2019 138 times during closed-door testimony, transcript shows",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-05T01:35:10+00:00"
+    },
+    {
+     "id": "89deadb41427",
+     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-05T03:44:06+00:00"
+    },
+    {
+     "id": "1cb8e6336a16",
+     "title": "Jensen Huang\u2019s closed-door House testimony: five takeaways",
+     "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-05T04:18:42+00:00"
+    },
+    {
+     "id": "8d4789ac2ed2",
+     "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
+     "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-05T03:07:00+00:00"
+    },
+    {
+     "id": "aae6c518cfd0",
+     "title": "Washington wants Jensen Huang out at Nvidia \u2014 and Wall Street is betting he survives",
+     "url": "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-05T13:00:00+00:00"
+    },
+    {
+     "id": "0327a8b5d591",
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-04T21:13:36+00:00"
+    },
+    {
+     "id": "0603f607a9c0",
+     "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+     "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-05T01:32:28+00:00"
+    },
+    {
+     "id": "c6f8480178af",
+     "title": "Trump champions tech CEOs a day after Jensen Huang\u2019s crushing Senate grilling",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-04T23:51:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "us-jobs-fed",
+   "category": "central-banks",
+   "headline": "US employers shed 6,000 jobs in November as the Fed is reported to be still leaning towards rate rises",
+   "label": "reported",
+   "what_happened": "The Bureau of Labor Statistics (BLS) jobs report released on Friday 4 December estimates 6,000 job losses in November, according to MarketWatch (4f0d6c182e32). The evidence supplied gives no consensus forecast, revisions or unemployment rate, so we cannot say whether this was better or worse than expected.\n\nSeparately, MarketWatch reports that the Federal Reserve is 'likely to forge ahead with rate hikes despite warnings from Wall Street', adding that the central bank has struggled for several years to bring inflation back to its 2% target (6dfdecb93407). This is one outlet's assessment, not a Fed statement, and the snippet gives no meeting date or size of any move.",
+   "why_happened": "The evidence does not explain the jobs decline. The Fed's reported stance is attributed to inflation that has stayed above 2% for several years; the supplied items do not give the current inflation rate.",
+   "why_matters": "A central bank raising rates while employment is falling is facing a trade-off: higher rates aim to cool prices but also weaken hiring. A single month of small job losses is a noisy signal, and one month does not establish a trend. Nonetheless, if tightening continues into a softening labour market, the risk of an economic slowdown rises. Higher rates also pull on equity valuations and support the dollar.",
+   "what_next": "Watch the next Fed communications, inflation data and the revision to November payrolls. The Fed's actual decision is not in the evidence; treat the hike expectation as reported and unconfirmed by the Fed.",
+   "who_affected": "US borrowers, equity and bond investors, the dollar and emerging markets with dollar debt, and workers in cyclical sectors.",
+   "key_takeaway": "The jobs figure is a small number with large policy implications if it proves part of a trend, because the Fed is reported to be tightening rather than easing.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "US monetary policy and labour data have worldwide effects, but both items are thinly sourced here.",
+   "glossary": [
+    {
+     "term": "Bureau of Labor Statistics (BLS)",
+     "meaning": "The US government agency that publishes the monthly employment report."
+    },
+    {
+     "term": "Rate hike",
+     "meaning": "A central bank increase in its policy interest rate, raising borrowing costs across the economy."
+    }
+   ],
+   "connections": [
+    "hormuz-energy",
+    "tariff-pass-through",
+    "nvidia-filing-delay"
+   ],
+   "sources": [
+    {
+     "id": "4f0d6c182e32",
+     "title": "The winners and losers of November\u2019s job market, in 3 charts",
+     "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-04T21:21:00+00:00"
+    },
+    {
+     "id": "6dfdecb93407",
+     "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+     "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-05T12:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "hormuz-energy",
+   "category": "geopolitics",
+   "headline": "US jet downed near Iran, as the UN chief suggests a Hormuz-for-enrichment deal and energy-importers scramble",
+   "label": "reported",
+   "what_happened": "A US F-16 fighter was downed near Iran and the pilot rescued; the FT reports Donald Trump confirmed an incident near the Strait of Hormuz but did not say whether the plane was shot down (999a0b28ffe0). The Guardian reports that outgoing UN secretary general Ant\u00f3nio Guterres said the Iran-US conflict could be settled if Iran reopens the strait in return for the US accepting Iran's right to enrich uranium domestically, which he tied to Iran's status under the non-proliferation treaty (ebfc4234ac3d). That wording implies the strait is currently closed, but the supplied items do not describe the closure in detail.\n\nThe FT also reports that Singapore, which relies on imported fuel, is hunting for energy-security deals amid the 'Middle East war' (18a470df9e86). In the UK, the BBC cites the Consumer Council in Northern Ireland as indicating that 500 litres of home heating oil costs \u00a3485.36 this week, with people going without heating because of the 'diabolical' price (ac5d2a93d0fa).\n\nMarket data: Brent crude closed at $89.35 on 30 November, down 22.2% over a month, against a 52-week high of $118.35. That close pre-dates the F-16 incident, so it does not show any reaction to it.",
+   "why_happened": "The supplied items describe a conflict between the US and Iran and disruption around Hormuz but do not set out its origin. The domestic heating-oil squeeze is attributed to oil prices by the BBC; the data cannot tell us how much is crude versus refining and distribution.",
+   "why_matters": "The Strait of Hormuz is a narrow route for a large share of the world's seaborne oil, so any restriction raises prices and energy-security worries for importers. Even with Brent well off its high, households on heating oil are exposed to the lag between crude and retail prices. A diplomatic route exists in principle, but Mr Guterres is not a party to the talks, so his proposal is an opinion rather than a negotiating position.",
+   "what_next": "Watch the US response to the aircraft incident, any signs of talks, and Monday's oil price open. Gulf escalation would push energy prices and inflation higher, complicating central banks' decisions.",
+   "who_affected": "Oil-importing economies such as Singapore and the UK, households using heating oil, airlines and shippers, and central banks facing energy-driven inflation.",
+   "key_takeaway": "Oil has fallen sharply over a month, but the latest military incident shows the risk premium can return quickly.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "A conflict touching Hormuz can affect global energy prices; details are thin in the evidence.",
+   "glossary": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "The narrow waterway between Iran and Oman through which a large share of the world's seaborne oil passes."
+    },
+    {
+     "term": "Enrichment",
+     "meaning": "Increasing the proportion of fissile uranium isotopes; low levels fuel power stations, high levels can be used for weapons."
+    },
+    {
+     "term": "Risk premium",
+     "meaning": "Extra price (or return) demanded because of uncertainty or danger."
+    }
+   ],
+   "connections": [
+    "us-jobs-fed",
+    "tariff-pass-through"
+   ],
+   "sources": [
+    {
+     "id": "999a0b28ffe0",
+     "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+     "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-05T01:57:11+00:00"
+    },
+    {
+     "id": "ebfc4234ac3d",
+     "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+     "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-05T16:23:16+00:00"
+    },
+    {
+     "id": "18a470df9e86",
+     "title": "Singapore on the hunt for energy security deals",
+     "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T03:55:19+00:00"
+    },
+    {
+     "id": "ac5d2a93d0fa",
+     "title": "People going without heating due to 'diabolical' price of oil",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-06T00:04:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "tariff-pass-through",
+   "category": "global-economy",
+   "headline": "US small retailers say tariffs are forcing them to raise prices as the holiday season begins",
+   "label": "reported",
+   "what_happened": "The Guardian reports that small US retailers dependent on imported goods are 'reeling' from the Trump administration's tariffs as holiday shopping gets under way. Lynn Potyen, owner of tabletop game store The GameBoard in Sheboygan, Wisconsin, called the 18 months since the first tariffs in April 2025 'a huge struggle' and described the levies as 'an empty tax'. Store owners say they have been forced to pass cost rises on to shoppers.\n\nThis is a single outlet's anecdotal reporting of a handful of businesses. It does not measure how much of tariffs is borne by retailers, importers, foreign exporters or consumers.",
+   "why_happened": "Tariffs are taxes on imports paid by the importer at the border; small businesses with little pricing power and no ability to switch suppliers quickly absorb or pass on the cost.",
+   "why_matters": "If tariffs keep goods prices elevated, that feeds the inflation the Fed is reported to be fighting, while squeezing small-business margins. It also helps explain why inflation has been hard to bring down, though the evidence here is anecdotal.",
+   "what_next": "Watch US retail sales, consumer price data and any changes to tariff policy. Holiday sales results will give a firmer read than anecdotes.",
+   "who_affected": "US small businesses, shoppers, importers and exporters to the US, and the Fed.",
+   "key_takeaway": "Tariffs are being felt at shop-counter level, and small firms are the shock absorber.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Plausible and relevant to inflation, but one anecdotal source.",
+   "glossary": [
+    {
+     "term": "Tariff",
+     "meaning": "A tax levied on imported goods."
+    },
+    {
+     "term": "Pricing power",
+     "meaning": "A firm's ability to raise prices without losing many customers."
+    }
+   ],
+   "connections": [
+    "us-jobs-fed"
+   ],
+   "sources": [
+    {
+     "id": "c3c66e3cb848",
+     "title": "\u2018It\u2019s just an empty tax\u2019: small retailers reel from Trump tariffs as holiday season heats up",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-05T12:00:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-labour-market",
+   "category": "global-economy",
+   "headline": "AI is reshaping US hiring more than it is destroying jobs, according to US business media",
+   "label": "reported",
+   "what_happened": "MarketWatch reports that artificial intelligence appears to be creating more jobs than it is destroying (c36a687ff2bb). CNBC says AI has not caused massive US job losses, but data shows it is changing hiring, job hunting and how employees spend their time (ccc77fff46fd). Both are headline-level summaries; the underlying data and the method are not supplied.\n\nThe context is a reported 6,000 net job loss in November. The evidence does not link that figure to AI.",
+   "why_happened": "The evidence suggests firms are shifting task mix and hiring patterns rather than simply cutting headcount, but does not offer a mechanism beyond that.",
+   "why_matters": "Whether AI displaces or creates work shapes wages, inequality and political backlash. The Guardian also reports demonstrations in London demanding AI regulation (d08cd67e4946), a sign the debate is not only economic.",
+   "what_next": "Look for detailed labour data by occupation and age. Two outlets agreeing on a direction is not proof; it is early.",
+   "who_affected": "Workers in white-collar and entry-level roles, employers, and policymakers.",
+   "key_takeaway": "So far, the evidence points to changing jobs rather than mass unemployment, but it is early and thinly sourced.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Important long-run theme; today's evidence is summary-level.",
+   "glossary": [
+    {
+     "term": "Net job creation",
+     "meaning": "Jobs created minus jobs lost over a period."
+    }
+   ],
+   "connections": [
+    "nvidia-filing-delay",
+    "us-jobs-fed"
+   ],
+   "sources": [
+    {
+     "id": "c36a687ff2bb",
+     "title": "AI isn\u2019t coming for your job. It\u2019s creating new ones instead.",
+     "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-04T20:22:00+00:00"
+    },
+    {
+     "id": "ccc77fff46fd",
+     "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
+     "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-05T13:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "european-autos",
+   "category": "companies",
+   "headline": "European carmakers under strain: Mercedes workers accept longer hours, Renault clashes over EU content rules, Geely warns of a price war",
+   "label": "reported",
+   "what_happened": "The FT reports that Mercedes workers agreed longer hours to avoid the closure of German plants, with the carmaker to invest \u20ac7bn in vehicle assembly and component facilities (5ea0139a52b3). It also reports Renault warning that some of its electric vehicles would fail the EU 'Made in Europe' content rules unless implementation from 2028 is delayed, calling the French government's stance a 'stab in the back' (7b10ec1983df).\n\nThe Guardian quotes Michael Yang, UK managing director of Geely Auto, saying newer Chinese entrants will offer lower-priced models in Britain, bringing 'more price competition'; Chinese exporters see the UK as attractive because it is wealthy and has not imposed steep tariffs (1fca51a3f431). Each item has a single source; Mr Yang's comments are a commercial claim.",
+   "why_happened": "The pieces point to competition from lower-cost Chinese electric vehicles and to the cost of meeting European rules, though the evidence does not set out the full causes.",
+   "why_matters": "Cheaper cars help British consumers and can lower measured inflation, but they squeeze margins and jobs at established manufacturers, who respond with concessions on work practices.",
+   "what_next": "Watch for further German plant agreements, EU decisions on content rules and UK new-car price moves.",
+   "who_affected": "European carmakers and workers, UK car buyers, and Chinese exporters.",
+   "key_takeaway": "Industrial adjustment in European autos is proceeding via concessions, rule lobbying and price competition.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Meaningful sector story with regional rather than global consequences.",
+   "glossary": [
+    {
+     "term": "Local content rules",
+     "meaning": "Requirements that a set share of a product's value be produced in a given region to qualify for benefits or access."
+    }
+   ],
+   "connections": [
+    "tariff-pass-through"
+   ],
+   "sources": [
+    {
+     "id": "5ea0139a52b3",
+     "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+     "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-05T20:00:16+00:00"
+    },
+    {
+     "id": "7b10ec1983df",
+     "title": "\u2018Stab in the back\u2019: Renault clashes with Paris over EU car parts rules",
+     "url": "https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-05T05:01:06+00:00"
+    },
+    {
+     "id": "1fca51a3f431",
+     "title": "China\u2019s electric vehicle price war is coming to Britain, Geely boss says",
+     "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-05T11:00:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pension-shift-us-assets",
+   "category": "financial-markets",
+   "headline": "Global pension funds reported to be shifting away from US assets",
+   "label": "reported",
+   "what_happened": "The FT reports, in a headline and strapline only, that global pension plans are shifting away from US assets, with Trump administration policies and market-concentration risks pushing investors towards Europe and emerging markets (f72dd139d43d). No amounts, named funds or timeframe are supplied.",
+   "why_happened": "The FT attributes it to US policy and to concentration risk, the heavy weighting of a few giant stocks in US indices. Nvidia's difficulties illustrate that concentration but are not cited as a cause.",
+   "why_matters": "Pension funds are very large, slow-moving investors. A sustained rebalancing could affect the dollar, US equity valuations and bond yields, but one headline does not confirm a trend. The dollar index is at a 52-week high (104.73 on 1 December), which sits awkwardly with any large exit from US assets; the two may reflect different timeframes or investors.",
+   "what_next": "Look for fund-flow data and quarterly allocation updates from large pension plans.",
+   "who_affected": "US markets, European and emerging-market assets, pensioners.",
+   "key_takeaway": "Diversification away from the US is a theme to monitor, not yet a confirmed flow.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Potentially important but minimal detail.",
+   "glossary": [
+    {
+     "term": "Market concentration",
+     "meaning": "When a small number of companies make up a large share of an index's value."
+    }
+   ],
+   "connections": [
+    "nvidia-filing-delay"
+   ],
+   "sources": [
+    {
+     "id": "f72dd139d43d",
+     "title": "Global pension plans shift away from US assets",
+     "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-05T05:01:06+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Energy, tariffs and rates: three sources of price pressure meeting a softening labour market",
+   "story_ids": [
+    "hormuz-energy",
+    "tariff-pass-through",
+    "us-jobs-fed"
+   ],
+   "mechanism": "Tariffs raise the cost of imported goods, and Gulf tensions threaten energy supply. Both push prices up without any rise in demand. If the Fed responds to persistent inflation with higher rates while hiring is weakening, the economy is squeezed from both sides. This is a reported-but-unconfirmed scenario, not a settled outcome.",
+   "caveats": "The jobs figure is one month, the Fed view is from one outlet, Brent data predate the latest incident, and the tariff evidence is anecdotal."
+  },
+  {
+   "title": "Concentration risk in AI-linked equities",
+   "story_ids": [
+    "nvidia-filing-delay",
+    "pension-shift-us-assets",
+    "ai-labour-market"
+   ],
+   "mechanism": "A handful of AI-linked companies carry a large weight in US indices. Governance doubts at one of them can affect index performance and the willingness of long-term investors to hold US assets, while the labour-market impact of AI remains uncertain.",
+   "caveats": "No market reaction to the Nvidia news can be measured yet; the pension item is a headline only."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "S&P 500",
+   "what_happened": "Closed at 7,297.07 on 4 December, down 1.47% on the day, flat (-0.01%) over five days and down 5.09% over a month; the 52-week high is 7,818.93.",
+   "significance": "A one-day drop of this size within a roughly 7% retreat from the high suggests nervousness, though not a rout.",
+   "possible_drivers": [
+    {
+     "driver": "Weak US jobs report (6,000 job losses) combined with reported Fed tightening bias",
+     "status": "possible"
+    },
+    {
+     "driver": "Middle East tensions",
+     "status": "possible"
+    },
+    {
+     "driver": "Nvidia news: published after the US close, so cannot explain Friday's fall",
+     "status": "confirmed"
+    }
+   ],
+   "what_it_suggests": "Investors are weighing growth worries against sticky inflation; no source states the cause.",
+   "wider_economy": "Falling equities can tighten financial conditions and dent consumer confidence.",
+   "watch_next": "Monday's reaction to the Nvidia filing delay."
+  },
+  {
+   "market": "Nikkei 225",
+   "what_happened": "Closed at 59,944.73 on 4 December, down 2.7% on the day, up 2.1% over five days and down 3.61% over a month; 52-week high 72,366.34.",
+   "significance": "A sharper fall than the S&P, but after a strong week.",
+   "possible_drivers": [
+    {
+     "driver": "Spillover from US weakness or technology-sector concerns",
+     "status": "possible"
+    },
+    {
+     "driver": "Currency moves",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Japanese equities are volatile and tied to global technology sentiment.",
+   "wider_economy": "Japan is an energy importer, so Gulf risks matter.",
+   "watch_next": "Monday's Asian open."
+  },
+  {
+   "market": "Brent crude",
+   "what_happened": "Last close in the data is 30 November: $89.35, down 6.38% on the day and 22.22% over a month; 52-week range $58.92 to $118.35. The data lag and predate the F-16 incident.",
+   "significance": "A big one-month drop suggests some easing of supply fears or demand worries, but the data are stale.",
+   "possible_drivers": [
+    {
+     "driver": "Easing of supply-disruption fears",
+     "status": "possible"
+    },
+    {
+     "driver": "Weaker demand expectations",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Unclear without current prices.",
+   "wider_economy": "Lower crude eases inflation pressure, but household heating costs remain high per the BBC.",
+   "watch_next": "Monday's open after the weekend's Hormuz news."
+  },
+  {
+   "market": "Gold (USD/oz)",
+   "what_happened": "Closed at $3,754.10 on 4 December, down 0.45% on the day, up 3.15% over five days, down 7.83% over a month; 52-week high $5,318.40, low $3,515.40.",
+   "significance": "Gold remains far below its high despite a recent bounce.",
+   "possible_drivers": [
+    {
+     "driver": "Stronger dollar and higher-rate expectations weighing on a non-yielding asset",
+     "status": "possible"
+    },
+    {
+     "driver": "Safe-haven buying on geopolitical risk",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Mixed signals on haven demand.",
+   "wider_economy": "Gold often reflects real-rate and confidence expectations.",
+   "watch_next": "Reaction to the Fed's outlook and the Gulf."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "104.729 on 1 December, up 0.32% on the day and 2.8% over a month, at its 52-week high (range 96.22 to 104.73). Data lag.",
+   "significance": "A firm dollar tightens conditions for dollar borrowers abroad.",
+   "possible_drivers": [
+    {
+     "driver": "Expectations of higher US rates",
+     "status": "possible"
+    },
+    {
+     "driver": "Safe-haven demand",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors still favour dollar assets at least in currency terms.",
+   "wider_economy": "Makes imports such as oil costlier outside the US.",
+   "watch_next": "Updated closes."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "$59,124 on 28 November, down 1.24% on the day, 3.41% over five days and 21.95% over a month, just above its 52-week low of $58,559. Data lag.",
+   "significance": "A steep monthly drop suggests weak appetite for risk.",
+   "possible_drivers": [
+    {
+     "driver": "General risk-off sentiment",
+     "status": "possible"
+    },
+    {
+     "driver": "Higher rate expectations",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Speculative assets are under pressure.",
+   "wider_economy": "Limited direct effect, but a barometer of risk appetite.",
+   "watch_next": "Whether it breaks its 52-week low."
+  }
+ ],
+ "market_relationships": "Interpretation, not confirmed cause: the data show a firm dollar (a 52-week high), a falling S&P 500 and Nikkei, a month-long slide in Brent, gold and Bitcoin, and a recent gold bounce. One reading is that expectations of tighter US policy are lifting the dollar and weighing on risk assets and non-yielding assets such as gold and crypto. Another is that Brent's fall reflects weaker demand or eased supply fears rather than any inflation relief. Because the close dates differ (Bitcoin 28 November, Brent 30 November, dollar 1 December, equities and gold 4 December), cross-asset comparisons are rough. The weekend's Gulf news and Nvidia's filing are not yet priced.",
+ "reports": [
+  {
+   "title": "BLS November employment report (as summarised by MarketWatch)",
+   "examines": "Change in US non-farm employment in November.",
+   "producer": "US Bureau of Labor Statistics, a government statistical agency, reported via MarketWatch.",
+   "credibility": "The BLS is the authoritative source, but we have only a secondary summary.",
+   "key_findings": "The report estimates 6,000 job losses in November.",
+   "statistics_mean": "A net loss of 6,000 is small relative to the US workforce, so the sign matters more than the size; monthly figures are estimates subject to revision.",
+   "implications": "If it persists, falling employment would weaken the case for tightening.",
+   "limitations": "No consensus forecast, unemployment rate, revisions or sector detail in the supplied evidence.",
+   "monitor": "Revisions and next month's report.",
+   "sources": [
+    {
+     "id": "4f0d6c182e32",
+     "title": "The winners and losers of November\u2019s job market, in 3 charts",
+     "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-04T21:21:00+00:00"
+    }
+   ]
+  },
+  {
+   "title": "House committees' transcript of Jensen Huang's closed-door testimony",
+   "examines": "Nvidia's operations, national-security risks and the CEO's relationship with a suspected Chinese spy.",
+   "producer": "Two US House committees; reported by Guardian, BBC and FT.",
+   "credibility": "Primary transcript released by the committees; the counts of 'I do not recall' (138) and 'I don't know' (122) come from the committees' summary and are consistent across outlets.",
+   "key_findings": "Mr Huang answered 'I do not recall' or 'I don't know' more than 250 times in nearly 12 hours; he denied further affairs and said devices were left accessible.",
+   "statistics_mean": "The count reflects frequency of non-answers, not evidence of misconduct; long testimony can produce many such phrases.",
+   "implications": "Adds political and governance pressure on Nvidia.",
+   "limitations": "Committee summaries may be selective; we have not seen the full transcript.",
+   "monitor": "Further committee action and board decisions.",
+   "sources": [
+    {
+     "id": "beb3f409d2e4",
+     "title": "Jensen Huang said \u2018I don\u2019t recall\u2019 138 times during closed-door testimony, transcript shows",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-05T01:35:10+00:00"
+    },
+    {
+     "id": "89deadb41427",
+     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-05T03:44:06+00:00"
+    },
+    {
+     "id": "1cb8e6336a16",
+     "title": "Jensen Huang\u2019s closed-door House testimony: five takeaways",
+     "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-05T04:18:42+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "Oil-supply shocks and central banks: the 1970s and 1990",
+   "story_ids": [
+    "hormuz-energy",
+    "us-jobs-fed"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In the 1970s, oil price spikes hit economies already struggling with inflation, leaving central banks facing high prices and weak growth together. Iraq's 1990 invasion of Kuwait also drove a sharp oil price rise that preceded a US recession.",
+   "conditions_then": "Economies were heavily dependent on oil and, in the 1970s, inflation expectations were poorly anchored.",
+   "similarities": "Energy-supply disruption in the Gulf plus a central bank weighing inflation against weak hiring.",
+   "differences": "Today's economies are less oil-intensive, central banks have stronger credibility, and Brent has fallen over the past month.",
+   "lessons": "Supply shocks create a harder policy trade-off than demand shocks; how inflation expectations behave matters.",
+   "not_a_prediction": "History is not a prediction; these episodes differ from today in many ways.",
+   "basis": "background"
+  },
+  {
+   "title": "Accounting controls after Enron: the origin of 'material weakness' disclosure",
+   "story_ids": [
+    "nvidia-filing-delay"
+   ],
+   "macro_series": [],
+   "what_happened_then": "After the Enron and WorldCom accounting scandals of 2001-02, the US passed the Sarbanes-Oxley Act in 2002, requiring management to assess and disclose weaknesses in internal controls over financial reporting.",
+   "conditions_then": "Investor trust in corporate reporting had collapsed.",
+   "similarities": "The 'tone at the top' concern is exactly the kind of issue the reforms targeted.",
+   "differences": "Nvidia has not been accused of fraud in the supplied evidence; a material weakness is a control finding, not a finding of misstatement.",
+   "lessons": "Control failures often matter to markets because they undermine trust in all reported numbers.",
+   "not_a_prediction": "History is not a prediction; this case may be far narrower.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-21",
+   "time_uk": null,
+   "region": "US",
+   "event": "Cheniere Energy and Roivant Sciences join the S&P 500",
+   "why_matters": "Index inclusion forces funds that track the index to buy the stocks.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": false,
+   "sources": [
+    {
+     "id": "7b18deee39da",
+     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+     "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-04T23:38:00+00:00"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "name": "The Phillips curve",
+  "level": "advanced",
+  "meaning": "The Phillips curve is the observed relationship between unemployment (or labour-market slack) and inflation: when slack is low, wages and prices tend to rise faster, and when slack is high, inflation tends to ease.",
+  "how_it_works": "A tight labour market lets workers bargain for higher pay, firms pass costs into prices, and inflation rises. A central bank raises rates to create slack, which should reduce inflation. The steepness of the curve determines how much unemployment is needed to lower inflation: a flat curve means a lot of job losses for a little disinflation. Supply shocks, such as energy or tariffs, shift the curve up, meaning inflation is higher at any given level of unemployment.",
+  "why_matters": "It underpins the trade-off central banks face and explains why tightening into rising unemployment is controversial.",
+  "example": "If inflation sits above target while payrolls fall, a flat or shifted-up curve means rate rises could cost jobs without reducing prices much.",
+  "relates_to_today": "November payrolls reportedly fell by 6,000 while the Fed is reported to lean towards hikes; tariffs and energy risks may be shifting the curve upward, though the evidence does not allow us to test that."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-06",
+ "generated": "2026-12-06T08:19:24.688077+00:00",
+ "evidence_items": 90,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
