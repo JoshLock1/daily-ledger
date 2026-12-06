@@ -210,17 +210,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Centrica boss says he is 'hugely concerned' over impact of soaring energy bills",
-   "summary": "Chris O'Shea says the number of people unable or unwilling to pay their energy bills will increase when prices jump in the new year.",
-   "url": "https://www.bbc.co.uk/news/articles/c6jre7gpdw13o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-22T13:50:21+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6jre7gpdw13o?at_medium=RSS&at_campaign=rss",
-   "id": "6f41b5200b5d",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Italian jeweller and businessman Paolo Bulgari dies aged 89",
    "summary": "In a statement to Italian media, his family remember him as \"the greatest jeweller of our time\".",
    "url": "https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
@@ -15630,7 +15619,106 @@
    "canon": "https://marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
    "id": "6a7f7434367e",
    "first_seen": "2026-12-06T12:59:22.524532+00:00"
+  },
+  {
+   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+   "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+   "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-06T12:58:27+00:00",
+   "canon": "https://bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+   "id": "73f305144fc2",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "Extending BBC licence fee to streamers not comparable to poll tax, minister says",
+   "summary": "Jonathan Reynolds dismisses Tory and Reform claims, as he says more people need to pay to secure broadcaster\u2019s future A senior minister has rejected accusations that extending the BBC licence fee to streaming services would be akin to the poll tax, as he argued that more people needed to pay to secure the corporation\u2019s long-term future. Jonathan Reynolds, the business secretary, dismissed claims from the Conservatives and Reform UK that forcing viewers of streaming services to pay for the BBC was comparable to Margaret Thatcher\u2019s community charge, which triggered riots and was scrapped. Contin",
+   "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-06T13:26:02+00:00",
+   "canon": "https://theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+   "id": "aa59a24adab8",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+   "summary": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain\u2019s carbon dioxide budget. Consent for the Houghton Regis datacentre was granted in October and the facility is expected to be used by Amazon, one of the world\u2019s largest providers of computing power, data storage and cloud services. But anti-datacentre campaigners are seeking a judicial review of the decision, claiming the local council failed ",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-06T13:00:55+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+   "id": "86e964d38dfa",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+   "summary": "AI\u2019s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+   "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-06T14:00:00+00:00",
+   "canon": "https://marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+   "id": "ff41eedb6549",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "summary": "The dollar is at its highest level since March 2025. Here\u2019s why the rally might not be over yet.",
+   "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-06T13:00:00+00:00",
+   "canon": "https://marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+   "id": "6efb8ba59abe",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
+   "summary": "Market Questions is the FT\u2019s guide to the week ahead",
+   "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-06T12:00:07+00:00",
+   "canon": "https://ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+   "id": "77f0b6832a11",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "How Poland caught up with Japan and Britain",
+   "summary": "Economic liberalisation has underpinned the nation\u2019s quiet ascent",
+   "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-06T12:00:07+00:00",
+   "canon": "https://ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+   "id": "ee14d9411d09",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "The US Fed should hold its nerve on inflation",
+   "summary": "But rate-setters need to be increasingly wary of aggravating market ructions",
+   "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-06T12:00:07+00:00",
+   "canon": "https://ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+   "id": "147c52a1f911",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
+  },
+  {
+   "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+   "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+   "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-06T11:12:24+00:00",
+   "canon": "https://ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+   "id": "eaa162149161",
+   "first_seen": "2026-12-06T14:05:31.781819+00:00"
   }
  ],
- "updated": "2026-12-06T12:59:22.524532+00:00"
+ "updated": "2026-12-06T14:05:31.781819+00:00"
 }
