@@ -100,17 +100,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns",
-   "summary": "The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 6.5%.",
-   "url": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-23T21:23:42+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-   "id": "812d2a85a0ba",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Four generations of a family working in one factory",
    "summary": "Four generations of the Avis family have now worked at Sweetnam & Bradley in Malmesbury.",
    "url": "https://www.bbc.co.uk/news/videos/ck7v2r6j1yl3o?at_medium=RSS&at_campaign=rss",
@@ -119,17 +108,6 @@
    "published": "2026-11-24T16:42:46+00:00",
    "canon": "https://bbc.co.uk/news/videos/ck7v2r6j1yl3o?at_medium=RSS&at_campaign=rss",
    "id": "90c8e6622e45",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "A comeback for the ages: Trump's influence on Huang's return to Nvidia",
-   "summary": "The BBC's business correspondent Michelle Fleury explains what role Trump's support played in Huang's comeback.",
-   "url": "https://www.bbc.co.uk/news/videos/ckp80d5nl586o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-23T21:40:30+00:00",
-   "canon": "https://bbc.co.uk/news/videos/ckp80d5nl586o?at_medium=RSS&at_campaign=rss",
-   "id": "833fd44b4b77",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -317,17 +295,6 @@
    "published": "2026-11-24T11:15:30+00:00",
    "canon": "https://cnbc.com/2026/11/24/france-recession-risk-pmi.html",
    "id": "8aad6a2decd0",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Peterson: Here\u2019s what Bessent\u2019s about-face on Jensen Huang reveals about Trump and China",
-   "summary": "Treasury Secretary Scott Bessent was becoming the face of an emerging harder line on Nvidia\u2014 until he reversed course",
-   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-23T21:00:59+00:00",
-   "canon": "https://cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
-   "id": "07df62b1c46b",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -16609,7 +16576,62 @@
    "canon": "https://ft.com/content/e1e12d8c-a36a-4099-827c-e82fe703abec?syn-25a6b1a6=1",
    "id": "6d9858f60c58",
    "first_seen": "2026-12-07T20:59:02.758102+00:00"
+  },
+  {
+   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-07T20:42:19+00:00",
+   "canon": "https://cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "id": "c8b9e0f359f4",
+   "first_seen": "2026-12-07T22:03:27.111517+00:00"
+  },
+  {
+   "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+   "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
+   "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-07T21:51:00+00:00",
+   "canon": "https://marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+   "id": "5559a789190c",
+   "first_seen": "2026-12-07T22:03:27.111517+00:00"
+  },
+  {
+   "title": "Carney gears up for electoral test as Trump fears fade in Canada",
+   "summary": "Voters are more concerned about the cost of living than threats from the US president",
+   "url": "https://www.ft.com/content/53c04fed-0a4d-4b1e-b737-631d9b0f51e7?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-07T21:00:53+00:00",
+   "canon": "https://ft.com/content/53c04fed-0a4d-4b1e-b737-631d9b0f51e7?syn-25a6b1a6=1",
+   "id": "af7984333932",
+   "first_seen": "2026-12-07T22:03:27.111517+00:00"
+  },
+  {
+   "title": "UK demands India \u2018immediately\u2019 resolve whisky trade dispute",
+   "summary": "The issue is set to be part of talks between chancellor John Healey and his Indian counterpart",
+   "url": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-07T21:00:06+00:00",
+   "canon": "https://ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
+   "id": "56d71c0c880e",
+   "first_seen": "2026-12-07T22:03:27.111517+00:00"
+  },
+  {
+   "title": "Stock markets are tuning out Trump on tariffs",
+   "summary": "But oil traders are still watching the White House",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-07T21:49:59+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+   "id": "66b055f759ce",
+   "first_seen": "2026-12-07T22:03:27.111517+00:00"
   }
  ],
- "updated": "2026-12-07T20:59:02.758102+00:00"
+ "updated": "2026-12-07T22:03:27.111517+00:00"
 }
