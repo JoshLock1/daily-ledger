@@ -1,0 +1,728 @@
+{
+ "headline": "A dollar at its strongest since March 2025, a Middle East war still pressing on energy costs and a wobble in AI-heavy equities set up a Fed-dominated week.",
+ "stories": [
+  {
+   "id": "dollar-yield-supremacy",
+   "category": "financial-markets",
+   "headline": "Dollar climbs to its strongest level since March 2025 as the Fed and an inflation report loom",
+   "label": "reported",
+   "what_happened": "The US dollar has reached its highest level since March 2025 against a basket of peer currencies, after a surge of almost 10%, according to the Financial Times (2e026a3fa52c) and MarketWatch (6efb8ba59abe). Supplied market data are consistent with this: the US dollar index (a measure of the dollar against a basket of major currencies) closed at 104.729 on 1 December, which is its 52-week high. It was up 2.8% over a month and well above its 52-week low of 96.22. Note that this close is a few days old.\n\nThe FT frames the move as 'yield supremacy': the idea that US interest rates and bond yields are attractive enough relative to other countries to draw money into dollars. MarketWatch says the rally 'faces a major test' from a Federal Reserve decision and a key inflation report, and argues it may not be over. The FT's week-ahead items ask whether the Fed will drop any hints about the path of interest rates in 2027 (77f0b6832a11) and say Washington is the focus because of the Fed decision and a US government shutdown threat (1dabb4687fec). The evidence supplied does not give the exact date of the Fed decision or its market expectations.\n\nAn FT opinion piece argues the Fed 'should hold its nerve on inflation' but must be wary of aggravating 'market ructions' (147c52a1f911). That is opinion, not a report of Fed intentions. A separate FT feature, 'The bond yield that rules the world', says the cost of money fell for a generation and is now rising (b49d7c65ffea). Only the headlines of these FT items were supplied, so their detail cannot be verified here.",
+   "why_happened": "The cause is not stated by an official source. The FT and MarketWatch point to US yields being high relative to peers (reported). Other possible contributors, all unconfirmed here, include safe-haven demand during the Middle East war and the expectation that US rates stay higher for longer. Which of these dominates is an interpretation.",
+   "why_matters": "The dollar is the main currency of trade and borrowing, so a strong dollar tightens financial conditions worldwide. It makes dollar-priced commodities such as oil and gold costlier in other currencies and raises the burden of dollar debts for emerging-market borrowers. It also lowers US import prices, which can help the Fed's inflation fight. For the UK, a stronger dollar tends to raise the sterling cost of imported energy.",
+   "what_next": "This week's Fed decision and the inflation report are the tests. A hawkish tone (signalling rates staying high) would probably support the dollar. Signs of easing in 2027 could reverse some of the rally. This is a forecast-style judgement, not a certainty.",
+   "who_affected": "Currency traders, emerging-market borrowers, multinational exporters, commodity buyers, UK importers and holders of dollar assets.",
+   "key_takeaway": "The dollar is being driven by relative yields; the Fed's guidance for 2027 is the next test.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "A near-10% move in the world's reserve currency has wide consequences for commodities, debt and equities.",
+   "glossary": [
+    {
+     "term": "US dollar index (DXY)",
+     "meaning": "A gauge of the dollar's value against a basket of major currencies, mainly the euro, yen and pound."
+    },
+    {
+     "term": "Yield supremacy",
+     "meaning": "The FT's phrase for US bond yields being high enough relative to other countries to attract capital into the dollar."
+    }
+   ],
+   "connections": [
+    "middle-east-energy-shock",
+    "equities-ai-doubts"
+   ],
+   "sources": [
+    {
+     "id": "2e026a3fa52c",
+     "title": "How the US dollar\u2019s \u2018yield supremacy\u2019 shook off the bears",
+     "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T05:00:07+00:00"
+    },
+    {
+     "id": "6efb8ba59abe",
+     "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+     "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-06T13:00:00+00:00"
+    },
+    {
+     "id": "b49d7c65ffea",
+     "title": "The bond yield that rules the world",
+     "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T05:00:06+00:00"
+    },
+    {
+     "id": "77f0b6832a11",
+     "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
+     "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T12:00:07+00:00"
+    },
+    {
+     "id": "147c52a1f911",
+     "title": "The US Fed should hold its nerve on inflation",
+     "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T12:00:07+00:00"
+    },
+    {
+     "id": "1dabb4687fec",
+     "title": "Washington the focus with Fed rate decision and shutdown threat",
+     "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T18:15:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "middle-east-energy-shock",
+   "category": "geopolitics",
+   "headline": "Middle East war keeps energy costs high: Hormuz incident, Houthi strike on Riyadh and political pressure in Washington",
+   "label": "reported",
+   "what_happened": "Several outlets refer to an ongoing Middle East war involving the US and Iran. The FT reports that a US F-16 downed near Iran was involved in a friendly-fire incident: the military says the aircraft was mistakenly targeted by another American plane over the Strait of Hormuz, and the pilot is in good condition (ed0e89f0b214). The FT also reports that a Houthi drone, fired by the Iran-backed group, hit Al Faisaliah Tower in Riyadh's central business district (6bd7eb5ea2e5). Each is a single-outlet report in the evidence supplied.\n\nIn Washington, the FT says Democrats in the new Congress vow to defund the war and could force a US withdrawal by blocking funds (eaa162149161). Elsewhere, the FT says Singapore is hunting for energy-security deals to secure supply chains (18a470df9e86). The BBC says airlines are struggling with a 'deep and sustained rise in fuel costs' triggered by the conflict, raising the question of more budget-airline failures and higher fares (770e46168453). The FT also says energy prices and weather are set to push agricultural prices up in 2027, though retail competition could soften the effect on UK consumers (51ca7d0f17de).\n\nMarket data: Brent crude, the global oil benchmark, closed at $91.63 on 4 December, down 1.41% on the day, down 3.99% over five days and 3.16% over a month. It is well below its 52-week high of $118.35 but far above its low of $58.92.",
+   "why_happened": "The sources tie higher fuel costs to the conflict (confirmed by the BBC and FT framing). The Brent fall over the past week is not explained in the evidence; possible drivers include easing supply fears, demand worries or positioning, none confirmed.",
+   "why_matters": "Oil and gas are inputs to almost everything, so sustained high prices feed through to transport, food and goods prices. Airlines are exposed because fuel is a large share of their costs. Import-dependent economies such as Singapore treat supply security as a strategic issue. If US domestic politics curtail the war, the risk premium in oil could change, but that is speculation.",
+   "what_next": "Watch for further attacks on Gulf infrastructure, the Hormuz shipping situation, and congressional action on war funding. Watch whether Brent holds below $100 and whether airline fares and food prices show pass-through.",
+   "who_affected": "Airlines and travellers, import-dependent economies, UK households facing food and energy costs, Gulf states and oil markets.",
+   "key_takeaway": "The war is still a live inflation risk through energy even though Brent is well off its high.",
+   "vs_expectations": null,
+   "importance": 7,
+   "importance_reason": "A regional war touching Hormuz and Saudi Arabia affects global energy prices and inflation.",
+   "glossary": [
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow waterway between Iran and Oman through which a large share of the world's seaborne oil passes."
+    },
+    {
+     "term": "Brent crude",
+     "meaning": "The international benchmark price for oil, quoted in US dollars per barrel."
+    }
+   ],
+   "connections": [
+    "dollar-yield-supremacy",
+    "equities-ai-doubts"
+   ],
+   "sources": [
+    {
+     "id": "eaa162149161",
+     "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+     "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T11:12:24+00:00"
+    },
+    {
+     "id": "ed0e89f0b214",
+     "title": "US F-16 downed near Iran was involved in friendly fire incident",
+     "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T21:28:58+00:00"
+    },
+    {
+     "id": "6bd7eb5ea2e5",
+     "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh\u2019s central business district",
+     "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T17:57:45+00:00"
+    },
+    {
+     "id": "18a470df9e86",
+     "title": "Singapore on the hunt for energy security deals",
+     "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T03:55:19+00:00"
+    },
+    {
+     "id": "770e46168453",
+     "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+     "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-07T00:05:38+00:00"
+    },
+    {
+     "id": "51ca7d0f17de",
+     "title": "How much will food contribute to higher inflation in 2027?",
+     "url": "https://www.ft.com/content/4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T04:30:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "equities-ai-doubts",
+   "category": "financial-markets",
+   "headline": "Wall Street and Tokyo slide on Friday as AI doubts and the Fed weigh; record earnings forecasts questioned",
+   "label": "reported",
+   "what_happened": "The S&P 500 closed at 7,297.07 on 4 December, down 1.47% on the day, flat over five days and down 5.09% over a month, about 6.7% below its 52-week high of 7,818.93. Japan's Nikkei 225 fell 2.7% to 59,944.73, although it is up 2.1% over five days.\n\nThe evidence does not state why stocks fell on Friday. MarketWatch says stocks face two headaches: 'fresh AI doubts' and the Fed's next rate decision, adding that AI's weight in markets and the economy has implications for jobs, inflation and rates (ff41eedb6549). That is MarketWatch's framing, not a confirmed cause of the fall.\n\nOther items show a market debating valuation. MarketWatch notes analysts expect record S&P 500 earnings next year, but history shows they tend to overestimate growth, with Adobe and Broadcom reporting this week (6a7f7434367e). The Economist says the market has become 'impossible to value' because soaring earnings confound the usual gauges (80e4fb96ddf7). Bernstein warns Micron's memory-chip advantage could flip (41fc09c40232), and the FT says SK Hynix and TSMC rely on Nvidia for nearly a fifth of their revenues and are seeking to reduce that dependence (3fc02f875dd5).",
+   "why_happened": "Possible drivers, none confirmed: worries about AI spending and returns; the prospect of higher-for-longer US rates alongside a strong dollar; and general profit-taking after a strong run. The Nikkei's heavy tech weighting may have amplified moves, but that is interpretation.",
+   "why_matters": "A few AI-linked companies carry a large share of index value and earnings, so doubts about AI can move whole markets and, through wealth effects and investment, the real economy. If earnings forecasts prove too high, valuations that look reasonable on forecasts would look stretched.",
+   "what_next": "Watch Adobe and Broadcom results this week, the Fed decision, and the inflation report. Whether the 5% monthly drop deepens or stabilises is open.",
+   "who_affected": "Equity investors, pension funds, semiconductor firms, AI-exposed companies and the Japanese market.",
+   "key_takeaway": "Equities are being pulled between record earnings forecasts and doubts over AI and rates; the cause of Friday's fall is not confirmed.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "A 1.5% US fall and a 2.7% Tokyo fall are notable, and AI concentration makes the story consequential.",
+   "glossary": [
+    {
+     "term": "Earnings forecasts",
+     "meaning": "Analysts' estimates of companies' future profits, which underpin share valuations."
+    },
+    {
+     "term": "Valuation",
+     "meaning": "How much investors pay for a share relative to profits or other fundamentals."
+    }
+   ],
+   "connections": [
+    "dollar-yield-supremacy",
+    "extended-hours-trading"
+   ],
+   "sources": [
+    {
+     "id": "ff41eedb6549",
+     "title": "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+     "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-06T14:00:00+00:00"
+    },
+    {
+     "id": "6a7f7434367e",
+     "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+     "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-06T12:00:00+00:00"
+    },
+    {
+     "id": "80e4fb96ddf7",
+     "title": "The stock market has become impossible to value",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+     "source": "The Economist Finance (headlines only)",
+     "tier": "analysis",
+     "published": "2026-12-06T18:19:02+00:00"
+    },
+    {
+     "id": "41fc09c40232",
+     "title": "Micron\u2019s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+     "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-07T02:37:00+00:00"
+    },
+    {
+     "id": "3fc02f875dd5",
+     "title": "Chipmakers seek to reduce dependence on Nvidia",
+     "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T05:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "european-carmakers-china",
+   "category": "companies",
+   "headline": "Ford ends German production after a century as Chinese rivals squeeze Europe's carmakers",
+   "label": "confirmed",
+   "what_happened": "The Guardian reports that Ford announced this week it is ending production in Germany after 100 years, in the face of intense competition from Chinese carmakers. It follows Volkswagen's plan to cut 100,000 jobs (0ed81678a77a). The Guardian says Chinese rivals are beginning to manufacture in Europe to beat tariffs, and describes the sector as in a deep existential crisis.\n\nThe FT headline says China's electric-vehicle success is hammering Germany's once-mighty unions, and that Ford's retreat worsens cracks in the country's industrial model (a442b29d2dba). Only the headline was supplied, so the detail is not available here. Two outlets support the core facts.",
+   "why_happened": "According to the Guardian, the cause is competition from Chinese carmakers, which are now building in Europe to avoid tariffs. The evidence does not break down costs, prices or demand further.",
+   "why_matters": "Cars are central to German manufacturing and its labour-relations model. Job cuts and plant closures hit regional economies and the suppliers around them, and show that tariffs alone may not protect domestic producers if foreign firms localise production.",
+   "what_next": "Watch for further plant closures or job-cut announcements, union responses, and whether more Chinese firms announce European factories.",
+   "who_affected": "German and European autoworkers, suppliers, unions, Ford and Volkswagen, and Chinese carmakers.",
+   "key_takeaway": "Industrial adjustment in Europe's car sector is accelerating under Chinese competition.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Significant for Europe's largest economy and industrial base, though no direct market-wide effect.",
+   "glossary": [
+    {
+     "term": "Tariff",
+     "meaning": "A tax on imported goods, intended to protect domestic producers."
+    }
+   ],
+   "connections": [
+    "middle-east-energy-shock"
+   ],
+   "sources": [
+    {
+     "id": "0ed81678a77a",
+     "title": "Why are Europe\u2019s carmakers scrambling to scale back their operations?",
+     "url": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-06T05:00:46+00:00"
+    },
+    {
+     "id": "a442b29d2dba",
+     "title": "China\u2019s EV triumph hammers Germany\u2019s once-mighty unions",
+     "url": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T05:00:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "vistry-housebuilding",
+   "category": "companies",
+   "headline": "Vistry shares crash 75% in a day after profit warning and \u00a3500m fundraising",
+   "label": "reported",
+   "what_happened": "The Guardian's editorial says Vistry, one of Britain's largest housebuilders, announced plans to raise \u00a3500m from shareholders last week and warned of a bigger pre-tax loss than forecast. Its shares crashed 75% in a day. According to the piece, Vistry counted on a housing recovery and land sales to help pay down debts.\n\nThe editorial, which is opinion, argues England's speculative development model guarantees an undersupply of unaffordable homes, and that higher borrowing and building costs squeeze firms while house prices stall. The specific company facts come from a single outlet in the evidence supplied.",
+   "why_happened": "The Guardian attributes the pressure to higher borrowing and building costs and a weaker-than-hoped housing market. This is an editorial interpretation.",
+   "why_matters": "A fall of this scale in a major builder raises doubts over housing supply, which is already short, and over the finances of the sector. It also shows how high borrowing costs can hit asset-heavy firms.",
+   "what_next": "Watch for shareholder response to the fundraising, comments from other builders and any government housing response.",
+   "who_affected": "Vistry shareholders, housebuilders, homebuyers, local authorities and housing associations.",
+   "key_takeaway": "Housebuilding is financially fragile under high costs; this is single-source.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "A large single-company shock with implications for UK housing supply, but limited direct reach.",
+   "glossary": [
+    {
+     "term": "Rights issue / share raise",
+     "meaning": "A company raising new money by selling additional shares, often to existing shareholders."
+    }
+   ],
+   "connections": [
+    "dollar-yield-supremacy"
+   ],
+   "sources": [
+    {
+     "id": "988e8823953b",
+     "title": "The Guardian view on England\u2019s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-06T17:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "extended-hours-trading",
+   "category": "financial-markets",
+   "headline": "US equity trading extends to 23 hours a day, five days a week",
+   "label": "confirmed",
+   "what_happened": "From Sunday night, US equities began trading 23 hours a day, five days a week. The Guardian says US markets will run from 9pm ET on Sunday (2am GMT Monday) until 8pm ET on Friday, rather than starting and stopping each day (a4015ecd8608). The BBC says investors in key Asian hubs can now more easily trade US shares during their own working day (9c2f10603b47). The FT says NYSE and Nasdaq are extending hours to cater to global investors (9a5430a19f88).\n\nThe Guardian links the move to the popularity of global retail trading apps and round-the-clock dealing in assets such as crypto and foreign exchange. MarketWatch looks at what overnight trading already looks like for individual investors (7a8ada30b597).",
+   "why_happened": "Reported motives: demand from retail and global investors used to 24-hour markets elsewhere.",
+   "why_matters": "Longer hours can improve access but may mean thinner trading volumes overnight, when prices can move sharply on little liquidity. News breaking at night can be priced immediately rather than at the next open.",
+   "what_next": "Watch overnight volumes, price swings and whether the Monday open behaves differently.",
+   "who_affected": "Retail and institutional investors, especially in Asia, exchanges and brokers.",
+   "key_takeaway": "Equity markets are moving towards continuous trading; liquidity overnight is the thing to watch.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "A structural market change, though its effects are still unknown.",
+   "glossary": [
+    {
+     "term": "Liquidity",
+     "meaning": "How easily an asset can be bought or sold without moving its price."
+    }
+   ],
+   "connections": [
+    "equities-ai-doubts"
+   ],
+   "sources": [
+    {
+     "id": "a4015ecd8608",
+     "title": "Wall Street\u2019s opening bell sounds a different tune as 23 hours-a-day trading begins",
+     "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-06T14:39:33+00:00"
+    },
+    {
+     "id": "9c2f10603b47",
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-07T04:25:00+00:00"
+    },
+    {
+     "id": "9a5430a19f88",
+     "title": "Wall Street prepares to pull an all-nighter on stock trading",
+     "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T05:00:15+00:00"
+    },
+    {
+     "id": "7a8ada30b597",
+     "title": "Don\u2019t sleep on the stock market today. Trading will go on for 23 hours.",
+     "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-06T17:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "boe-fca-tokenisation",
+   "category": "central-banks",
+   "headline": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+   "label": "confirmed",
+   "what_happened": "The Bank of England published a news item, with the Financial Conduct Authority, titled 'FCA and Bank of England set out path to transform UK wholesale markets through tokenisation' (e4729aae74d8). Only the title was supplied, with no summary text, so the substance, timeline and any commitments are unknown from the evidence.\n\nTokenisation here broadly refers to representing financial assets such as bonds or funds as digital tokens on a ledger. This is general background rather than something stated in the item.",
+   "why_happened": "Not stated in the evidence.",
+   "why_matters": "If tokenisation is adopted, it could change how securities are issued, traded and settled in wholesale markets, and regulators' stance shapes how fast it happens. Without the detail, treat the significance as potential only.",
+   "what_next": "Read the full publication for timelines and what it means for settlement and central-bank money.",
+   "who_affected": "Banks, asset managers, market infrastructure operators and regulators.",
+   "key_takeaway": "UK authorities are publishing a joint roadmap on tokenisation; the details are not yet available here.",
+   "vs_expectations": null,
+   "importance": 3,
+   "importance_reason": "Potentially important structurally, but the evidence offers only a title.",
+   "glossary": [
+    {
+     "term": "Tokenisation",
+     "meaning": "Representing ownership of an asset as a digital token recorded on a shared ledger."
+    },
+    {
+     "term": "Wholesale markets",
+     "meaning": "Markets where financial institutions trade with each other, as opposed to retail customers."
+    }
+   ],
+   "connections": [
+    "extended-hours-trading"
+   ],
+   "sources": [
+    {
+     "id": "e4729aae74d8",
+     "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+     "source": "Bank of England News",
+     "tier": "primary",
+     "published": "2026-12-07T08:30:00+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Strong dollar, energy costs and AI-heavy equities",
+   "story_ids": [
+    "dollar-yield-supremacy",
+    "middle-east-energy-shock",
+    "equities-ai-doubts"
+   ],
+   "mechanism": "A war that keeps energy costs elevated risks keeping inflation higher, which can keep central banks cautious about cutting rates. Higher relative US yields attract capital into the dollar. A stronger dollar raises the local-currency cost of dollar-priced oil for importers and tightens global financial conditions. Higher yields also lower the present value of future profits, which matters most for richly valued AI-linked shares. Every step is plausible but not confirmed by the evidence as the cause of Friday's moves.",
+   "caveats": "Single-day moves are noisy and the evidence does not state the causes. Several links are interpretation. Some market closes are stale (dollar 1 December)."
+  },
+  {
+   "title": "Industrial adjustment under pressure",
+   "story_ids": [
+    "european-carmakers-china",
+    "vistry-housebuilding"
+   ],
+   "mechanism": "In Europe's cars and UK housebuilding, firms are being squeezed by competition or by higher costs of money and materials. Both lead to job cuts, balance-sheet repair or restructuring.",
+   "caveats": "The two cases have different causes; the link is thematic rather than direct."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "S&P 500",
+   "what_happened": "Closed at 7,297.07 on 4 December, down 1.47% on the day, flat (-0.01%) over five days and down 5.09% over one month; the 52-week range is 6,343.72 to 7,818.93.",
+   "significance": "A sharp one-day fall inside a month-long pullback of about 5%, leaving the index roughly 6.7% below its high.",
+   "possible_drivers": [
+    {
+     "driver": "AI-related doubts (MarketWatch's framing)",
+     "status": "possible"
+    },
+    {
+     "driver": "Uncertainty ahead of the Fed decision and inflation report",
+     "status": "possible"
+    },
+    {
+     "driver": "Profit-taking after strong gains",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investor confidence is wobbling but not broken; the index is still far above its low.",
+   "wider_economy": "US household wealth and corporate investment plans are sensitive to AI-linked equities.",
+   "watch_next": "Adobe and Broadcom earnings, the Fed decision and the first full week of 23-hour trading."
+  },
+  {
+   "market": "Nikkei 225",
+   "what_happened": "Closed at 59,944.73 on 4 December, down 2.7% on the day, up 2.1% over five days, down 3.61% over a month; 52-week high 72,366.34.",
+   "significance": "A larger daily fall than US equities, about 17% below its 52-week high.",
+   "possible_drivers": [
+    {
+     "driver": "Spillover from tech and AI worries",
+     "status": "possible"
+    },
+    {
+     "driver": "A strong dollar moving currency and funding conditions",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Asian tech-heavy markets are sensitive to AI sentiment.",
+   "wider_economy": "Japanese exporters and pension investors are exposed.",
+   "watch_next": "Reaction to US trading now accessible in Asian hours."
+  },
+  {
+   "market": "Brent crude",
+   "what_happened": "Closed at $91.63 on 4 December, down 1.41% on the day, 3.99% over five days and 3.16% over a month; the 52-week range is $58.92 to $118.35.",
+   "significance": "Oil remains high by the year's range despite recent easing.",
+   "possible_drivers": [
+    {
+     "driver": "Conflict-related supply risk (BBC says fuel costs are elevated by the conflict)",
+     "status": "confirmed"
+    },
+    {
+     "driver": "Reason for the latest weekly fall",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Markets still price a meaningful risk premium but not an escalation to the year's peak.",
+   "wider_economy": "Feeds into airline costs, transport and food prices.",
+   "watch_next": "Hormuz developments and US congressional action on war funding."
+  },
+  {
+   "market": "Gold (USD/oz)",
+   "what_happened": "Closed at $3,754.10 on 4 December, down 0.45% on the day, up 3.15% over five days, down 7.83% over a month; the 52-week range is $3,515.40 to $5,318.40.",
+   "significance": "About 29% below its 52-week high despite a rebound this week.",
+   "possible_drivers": [
+    {
+     "driver": "A stronger dollar and higher yields weighing on gold",
+     "status": "possible"
+    },
+    {
+     "driver": "Safe-haven demand from the war",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Gold is not behaving as a simple fear gauge; rate and dollar influences may be dominant.",
+   "wider_economy": "Reflects the appeal of non-interest-bearing assets when real yields are high.",
+   "watch_next": "Fed guidance and the dollar."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "Closed at 104.729 on 1 December (an older close), up 0.32% on the day, 0.39% over five days and 2.8% over a month, at its 52-week high; the low is 96.22.",
+   "significance": "Strongest since March 2025 per FT and MarketWatch, after a near-10% surge.",
+   "possible_drivers": [
+    {
+     "driver": "US yield advantage (reported by FT)",
+     "status": "possible"
+    },
+    {
+     "driver": "Safe-haven demand",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors prefer dollar assets on current rate differentials.",
+   "wider_economy": "Tightens global financial conditions and raises import costs outside the US.",
+   "watch_next": "Fed decision and inflation report."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "Latest close 28 November (stale): $59,124.23, down 1.24% on the day, 3.41% over five days and 21.95% over a month; the 52-week range is $58,558.86 to $86,602.91.",
+   "significance": "Trading near its 52-week low after a large monthly fall.",
+   "possible_drivers": [
+    {
+     "driver": "Reduced risk appetite and a stronger dollar",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Speculative assets are under pressure.",
+   "wider_economy": "Limited direct effect, but a gauge of speculative appetite.",
+   "watch_next": "A fresh close; the data may lag the live market."
+  }
+ ],
+ "market_relationships": "A coherent, but unconfirmed, reading of the data: a strong dollar and elevated US yields are a headwind for assets that pay no interest (gold, down about 8% on the month; bitcoin, down about 22%) and for richly valued equities (S&P 500 down about 5% on the month). Oil is a separate channel: Brent at $91.63 is well off its high but still elevated, and since it is priced in dollars a stronger dollar makes it costlier outside the US, which is an inflation-and-growth squeeze for importers. These are interpretations; none of the supplied items states these causal links. Gold's five-day rise of 3.15% despite a firm dollar shows the relationships are not stable day to day.",
+ "reports": [
+  {
+   "title": "Analysts see record S&P 500 earnings next year, but history shows they tend to overestimate growth",
+   "examines": "Whether expected record US corporate earnings in 2027 are credible, and how valuations should be judged, alongside The Economist's argument that soaring earnings confound the usual valuation gauges.",
+   "producer": "MarketWatch (news); The Economist (analysis). Only headlines and summaries were supplied.",
+   "credibility": "Both are established outlets, but this is commentary on analyst forecasts, not primary data.",
+   "key_findings": "Analysts expect record S&P 500 earnings next year; history shows analysts tend to overestimate growth; Adobe and Broadcom report this week. The Economist says the stock market has become 'impossible to value'.",
+   "statistics_mean": "No figures were supplied. 'Record earnings' means profits above any previous year, which supports share prices only if achieved.",
+   "implications": "If forecasts prove too optimistic, shares priced on them could fall; if they are met, current valuations may be justified.",
+   "limitations": "Only headlines and short summaries were available, so methods and numbers cannot be checked. Analyst forecasts are inherently uncertain.",
+   "monitor": "Adobe and Broadcom results, and revisions to 2027 earnings forecasts.",
+   "sources": [
+    {
+     "id": "6a7f7434367e",
+     "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+     "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-06T12:00:00+00:00"
+    },
+    {
+     "id": "80e4fb96ddf7",
+     "title": "The stock market has become impossible to value",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+     "source": "The Economist Finance (headlines only)",
+     "tier": "analysis",
+     "published": "2026-12-06T18:19:02+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "The early-1980s dollar surge",
+   "story_ids": [
+    "dollar-yield-supremacy"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In the early 1980s the US dollar rose strongly against other major currencies as US interest rates were kept very high to fight inflation. The rise eventually prompted the 1985 Plaza Accord, in which major economies agreed to coordinate to bring the dollar down.",
+   "conditions_then": "US monetary policy was very tight and US yields were far above those elsewhere; many US exporters struggled with an expensive dollar.",
+   "similarities": "Both episodes feature a strong dollar linked to the attraction of US yields, with consequences for exporters and foreign borrowers.",
+   "differences": "Today's US inflation and rate levels are very different; the global financial system is larger and more interconnected, and current drivers include war and AI-related investment.",
+   "lessons": "A currency driven by interest-rate gaps can overshoot, and a strong dollar can create political and economic strains abroad.",
+   "not_a_prediction": "History is not a prediction; this comparison only illustrates how yield differentials can drive currencies and does not imply a similar path or outcome.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-07",
+   "time_uk": "02:00",
+   "region": "US",
+   "event": "US equity trading extends to 23 hours a day (opening 9pm ET Sunday, 2am GMT Monday)",
+   "why_matters": "Changes when US prices can move, particularly for Asian investors.",
+   "previous": null,
+   "forecast": null,
+   "actual": "Began as scheduled, per the Guardian and BBC",
+   "important": false,
+   "sources": [
+    {
+     "id": "a4015ecd8608",
+     "title": "Wall Street\u2019s opening bell sounds a different tune as 23 hours-a-day trading begins",
+     "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-06T14:39:33+00:00"
+    },
+    {
+     "id": "9c2f10603b47",
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-07T04:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time_uk": "08:30",
+   "region": "UK",
+   "event": "FCA and Bank of England publication on tokenising UK wholesale markets",
+   "why_matters": "May signal regulatory direction for market infrastructure.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": false,
+   "sources": [
+    {
+     "id": "e4729aae74d8",
+     "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+     "source": "Bank of England News",
+     "tier": "primary",
+     "published": "2026-12-07T08:30:00+00:00"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "name": "Uncovered interest parity and the carry trade",
+  "level": "advanced",
+  "meaning": "Uncovered interest parity (UIP) is the theory that a currency with higher interest rates should be expected to depreciate by roughly the interest-rate gap, so investors earn the same return whichever currency they hold. The carry trade is the practice of borrowing in a low-rate currency to invest in a high-rate one, betting UIP will not hold.",
+  "how_it_works": "If US yields are 2 percentage points above those in another economy, UIP says the dollar should be expected to fall about 2% a year against that currency, cancelling the extra yield. In practice, currencies with higher yields often hold their value or rise for long periods, which makes carry trades profitable until they suddenly unwind, often in a sharp rush when volatility rises or rate expectations shift.",
+  "why_matters": "It explains why interest-rate differentials and expectations about future central-bank decisions matter so much for exchange rates, and why currency moves can reverse violently.",
+  "example": "A trader borrows in a low-yield currency, converts to dollars and buys US bonds paying more. As long as the dollar holds steady or rises, the trader earns the yield gap plus any currency gain. If the dollar falls sharply, the losses can exceed years of carry income.",
+  "relates_to_today": "The FT's 'yield supremacy' framing of the dollar's near-10% rise is essentially a carry story: if US yields stay high relative to peers, capital keeps flowing into dollars. A dovish Fed signal for 2027 could narrow expected yield gaps and prompt the sort of unwind described above, though this is not confirmed by the evidence."
+ },
+ "weekly_outlook": {
+  "intro": "The week is dominated by US policy and corporate earnings. The FT's week-ahead items point to a Federal Reserve rate decision, where markets will look for hints about the path of rates in 2027, a US government shutdown threat, and GDP updates (1dabb4687fec, 77f0b6832a11). MarketWatch flags a key US inflation report and Adobe and Broadcom earnings (6efb8ba59abe, 6a7f7434367e). The supplied evidence does not give exact dates or consensus forecasts for these, so they are described here rather than scheduled. The dated items below are the ones the evidence confirms.",
+  "events": [
+   {
+    "event": "First full week of 23-hour US equity trading",
+    "date": "2026-12-07",
+    "time_uk": "02:00",
+    "why_matters": "Tests whether overnight trading brings thin liquidity and sharper price moves, especially around the Fed decision and the inflation report.",
+    "expectations": "No forecasts in the evidence (a4015ecd8608).",
+    "outcomes": {
+     "stronger": "Heavy overnight volumes and orderly prices would suggest the extension is working for global investors.",
+     "in_line": "Modest overnight activity with most trading still in the main session.",
+     "weaker": "Thin volumes and large overnight price gaps would raise liquidity concerns."
+    },
+    "affected": "Retail and institutional investors, exchanges, brokers, Asian investors.",
+    "watch": "Overnight volumes and price gaps at the Monday open.",
+    "rank": 1,
+    "sources": [
+     {
+      "id": "a4015ecd8608",
+      "title": "Wall Street\u2019s opening bell sounds a different tune as 23 hours-a-day trading begins",
+      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+      "source": "The Guardian Business",
+      "tier": "news",
+      "published": "2026-12-06T14:39:33+00:00"
+     },
+     {
+      "id": "9c2f10603b47",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "tier": "news",
+      "published": "2026-12-07T04:25:00+00:00"
+     }
+    ]
+   },
+   {
+    "event": "FCA and Bank of England tokenisation publication",
+    "date": "2026-12-07",
+    "time_uk": "08:30",
+    "why_matters": "Sets out the regulators' intended path for tokenised wholesale markets.",
+    "expectations": "None in the evidence (e4729aae74d8).",
+    "outcomes": {
+     "stronger": "A firm timetable and supportive framework would speed adoption.",
+     "in_line": "A general roadmap with consultation steps.",
+     "weaker": "Cautious language and long timelines would slow the shift."
+    },
+    "affected": "Banks, asset managers, market infrastructure.",
+    "watch": "Timelines and any role for central-bank money in settlement.",
+    "rank": 2,
+    "sources": [
+     {
+      "id": "e4729aae74d8",
+      "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+      "source": "Bank of England News",
+      "tier": "primary",
+      "published": "2026-12-07T08:30:00+00:00"
+     }
+    ]
+   }
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-07",
+ "generated": "2026-12-07T13:25:20.752852+00:00",
+ "evidence_items": 125,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
