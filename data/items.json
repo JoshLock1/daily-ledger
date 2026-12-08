@@ -716,17 +716,6 @@
    "first_seen": "2026-11-25T08:25:54.951888+00:00"
   },
   {
-   "title": "Schumer accuses Huang of violating US export control laws amid shipments of chips to China",
-   "summary": "Senate minority leader joins lawmakers from both parties outraged over Nvidia CEO\u2019s reinstatement Chuck Schumer, the current Senate minority leader vying to lead the Democratic majority in the next Congress, accused Jensen Huang, the newly reinstated Nvidia CEO, of shipping \u201cextremely advanced chips to China\u201d and violating US export control laws. On Tuesday, Schumer said the move \u201camounts to the equivalent of selling rocket engines to the Soviets during the space race\u201d. Continue reading...",
-   "url": "https://www.theguardian.com/technology/2026/nov/24/nvidia-jensen-huang-congress",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-24T20:05:09+00:00",
-   "canon": "https://theguardian.com/technology/2026/nov/24/nvidia-jensen-huang-congress",
-   "id": "b5c930f11aa6",
-   "first_seen": "2026-11-25T08:25:54.951888+00:00"
-  },
-  {
    "title": "Energy bills in Great Britain to rise 26% in January, lifting annual bills over \u00a32,000",
    "summary": "Ofgem\u2019s price cap will increase for third quarter in a row after rise in wholesale cost of gas Millions of British households will face annual energy bills of more than \u00a32,000 a year for the first time since Russia\u2019s invasion of Ukraine, as the cap on energy bills climbs for a third straight quarter. Gas and electricity prices will rise by 26% from January under the government\u2019s new price cap after an increase in wholesale prices not experienced since the first winter after the invasion. Continue reading...",
    "url": "https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap",
@@ -17654,7 +17643,73 @@
    "canon": "https://ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
    "id": "ba7d2662ccd9",
    "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "John Healey on mission to resolve Scotch whisky tariff row on visit to India",
+   "summary": "Dispute threatens to derail flagship trade deal between both nations with Delhi refusing to lower tariffs on spirit John Healey is heading to India amid a furious row over how Scotch whisky is treated in the flagship trade deal between the two countries, with Delhi agreeing to release seized alcohol held at customs but not reducing tariffs. The chancellor is leading a business delegation to trumpet and cement economic ties between the two nations this week. Continue reading...",
+   "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-08T19:54:20+00:00",
+   "canon": "https://theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
+   "id": "9ffea1fdf0c2",
+   "first_seen": "2026-12-08T20:12:17.553874+00:00"
+  },
+  {
+   "title": "Trump failed to stop rising trade deficits \u2014 but there\u2019s a big silver lining for the U.S. economy",
+   "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever \u2014 and that\u2019s not entirely a bad thing.",
+   "url": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T19:43:00+00:00",
+   "canon": "https://marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+   "id": "745e40c23e22",
+   "first_seen": "2026-12-08T20:12:17.553874+00:00"
+  },
+  {
+   "title": "4 reasons inflation may have peaked",
+   "summary": "Bond giant Pimco has made a bold contrarian call. Here\u2019s what investors need to consider.",
+   "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T19:05:00+00:00",
+   "canon": "https://marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+   "id": "bb9b2d9b281b",
+   "first_seen": "2026-12-08T20:12:17.553874+00:00"
+  },
+  {
+   "title": "MPs approve \u00a33bn plan for first phase of Westminster restoration",
+   "summary": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
+   "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T20:08:17+00:00",
+   "canon": "https://ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+   "id": "329cd70b5648",
+   "first_seen": "2026-12-08T20:12:17.553874+00:00"
+  },
+  {
+   "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
+   "summary": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
+   "url": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T19:25:06+00:00",
+   "canon": "https://ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+   "id": "4b9d48d39acb",
+   "first_seen": "2026-12-08T20:12:17.553874+00:00"
+  },
+  {
+   "title": "Is Bitcoin dead, for real this time?",
+   "summary": "A cryptography breakthrough would be the final nail in the coffin",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-08T19:02:14+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+   "id": "75d5c0919786",
+   "first_seen": "2026-12-08T20:12:17.553874+00:00"
   }
  ],
- "updated": "2026-12-08T19:03:13.019713+00:00"
+ "updated": "2026-12-08T20:12:17.553874+00:00"
 }
