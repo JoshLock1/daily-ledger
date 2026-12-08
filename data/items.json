@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Faisal Islam: Fears over the AI boom haven't gone away",
-   "summary": "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it",
-   "url": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-24T18:21:43+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
-   "id": "f5b8a2db69f0",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "US attorney general dodges questions about Nvidia investigation",
    "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
    "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
@@ -42,17 +31,6 @@
    "published": "2026-11-24T20:16:24+00:00",
    "canon": "https://bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
    "id": "dac3394c1bfa",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Consumer confidence shoots up after Democrats' midterm victories \u2014 though inflation worries persist",
-   "summary": "The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3.",
-   "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-24T18:34:43+00:00",
-   "canon": "https://cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-   "id": "a94fd2384b2f",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -265,39 +243,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "The expanding boundaries of the Ukraine war",
-   "summary": "Kyiv has a right to strike Russian targets but needs to choose them with care",
-   "url": "https://www.ft.com/content/bdc970b8-e99d-4668-8e64-dcefdc80bcd6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-24T18:38:23+00:00",
-   "canon": "https://ft.com/content/bdc970b8-e99d-4668-8e64-dcefdc80bcd6?syn-25a6b1a6=1",
-   "id": "bd60e3cf6d6c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Burnham warned disability benefits review risks increasing \u00a340bn bill",
-   "summary": "Government will seek to reconcile recommendations in paper by Stephen Timms with separate report last week by Alan Milburn",
-   "url": "https://www.ft.com/content/9d384d2f-e0d2-4a69-b377-fb5bc1e7d091?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-24T18:20:52+00:00",
-   "canon": "https://ft.com/content/9d384d2f-e0d2-4a69-b377-fb5bc1e7d091?syn-25a6b1a6=1",
-   "id": "0a36b696aa6c",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "EU warns France and Belgium to put public finances on \u2018sustainable path\u2019",
-   "summary": "Commission also warns Berlin it could face additional monitoring next year owing to excessive public spending",
-   "url": "https://www.ft.com/content/20e28c3f-31b8-40d2-bbb7-ee3f92ede6ac?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-24T18:02:04+00:00",
-   "canon": "https://ft.com/content/20e28c3f-31b8-40d2-bbb7-ee3f92ede6ac?syn-25a6b1a6=1",
-   "id": "dfa1b1eb65d4",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Are America\u2019s supply chains really more vulnerable than China\u2019s?",
    "summary": "Mapping the vulnerabilities in global commerce",
    "url": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
@@ -306,28 +251,6 @@
    "published": "2026-11-24T20:34:14+00:00",
    "canon": "https://economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
    "id": "099bb4d72302",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Copper shows how AI is messing with markets",
-   "summary": "The pitfalls of being a proxy bet for a technological revolution",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-24T18:12:38+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
-   "id": "0fdc56397509",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-11-24T19:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "id": "a22a480c189f",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -17621,7 +17544,117 @@
    "canon": "https://ft.com/content/91a5f66e-bc0c-4995-a20d-938c441cd510?syn-25a6b1a6=1",
    "id": "59903161b3ec",
    "first_seen": "2026-12-08T17:57:34.830854+00:00"
+  },
+  {
+   "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+   "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia\u2019s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia\u2019s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in Nvidia CEO Jensen Huang\u2019s affair with a suspected Chinese spy. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-08T18:22:05+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+   "id": "bab8033cec8e",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley",
+   "summary": "The 0.5% levy is bad for UK growth and investment \u2013 no wonder global stock markets shy away from following suit At last, a major political party is talking about the stupidity of charging UK savers a 0.5% levy on buying shares in most UK-listed companies. Stamp duty on shares \u2013 or, in full, stamp duty reserve tax \u2013 brought in about \u00a33bn for the Treasury last year but one could argue it caused as much damage to the UK\u2019s competitiveness in the process. There are multiple problems with SDRT, as argued in this column ad nauseam . First, as a supposed transaction tax on City fat cats, it fails at t",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-08T18:20:37+00:00",
+   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
+   "id": "18a101356688",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "BBC licence fee cut alongside \u2018Netflix tax\u2019 would leave it worse off, insiders say",
+   "summary": "Combining extending the fee to streaming services with price reduction could be a disaster, staff and analysts warn Combining an extension of the BBC\u2019s licence fee to streaming services with a cut to the price of a TV licence will leave the broadcaster worse off, staff and analysts have warned. Andy Burnham has said he will back a new BBC funding model that will put the corporation on a more secure footing than the current licence fee, which has significantly fallen in value. An accelerating number of households are also opting not to pay it . Continue reading...",
+   "url": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-08T17:52:08+00:00",
+   "canon": "https://theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+   "id": "c5b94661a621",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "UK supersizes social media ban for under-16s: will it work? - The Latest",
+   "summary": "The UK government has set out its plans to ban social media for under-16s, with restrictions that go further than those introduced in Australia. Access to popular platforms such as YouTube, Instagram and TikTok will be cut off for a vast number of teenagers from May next year. But the proposals could also stop under-16s accessing hundreds of other online services. Why has the UK gone further than Australia? And how will the ban work? Michael Safi speaks to the Guardian\u2019s global technology editor, Dan Milmo Continue reading...",
+   "url": "https://www.theguardian.com/news/video/2026/dec/08/uk-supersizes-social-media-ban-for-under-16s-the-latest",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-08T17:52:19+00:00",
+   "canon": "https://theguardian.com/news/video/2026/dec/08/uk-supersizes-social-media-ban-for-under-16s-the-latest",
+   "id": "2fe269325afe",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "The right \u2014 and wrong \u2014 reasons to buy value stocks in 2027",
+   "summary": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn\u2019t mean much for what\u2019ll happen next year.",
+   "url": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T18:30:00+00:00",
+   "canon": "https://marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
+   "id": "37e72c43a6fa",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T18:30:00+00:00",
+   "canon": "https://marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "id": "e3b3abea437e",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
+   "summary": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter.",
+   "url": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T18:29:00+00:00",
+   "canon": "https://marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
+   "id": "1964193364a0",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "America\u2019s demographic turning point",
+   "summary": "Negative net immigration threatens US labour supply, productivity and tax revenues",
+   "url": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T18:23:52+00:00",
+   "canon": "https://ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
+   "id": "e9d5f5e64ae4",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "Scotland sets out plans to \u2018significantly limit\u2019 new data centres",
+   "summary": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
+   "url": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T18:12:40+00:00",
+   "canon": "https://ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
+   "id": "b653c47f6a09",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
+  },
+  {
+   "title": "SEC charges brokers with fraud linked to alleged China \u2018pump and dump\u2019 schemes",
+   "summary": "Move marks escalation of Wall Street regulator\u2019s scrutiny of alleged market manipulation",
+   "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T18:01:06+00:00",
+   "canon": "https://ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+   "id": "ba7d2662ccd9",
+   "first_seen": "2026-12-08T19:03:13.019713+00:00"
   }
  ],
- "updated": "2026-12-08T17:57:34.830854+00:00"
+ "updated": "2026-12-08T19:03:13.019713+00:00"
 }
