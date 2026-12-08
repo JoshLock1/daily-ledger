@@ -1673,17 +1673,6 @@
    "first_seen": "2026-11-25T15:15:52.756583+00:00"
   },
   {
-   "title": "The Global Story",
-   "summary": "How did the entire global economy become dependent on one man?",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8mjk?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-24T10:00:00+00:00",
-   "canon": "https://bbc.co.uk/sounds/play/w3ct8mjk?at_medium=RSS&at_campaign=rss",
-   "id": "70f6c9eb373f",
-   "first_seen": "2026-11-25T15:15:52.756583+00:00"
-  },
-  {
    "title": "Stick or switch? UK billpayers weigh up how to beat January energy jump",
    "summary": "Despite dozens of fixed deals lower than next Ofgem price cap, many customers argue savings do not justify the risk \u201cI\u2019m looking at the off-peak rate more than doubling, peak increasing considerably as well as the standing charge,\u201d says Andy, who lives on Scotland\u2019s west coast. \u201cI have an electric vehicle and an air-source heat pump and use a lot of off-peak energy. I\u2019d like to stay with Octopus Energy \u2026 but there are better-looking deals out there.\u201d Continue reading...",
    "url": "https://www.theguardian.com/money/2026/nov/25/heating-uk-householders-grapple-with-energy-bills",
@@ -17082,7 +17071,95 @@
    "canon": "https://ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
    "id": "4c57d8da3c0a",
    "first_seen": "2026-12-08T08:32:59.353850+00:00"
+  },
+  {
+   "title": "UK canned cocktail sales leap as Christmas dinner cost up over 3%",
+   "summary": "Prices rising fastest for household items such as batteries but falling most for butter, cheese and chocolates Business live \u2013 latest updates Sales of pre-mixed ready-to-drink alcohol have jumped as the festive season ramps up, while the cost of a traditional Christmas dinner has risen sharply. The cost of a traditional Christmas dinner for four has risen to \u00a333.58, an increase of \u00a31.09 on last year, or 3.3%, according to the retail analysts Worldpanel by Numerator. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-08T09:08:05+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
+   "id": "e0d7245ddc76",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-08T10:00:01+00:00",
+   "canon": "https://cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "id": "612a95001a53",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "The real reason \u2018Sister, Sister\u2019 star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+   "summary": "\u201cSister, Sister\u201d star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she\u2019s building a farm for her family.",
+   "url": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T10:04:00+00:00",
+   "canon": "https://marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+   "id": "5610993f1126",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "Joe Jonas has sold his luxury condo in Brooklyn\u2019s Olympia Dumbo tower for $6.5 million",
+   "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million.",
+   "url": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T10:02:00+00:00",
+   "canon": "https://marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+   "id": "e12f56fbaea7",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+   "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
+   "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T09:06:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+   "id": "cbfe21f733ca",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "US tech stocks set to rise after Nvidia sparks sell-off",
+   "summary": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
+   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T09:38:35+00:00",
+   "canon": "https://ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+   "id": "720526b5293d",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "Griffith\u2019s overture to City aims to unite a coalition around economics",
+   "summary": "Shadow chancellor\u2019s proposals move the Conservatives on to Labour\u2019s ground, which could unsettle the government",
+   "url": "https://www.ft.com/content/6d27e449-0c6c-4a82-afbe-b588e50619bf?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T09:30:06+00:00",
+   "canon": "https://ft.com/content/6d27e449-0c6c-4a82-afbe-b588e50619bf?syn-25a6b1a6=1",
+   "id": "c10767781b27",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
+   "summary": "Li Qiang\u2019s trip will be the most significant by a Chinese politician since President Xi Jinping\u2019s 2015 state visit",
+   "url": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T09:02:29+00:00",
+   "canon": "https://ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
+   "id": "03fc09e79b0f",
+   "first_seen": "2026-12-08T10:15:01.933715+00:00"
   }
  ],
- "updated": "2026-12-08T08:32:59.353850+00:00"
+ "updated": "2026-12-08T10:15:01.933715+00:00"
 }
