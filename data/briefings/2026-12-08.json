@@ -1,0 +1,739 @@
+{
+ "headline": "Markets brace for a Federal Reserve rate rise on Wednesday after a rocky week for US shares, bitcoin and Nvidia, while UK hiring cools and Middle East fuel costs keep squeezing airlines and consumers.",
+ "stories": [
+  {
+   "id": "fed-hike-expected",
+   "category": "central-banks",
+   "headline": "Fed is expected to raise rates again on Wednesday, looking past market turbulence to stubborn inflation",
+   "label": "forecast",
+   "what_happened": "The Federal Reserve (the US central bank) meets this week, with its decision due on Wednesday 9 December. Two Financial Times items, available to us as headlines and summaries only, say economists polled by the FT expect back-to-back rate rises, and that the Fed is likely to look beyond stock market volatility to persistently high inflation. A separate FT preview expects the policy rate to rise to a range of 4.0\u20134.25 per cent in December and says calls for faster tightening are unlikely to be acted on this month.\n\nThe evidence does not give the previous rate range or the size of the move, so we do not state them. A separate FT piece, headlined 'The bond yield that rules the world', argues the cost of money, which fell steadily for a generation, is now rising. We have only its headline and summary, and it is commentary rather than data.\n\nAll of this is forecast. The decision itself has not happened, and the primary source (the Fed's statement) is not yet available.",
+   "why_happened": "Per the FT summaries, the driver is persistently high inflation. The evidence points to energy as one source: Brent crude closed at 91.63 dollars on 4 December, and a BBC item describes a deep and sustained rise in fuel costs triggered by the Middle East conflict. The FT also expects food and energy to push UK inflation higher in 2027. Whether energy is the main reason for US inflation is not established in the supplied items.",
+   "why_matters": "The Fed's rate influences borrowing costs worldwide, the value of the dollar, and what investors are willing to pay for shares, bonds, gold and crypto. Raising rates into a falling stock market is a signal that the central bank is prioritising inflation over market comfort. The dollar index was 104.649 on 7 December, up 3.05% over a month, and gold is down 7.83% over the same period. Both are consistent with higher-rate expectations, but this is our interpretation, not a stated cause.",
+   "what_next": "Watch the statement and the press conference for hints about 2027. MarketWatch notes the decision could tell us about rates next year. Also watch the dollar, bond yields and whether the Fed keeps tightening in small steps or hints at faster moves.",
+   "who_affected": "Borrowers and savers in the US and abroad, equity and bond investors, emerging-market currencies, anyone with dollar debt, and other central banks, which must decide whether to follow.",
+   "key_takeaway": "The market consensus (a forecast, not a fact) is that the Fed will keep tightening despite shaky shares, because inflation remains the bigger worry.",
+   "vs_expectations": "Not yet released. The consensus per the FT poll and preview is a rise to 4.0\u20134.25%.",
+   "importance": 8,
+   "importance_reason": "The world's most influential central bank is expected to keep tightening during a market sell-off, with wide effects on asset prices and currencies.",
+   "glossary": [
+    {
+     "term": "Policy rate",
+     "meaning": "The short-term interest rate a central bank sets, which anchors borrowing costs across the economy."
+    },
+    {
+     "term": "Tightening",
+     "meaning": "Raising interest rates (or otherwise reducing support) to slow demand and cool inflation."
+    }
+   ],
+   "connections": [
+    "markets-selloff-nvidia-bitcoin",
+    "energy-airlines-inflation",
+    "china-fiscal-2027"
+   ],
+   "sources": [
+    {
+     "id": "43d53dd3f7bf",
+     "title": "Economists expect back-to-back rate rises from Fed, FT poll shows",
+     "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T05:00:25+00:00"
+    },
+    {
+     "id": "3a180e4c5db3",
+     "title": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December",
+     "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T11:30:04+00:00"
+    },
+    {
+     "id": "c5ed95523af0",
+     "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+     "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-07T12:31:00+00:00"
+    },
+    {
+     "id": "b49d7c65ffea",
+     "title": "The bond yield that rules the world",
+     "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T05:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets-selloff-nvidia-bitcoin",
+   "category": "financial-markets",
+   "headline": "US shares slide, bitcoin hits a two-year low and Nvidia drops pre-market as Wall Street starts 23-hour trading",
+   "label": "confirmed",
+   "what_happened": "The S&P 500 fell 1.47% on Friday 4 December to 7,297, roughly 6.7% below its 52-week high of 7,819 and 5.09% lower over a month. The Nikkei 225 fell 2.7% on the day. Bitcoin was 47,543 dollars on 7 December, down 19.24% over five days and 26.69% over a month, after, per MarketWatch, hitting a fresh two-year low over the weekend and recording its worst two-day loss on record. MarketWatch's wording says it then pulled back.\n\nOn Monday 7 December, the FT reported Nvidia shares fell 5% in pre-market trading after the chipmaker delayed its quarterly report, putting pressure on tech stocks. MarketWatch adds that Nvidia missed a filing deadline and that its next one falls on the day the Fed decides rates.\n\nSeparately, from Monday the main US exchanges began trading about 23 hours a day (BBC, FT, Guardian): overnight 9pm\u20134am ET, pre-market 4am\u20139:30am, regular 9:30am\u20134pm, after-hours 4pm\u20138pm, with a one-hour maintenance window. The FT noted Nvidia's fall was in the first extended pre-market session.",
+   "why_happened": "No item states a single cause for the sell-off. Possible drivers: expectations of a Fed rate rise; worries about AI-related valuations (the Guardian mentions fears over AI and the Iran war weighing on sentiment, in a UK jobs context); the Nvidia reporting delay; and broader risk aversion hitting crypto. These are interpretations. Only the Nvidia delay and the Monday pre-market fall are confirmed by the evidence.",
+   "why_matters": "Nvidia is a bellwether for the AI trade, so a delayed report adds uncertainty about a large part of the index. Longer trading hours let news be priced in continuously, including in Asian time, but can mean thinner liquidity (fewer buyers and sellers) overnight, which may amplify moves. That is our general interpretation.",
+   "what_next": "Nvidia's filing and the Fed decision fall on the same day, Wednesday. Watch whether Monday's pre-market weakness carried into the regular session, which we cannot see in the supplied closes.",
+   "who_affected": "Equity investors, especially in tech and AI; crypto holders; Asian traders gaining access to US shares in their own working day; pension funds exposed to US equities.",
+   "key_takeaway": "Risk assets are under pressure ahead of the Fed, and the new trading hours add a new variable to how quickly markets react.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "A sharp one-day fall, a record crypto loss and a delay at the most important AI company, but the S&P is flat over five days.",
+   "glossary": [
+    {
+     "term": "Pre-market trading",
+     "meaning": "Trading in shares before the regular session opens, usually with fewer participants and larger price swings."
+    },
+    {
+     "term": "Liquidity",
+     "meaning": "How easily an asset can be bought or sold without moving its price."
+    }
+   ],
+   "connections": [
+    "fed-hike-expected",
+    "tesla-spacex-talks-end"
+   ],
+   "sources": [
+    {
+     "id": "a1b2ebaa8d61",
+     "title": "What bitcoin\u2019s worst two-day loss on record signals for the S&P 500\u2019s next move",
+     "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-07T12:23:00+00:00"
+    },
+    {
+     "id": "467eba80d095",
+     "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report",
+     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T12:39:36+00:00"
+    },
+    {
+     "id": "c5ed95523af0",
+     "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+     "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-07T12:31:00+00:00"
+    },
+    {
+     "id": "caf8fa36d0da",
+     "title": "Wall Street begins 23-hour trading",
+     "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T08:45:43+00:00"
+    },
+    {
+     "id": "9c2f10603b47",
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-07T04:25:00+00:00"
+    },
+    {
+     "id": "375bd78cc385",
+     "title": "UK housing market \u2018subdued\u2019 despite first monthly rise since June \u2013 business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-07T08:28:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "energy-airlines-inflation",
+   "category": "geopolitics",
+   "headline": "Middle East conflict keeps fuel costs high, pressuring airlines and feeding into 2027 inflation worries",
+   "label": "reported",
+   "what_happened": "Brent crude closed at 91.63 dollars on 4 December, down 1.41% on the day, 3.99% over five days and 3.16% over a month. It remains well above its 52-week low of 58.92 but below the high of 118.35.\n\nThe BBC reports airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict, and asks whether more budget airlines will go bankrupt and ticket prices rise. This is an outlet question, not a confirmed prediction. The FT says energy prices and weather dynamics are set to push agricultural prices up, though fierce competition between UK retailers could soften the impact on consumers.\n\nOn the military side, the FT reports the US military says an F-16 downed near Iran was hit by friendly fire from another American plane over the Strait of Hormuz, and that the pilot is in good condition. Only the FT supplies this (one outlet, headline only).",
+   "why_happened": "The BBC attributes high fuel costs to the Middle East conflict. The Guardian refers to an 'Iran war' in a UK jobs story. We have no detail on the conflict's current state beyond these references.",
+   "why_matters": "Fuel is a major cost for airlines; if they cannot raise fares enough they cut services or fail. More broadly, energy is an input to food, transport and manufacturing, so it can keep inflation high and complicate central banks' decisions. The Strait of Hormuz is a key oil shipping route (background), so incidents there matter to markets even when the cause is accidental.",
+   "what_next": "Watch Brent, airline fare announcements and any airline insolvencies, and whether UK retailers absorb or pass on food cost rises.",
+   "who_affected": "Airlines and travellers, UK shoppers, energy importers, central banks balancing inflation and growth.",
+   "key_takeaway": "Energy costs are still elevated. This is one reason inflation worries persist, though the evidence does not quantify its contribution.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Energy prices drive inflation and corporate costs globally, though today's evidence is mainly commentary.",
+   "glossary": [
+    {
+     "term": "Brent crude",
+     "meaning": "The international benchmark price for oil, used to price much of the world's crude."
+    },
+    {
+     "term": "Strait of Hormuz",
+     "meaning": "A narrow waterway between Iran and Oman through which a large share of seaborne oil passes."
+    }
+   ],
+   "connections": [
+    "fed-hike-expected",
+    "uk-jobs-housing-slowdown"
+   ],
+   "sources": [
+    {
+     "id": "ed0e89f0b214",
+     "title": "US F-16 downed near Iran was involved in friendly fire incident",
+     "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-06T21:28:58+00:00"
+    },
+    {
+     "id": "770e46168453",
+     "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+     "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-07T00:05:38+00:00"
+    },
+    {
+     "id": "51ca7d0f17de",
+     "title": "How much will food contribute to higher inflation in 2027?",
+     "url": "https://www.ft.com/content/4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T04:30:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk-jobs-housing-slowdown",
+   "category": "global-economy",
+   "headline": "UK hiring cools and house prices barely recover as the economy loses momentum",
+   "label": "reported",
+   "what_happened": "The Recruitment and Employment Confederation (REC) and KPMG said UK hiring activity fell in November and wage growth slowed. Temporary recruitment fell at its steepest rate in over a year, alongside a modest fall in permanent hiring (Guardian). The Guardian links the caution to fears over AI and the Iran war.\n\nLloyds reports UK house prices rose 0.2% in November from October, to an average of \u00a3297,055. This was the first rise since June after four months of falls. Prices are still lower than a year ago, and Lloyds expects the market to stay 'subdued' into 2027.\n\nThe FT adds a commentary on hospitality, saying one small company's results offer a warning for the UK economy, and a separate item on how much food will add to inflation in 2027.",
+   "why_happened": "The sources cite uncertainty over AI and the Iran war for weaker hiring. Higher borrowing costs may also weigh on housing, but this is an interpretation. The evidence does not state it.",
+   "why_matters": "Slower hiring and wage growth reduce households' spending power and ease some inflation pressure, which matters for the Bank of England. But slowing growth alongside high energy costs is awkward for policymakers.",
+   "what_next": "Watch official labour market and inflation data, plus further surveys. The Bank of England's own reaction is not covered in the supplied evidence.",
+   "who_affected": "UK workers and jobseekers, employers, homebuyers and owners, mortgage lenders, hospitality firms.",
+   "key_takeaway": "UK data point to a cooling labour market and a stagnant housing market, with inflation worries still alive.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Noteworthy domestic signals, but from single surveys and a lender index, not official statistics.",
+   "glossary": [
+    {
+     "term": "Temporary recruitment",
+     "meaning": "Placing workers in short-term roles; often falls first when firms grow cautious."
+    }
+   ],
+   "connections": [
+    "energy-airlines-inflation",
+    "fed-hike-expected"
+   ],
+   "sources": [
+    {
+     "id": "370b18c627cb",
+     "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+     "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-07T05:00:16+00:00"
+    },
+    {
+     "id": "abda72928252",
+     "title": "UK house prices rise but market remains subdued, says Lloyds",
+     "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-07T08:10:28+00:00"
+    },
+    {
+     "id": "6d8b3227e3c1",
+     "title": "The small group flashing a big warning for the UK economy",
+     "url": "https://www.ft.com/content/39a01fe0-060e-45ef-8013-9dbcae2070ae?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T12:30:43+00:00"
+    },
+    {
+     "id": "51ca7d0f17de",
+     "title": "How much will food contribute to higher inflation in 2027?",
+     "url": "https://www.ft.com/content/4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T04:30:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "tesla-spacex-talks-end",
+   "category": "companies",
+   "headline": "Tesla and SpaceX abandon talks on a mega-merger",
+   "label": "confirmed",
+   "what_happened": "In a US stock exchange filing on Monday 7 December, Tesla said it and SpaceX had been 'unable to reach agreement' on terms of a combination that Elon Musk had supported (Guardian). The FT says the companies failed to agree on terms including valuation. MarketWatch reported Tesla's stock slid as the talks were called off, without a figure in the item we have.\n\nSeparately, the FT reported that Amazon backed Jeff Bezos's Blue Origin at a 140 billion dollar valuation, as it raised an additional 10 billion dollars to challenge SpaceX's dominance of launches. That is a single-source headline.",
+   "why_happened": "Valuation was a sticking point, per Tesla's filing as reported. Merging a listed carmaker with a company that, as far as the supplied evidence shows, is not publicly traded makes agreeing relative values hard (our interpretation).",
+   "why_matters": "A combination would have created one of the world's biggest companies. Its failure removes a source of uncertainty and speculation around Tesla's shares.",
+   "what_next": "Watch for further company statements and how Tesla shares trade. Whether talks could resume is not stated.",
+   "who_affected": "Tesla and SpaceX shareholders, Musk, rivals including Blue Origin, index funds holding Tesla.",
+   "key_takeaway": "The Musk mega-merger is off, at least for now, because the two sides could not agree on value.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Large companies, but no immediate macroeconomic effect.",
+   "glossary": [
+    {
+     "term": "Valuation",
+     "meaning": "The estimated worth of a company, which determines the exchange ratio in a merger."
+    }
+   ],
+   "connections": [
+    "markets-selloff-nvidia-bitcoin"
+   ],
+   "sources": [
+    {
+     "id": "64d8d6bb796b",
+     "title": "Tesla and SpaceX end talks over blockbuster merger",
+     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T11:59:01+00:00"
+    },
+    {
+     "id": "5bb17fe13923",
+     "title": "Tesla and SpaceX end talks over blockbuster merger",
+     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T12:36:51+00:00"
+    },
+    {
+     "id": "bc4c28c632d9",
+     "title": "Elon Musk\u2019s Tesla and SpaceX end merger talks",
+     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-07T15:55:11+00:00"
+    },
+    {
+     "id": "1129ccbed84d",
+     "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off",
+     "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-07T12:11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "neso-grid-alerts",
+   "category": "global-economy",
+   "headline": "Great Britain's grid operator issues a sixth supply alert in a fortnight",
+   "label": "confirmed",
+   "what_happened": "The National Energy System Operator (Neso) warned of a 'shortfall' in electricity supply margins and asked generators for more capacity. On Monday 7 December the shortfall was 770MW from 7am to noon, the fifth alert in two weeks (Guardian). On Monday night it flagged a 2,632MW shortfall for 7am to noon on Tuesday, and on Tuesday morning it reduced the shortfall (the Guardian's figure is cut off), making it the sixth in a fortnight.\n\nThe Guardian says scrutiny of Neso has increased after its chief executive's abrupt exit.",
+   "why_happened": "The evidence does not explain why margins are tight. It states only that demand at peak times needs more backup generation.",
+   "why_matters": "Repeated alerts show thin spare capacity at peak times. An alert is a request for more supply, not a blackout, and the evidence does not report outages. Power costs feed into business costs and inflation.",
+   "what_next": "Watch for further alerts, a new Neso leadership announcement, and any explanation of the causes.",
+   "who_affected": "UK households and businesses, generators, energy regulators.",
+   "key_takeaway": "Britain's electricity margins are being tested this winter, and the grid operator is under pressure.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Operationally notable with possible cost implications, but no reported outages.",
+   "glossary": [
+    {
+     "term": "Supply margin",
+     "meaning": "The spare generating capacity above expected demand; a thin margin means less buffer against surprises."
+    },
+    {
+     "term": "MW (megawatt)",
+     "meaning": "A unit of power equal to one million watts."
+    }
+   ],
+   "connections": [
+    "energy-airlines-inflation"
+   ],
+   "sources": [
+    {
+     "id": "ab8d5c94735b",
+     "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
+     "url": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-07T10:33:27+00:00"
+    },
+    {
+     "id": "a83220a6d4c2",
+     "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
+     "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-08T07:57:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "china-fiscal-2027",
+   "category": "global-economy",
+   "headline": "China's Politburo signals looser fiscal policy for 2027 to lift weak domestic demand",
+   "label": "reported",
+   "what_happened": "The FT reports the Chinese Communist Party's Politburo has signalled loose fiscal policy for 2027 and called on policymakers to prioritise lagging domestic demand. This is a single-source, headline-level report. We have no figures on the size of any stimulus.",
+   "why_happened": "The summary cites lagging domestic demand as the priority.",
+   "why_matters": "Fiscal policy means government spending and taxes. Looser policy would support China's growth and demand for commodities and imports, while the Fed tightens, which gives a contrast in global policy direction.",
+   "what_next": "Details are normally fleshed out in later official announcements; none are in the supplied evidence.",
+   "who_affected": "Chinese households and firms, commodity exporters, global manufacturers.",
+   "key_takeaway": "Beijing leans toward supporting demand, but the scale is unknown.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Potentially significant direction of travel, but thin evidence.",
+   "glossary": [
+    {
+     "term": "Fiscal policy",
+     "meaning": "Government decisions on spending and taxation, as opposed to central bank interest rate policy."
+    },
+    {
+     "term": "Politburo",
+     "meaning": "The top decision-making body of China's Communist Party."
+    }
+   ],
+   "connections": [
+    "fed-hike-expected"
+   ],
+   "sources": [
+    {
+     "id": "c861063015a2",
+     "title": "China signals loose fiscal policy for 2027",
+     "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T11:12:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk-tokenisation-plan",
+   "category": "financial-markets",
+   "headline": "UK regulators set out a path to tokenised wholesale markets and an end to paper shares",
+   "label": "confirmed",
+   "what_happened": "The FCA and the Bank of England published on 7 December a path to transform UK wholesale markets through tokenisation (Bank of England, primary source; only the title is available). The FT reports regulators will lay out a timeline over the next two to three years for rules supporting digitisation of markets, and that the UK will finally scrap paper shares next year.\n\nWe do not have the detailed contents of the regulators' document.",
+   "why_happened": "The evidence frames it as part of a digital transformation of markets. It gives no further reasoning.",
+   "why_matters": "Tokenisation means representing assets such as shares or bonds as digital tokens on a shared ledger, which may speed settlement and cut costs. Details and risks are not covered in the evidence.",
+   "what_next": "Watch for the timeline and detailed rules.",
+   "who_affected": "Banks, asset managers, market infrastructure operators, companies issuing shares.",
+   "key_takeaway": "UK authorities are formalising a multi-year shift to digital market infrastructure.",
+   "vs_expectations": null,
+   "importance": 3,
+   "importance_reason": "Structural and long-dated, with no immediate market impact.",
+   "glossary": [
+    {
+     "term": "Tokenisation",
+     "meaning": "Recording ownership of an asset as a digital token on a ledger so it can be traded and settled electronically."
+    }
+   ],
+   "connections": [],
+   "sources": [
+    {
+     "id": "e4729aae74d8",
+     "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+     "source": "Bank of England News",
+     "tier": "primary",
+     "published": "2026-12-07T08:30:00+00:00"
+    },
+    {
+     "id": "34603a56088f",
+     "title": "UK will finally scrap paper shares next year in digital transformation",
+     "url": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T05:00:24+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Energy, inflation and tighter money",
+   "story_ids": [
+    "energy-airlines-inflation",
+    "fed-hike-expected",
+    "uk-jobs-housing-slowdown",
+    "markets-selloff-nvidia-bitcoin"
+   ],
+   "mechanism": "High fuel costs, stemming from the Middle East conflict per the BBC, feed into the prices of travel, food and other goods. If inflation stays high, central banks such as the Fed keep rates up. Higher rates raise borrowing costs, lower what investors will pay for risky assets such as tech shares and bitcoin, and slow hiring and housing. The links are plausible and partly supported (the FT says inflation is what the Fed is looking at), but the evidence does not prove each step.",
+   "caveats": "Several items are headline-only. The sell-off has no confirmed single cause, and UK survey data are from non-official sources."
+  },
+  {
+   "title": "Divergent policy: tightening in the US, easing in China",
+   "story_ids": [
+    "fed-hike-expected",
+    "china-fiscal-2027"
+   ],
+   "mechanism": "A tightening Fed tends to support the dollar, which was up 3.05% over a month, while China signals looser fiscal policy to boost demand. Stronger-dollar periods can strain countries with dollar debts, while Chinese stimulus can support commodity demand.",
+   "caveats": "China's plan is unspecified, and the dollar link is our interpretation."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "S&P 500",
+   "what_happened": "Closed 7,297.07 on 4 December, down 1.47% on the day, flat over five days (-0.01%), down 5.09% over a month, and below its 52-week high of 7,818.93.",
+   "significance": "A sharp one-day drop within a month-long decline suggests nervousness rather than a collapse, since it is far above the 52-week low of 6,343.72.",
+   "possible_drivers": [
+    {
+     "driver": "Expectations of a Fed rate rise",
+     "status": "possible"
+    },
+    {
+     "driver": "Concerns about AI and tech valuations",
+     "status": "possible"
+    },
+    {
+     "driver": "Energy costs and the Middle East conflict",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investor confidence is softer, with some pricing in tighter money.",
+   "wider_economy": "Falling equities can reduce household wealth and corporate investment, though the effect here is modest so far.",
+   "watch_next": "Fed decision and Nvidia's filing on Wednesday."
+  },
+  {
+   "market": "Nikkei 225",
+   "what_happened": "Closed 59,944.73 on 4 December, down 2.7% on the day, up 2.1% over five days, down 3.61% over a month.",
+   "significance": "A larger one-day fall than the S&P suggests a sensitivity to global risk sentiment.",
+   "possible_drivers": [
+    {
+     "driver": "Global risk aversion",
+     "status": "possible"
+    },
+    {
+     "driver": "A Japanese IPO was cancelled after a cyber attack (FT), but no link to the index is stated",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Volatile but still well above its 52-week low of 48,625.88.",
+   "wider_economy": "Japan's exporters and the yen are often tied to global risk moves (background).",
+   "watch_next": "Whether Asian trading reacts to the new US extended hours."
+  },
+  {
+   "market": "Gold (USD/oz)",
+   "what_happened": "3,754.10 on 4 December, down 0.45% on the day, up 3.15% over five days, down 7.83% over a month, far below the 52-week high of 5,318.40.",
+   "significance": "A month-long fall despite geopolitical tension suggests rate expectations and the dollar matter more than safe-haven demand.",
+   "possible_drivers": [
+    {
+     "driver": "Higher expected interest rates raising the cost of holding non-yielding gold",
+     "status": "possible"
+    },
+    {
+     "driver": "A stronger dollar",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are not currently piling into safe havens.",
+   "wider_economy": "Limited direct effect, but it is an indicator of real-rate expectations.",
+   "watch_next": "Reaction to the Fed's guidance."
+  },
+  {
+   "market": "Brent crude",
+   "what_happened": "91.63 dollars on 4 December, down 1.41% on the day, 3.99% over five days, 3.16% over a month, below the 52-week high of 118.35.",
+   "significance": "Still elevated, consistent with reports of high fuel costs for airlines.",
+   "possible_drivers": [
+    {
+     "driver": "Middle East conflict supply risk",
+     "status": "possible"
+    },
+    {
+     "driver": "Demand worries from weaker markets",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Energy markets are not pricing a resolution or a collapse.",
+   "wider_economy": "Oil feeds into fares, food and inflation.",
+   "watch_next": "Any Hormuz-related news."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "104.649 on 7 December, down 0.24% on the day, up 0.25% over five days and 3.05% over a month, near the 52-week high of 105.04.",
+   "significance": "A month-long climb to near a yearly high matches expectations of Fed tightening.",
+   "possible_drivers": [
+    {
+     "driver": "Higher US rate expectations",
+     "status": "possible"
+    },
+    {
+     "driver": "Safe-haven demand during risk-off periods",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors favour dollar assets amid uncertainty.",
+   "wider_economy": "A strong dollar tightens financial conditions abroad and lowers US import prices.",
+   "watch_next": "Post-Fed move."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "47,543.46 on 7 December, up 2.44% on the day but down 19.24% over five days and 26.69% over a month, after a two-year low over the weekend (MarketWatch) and close to its 52-week low of 43,018.34.",
+   "significance": "Crypto is behaving as a high-risk asset sensitive to liquidity and rate expectations.",
+   "possible_drivers": [
+    {
+     "driver": "Tighter monetary policy expectations",
+     "status": "possible"
+    },
+    {
+     "driver": "Forced selling and leverage unwinds",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Risk appetite is weak among speculative investors.",
+   "wider_economy": "Limited direct macro effect, but a sentiment gauge.",
+   "watch_next": "Whether it holds above the weekend low."
+  }
+ ],
+ "market_relationships": "Interpretation only: the data fit a story of tightening financial conditions. A stronger dollar (up 3.05% in a month, near a 52-week high), falling gold (down 7.83% in a month) and weaker equities and bitcoin are consistent with investors expecting higher US rates, since higher rates make non-yielding assets such as gold and bitcoin less attractive and reduce what investors pay for future profits. Oil at 91.63 dollars adds to inflation pressure, which is the very thing the Fed is expected to respond to. The relationship is not mechanical: gold has risen 3.15% in five days even as it fell over the month, so short-term moves can reverse. Note the dates differ: equities, gold and oil are for 4 December, the dollar and bitcoin for 7 December.",
+ "reports": [
+  {
+   "title": "REC/KPMG UK Report on Jobs (November)",
+   "examines": "Hiring activity and pay in the UK labour market.",
+   "producer": "Recruitment and Employment Confederation with KPMG",
+   "credibility": "A well-known industry survey of recruiters, but a survey rather than official statistics. We have only the Guardian summary.",
+   "key_findings": "Hiring activity fell in November, temporary recruitment fell at its steepest rate in over a year, permanent hiring dipped modestly and wage growth slowed.",
+   "statistics_mean": "These are survey balances (direction and pace of change), not job counts. No figures are in the evidence.",
+   "implications": "A cooling jobs market eases pay pressure but raises risks to growth.",
+   "limitations": "Survey-based, with no numbers supplied. Cites AI and Iran-war fears, which are respondents' views.",
+   "monitor": "Official UK employment and wage data, and further REC releases.",
+   "sources": [
+    {
+     "id": "370b18c627cb",
+     "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+     "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-07T05:00:16+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Lloyds house price index (November)",
+   "examines": "Monthly change in UK house prices.",
+   "producer": "Lloyds (lender)",
+   "credibility": "Based on the lender's own mortgage data (background), so it covers only part of the market. Seen via the Guardian only.",
+   "key_findings": "Prices rose 0.2% month on month, the first rise since June after four monthly falls; the average price is \u00a3297,055, below a year earlier; the market is expected to be subdued into 2027.",
+   "statistics_mean": "A 0.2% gain is small and could be noise; the annual comparison is still negative.",
+   "implications": "The housing market is stabilising at best.",
+   "limitations": "One lender's data; the annual fall is not quantified in the evidence.",
+   "monitor": "Other lenders' indices and official figures.",
+   "sources": [
+    {
+     "id": "abda72928252",
+     "title": "UK house prices rise but market remains subdued, says Lloyds",
+     "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-07T08:10:28+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "The Fed's 1994 tightening cycle",
+   "story_ids": [
+    "fed-hike-expected",
+    "markets-selloff-nvidia-bitcoin"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In 1994 the Federal Reserve began raising rates and roughly doubled its policy rate over about a year. Bond markets sold off sharply and global investors were caught off guard.",
+   "conditions_then": "The economy was growing solidly and the Fed wanted to head off inflation before it rose; markets had not expected such a rapid pace of tightening.",
+   "similarities": "Rate rises in the face of market volatility, and concerns about how markets react to tightening.",
+   "differences": "Today's inflation is tied to energy costs, and the evidence gives a smaller, expected 25-basis-point-style step only implicitly. Market structure, such as crypto and 23-hour trading, is very different.",
+   "lessons": "Markets can react strongly when the pace or path of rate rises surprises, which is why Fed guidance matters.",
+   "not_a_prediction": "History is not a prediction; the 1994 episode does not tell us what will happen now.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-09",
+   "time_uk": null,
+   "region": "US",
+   "event": "Federal Reserve interest rate decision",
+   "why_matters": "Expected rise in the policy rate to 4.0\u20134.25% per the FT preview; guidance on 2027 will move the dollar, bonds and shares.",
+   "previous": null,
+   "forecast": "Rise to 4.0\u20134.25%",
+   "actual": null,
+   "important": true,
+   "sources": [
+    {
+     "id": "3a180e4c5db3",
+     "title": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December",
+     "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T11:30:04+00:00"
+    },
+    {
+     "id": "c5ed95523af0",
+     "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+     "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-07T12:31:00+00:00"
+    },
+    {
+     "id": "43d53dd3f7bf",
+     "title": "Economists expect back-to-back rate rises from Fed, FT poll shows",
+     "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T05:00:25+00:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "time_uk": null,
+   "region": "US",
+   "event": "Nvidia's delayed quarterly filing deadline",
+   "why_matters": "The company missed a previous deadline and shares fell about 5% pre-market on Monday; the next falls on Fed day.",
+   "previous": null,
+   "forecast": null,
+   "actual": null,
+   "important": false,
+   "sources": [
+    {
+     "id": "c5ed95523af0",
+     "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+     "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-07T12:31:00+00:00"
+    },
+    {
+     "id": "467eba80d095",
+     "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report",
+     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-07T12:39:36+00:00"
+    }
+   ]
+  }
+ ],
+ "concept": {
+  "name": "The neutral rate of interest (r-star)",
+  "level": "advanced",
+  "meaning": "The neutral rate, often written r* ('r-star'), is the real (inflation-adjusted) interest rate at which monetary policy neither stimulates nor restrains the economy when it is at full employment with stable inflation.",
+  "how_it_works": "Central banks cannot observe r* directly. They estimate it with models using trend growth, demographics, productivity and global saving. If the policy rate sits above r*, policy is restrictive and slows demand; below it, policy is stimulative. Because r* is uncertain, officials judge it by how the economy responds. If inflation stays high despite rates that appear restrictive, that suggests r* may be higher than thought. The estimate matters for how far a tightening cycle must go.",
+  "why_matters": "If r* has risen, as the FT's piece on 'the bond yield that rules the world' suggests about the cost of money more generally, then rates that once seemed tight may now be only mildly restrictive. That affects mortgages, government debt costs and asset valuations.",
+  "example": "Suppose r* is 1% and expected inflation is 2.5%, making the neutral nominal rate about 3.5%. A policy rate of 4.25% would then be somewhat restrictive. If r* is actually 2%, the neutral nominal rate would be 4.5% and the same policy rate would be mildly stimulative. The numbers are illustrative only.",
+  "relates_to_today": "The Fed is expected to raise rates to 4.0\u20134.25% while inflation stays high. Whether that is tight enough depends partly on where r* sits, which is the debate behind the FT's commentary on rising costs of money."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-08",
+ "generated": "2026-12-08T08:32:59.353850+00:00",
+ "evidence_items": 159,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
