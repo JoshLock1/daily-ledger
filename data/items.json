@@ -45,17 +45,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-   "summary": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value.",
-   "url": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-24T10:53:37+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-   "id": "9c30b79cef44",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "World Cup drove profits surge, says Marston's",
    "summary": "The company says an \"excellent World Cup\" helped drive strong trading as annual profits rose by 18%.",
    "url": "https://www.bbc.co.uk/news/articles/cm7523pyk75lo?at_medium=RSS&at_campaign=rss",
@@ -174,17 +163,6 @@
    "published": "2026-11-24T18:34:43+00:00",
    "canon": "https://cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
    "id": "a94fd2384b2f",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Why France is at risk of recession \u2014 and what could keep it out of one",
-   "summary": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity.",
-   "url": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-24T11:15:30+00:00",
-   "canon": "https://cnbc.com/2026/11/24/france-recession-risk-pmi.html",
-   "id": "8aad6a2decd0",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -606,17 +584,6 @@
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
-   "title": "COP31\u2019s fossil fuels fight and the limits of carbon capture",
-   "summary": "Also in today\u2019s newsletter, China\u2019s dream of hydrogen-powered transport falters",
-   "url": "https://www.ft.com/content/76791e9d-c24a-4a81-89a5-70bd757aa583?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-24T12:00:05+00:00",
-   "canon": "https://ft.com/content/76791e9d-c24a-4a81-89a5-70bd757aa583?syn-25a6b1a6=1",
-   "id": "f373696655b9",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
    "title": "Are America\u2019s supply chains really more vulnerable than China\u2019s?",
    "summary": "Mapping the vulnerabilities in global commerce",
    "url": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
@@ -658,17 +625,6 @@
    "published": "2026-11-24T16:00:00+00:00",
    "canon": "https://bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
    "id": "de6441193802",
-   "first_seen": "2026-11-24T23:08:50.924008+00:00"
-  },
-  {
-   "title": "Boris Vuj\u010di\u0107: Resilience in an age of shocks: lessons from central and eastern Europe",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-24T11:00:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-   "id": "e761572b8212",
    "first_seen": "2026-11-24T23:08:50.924008+00:00"
   },
   {
@@ -17159,7 +17115,139 @@
    "canon": "https://ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
    "id": "03fc09e79b0f",
    "first_seen": "2026-12-08T10:15:01.933715+00:00"
+  },
+  {
+   "title": "'Knock louder!' - Parcel delivery firms face stricter rules",
+   "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-08T11:34:47+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "id": "f7d99901af1b",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "India to release bulk whisky held in trade tariff row",
+   "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-08T11:13:22+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "id": "efc26470e882",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "My brother stole $550,000 from my mother when she was dying in her hospital bed. Don\u2019t let this happen to you.",
+   "summary": "\u201cHe said she was signing a HIPAA release so he could talk to her cardiologist.\u201d",
+   "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T11:45:00+00:00",
+   "canon": "https://marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "id": "10f232867b55",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "The U.S. government has aggressively sought rare earths for AI and defense. It\u2019s reportedly now seeking copper.",
+   "summary": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.",
+   "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T11:06:00+00:00",
+   "canon": "https://marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+   "id": "dfb3ed7973e5",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "The world\u2019s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+   "summary": "While JPMorgan remains \u2018constructive\u2019 on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+   "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-08T10:18:00+00:00",
+   "canon": "https://marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+   "id": "a04276afab4c",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "Airline fuel bills to hit record $440bn in 2027",
+   "summary": "Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis",
+   "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T11:23:59+00:00",
+   "canon": "https://ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+   "id": "2e94f63d349c",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "Letter bombs fuel fears over dissident Irish republicans",
+   "summary": "New IRA suspected of being behind packages sent to British army base and Northern Irish police officer\u2019s home",
+   "url": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T10:52:01+00:00",
+   "canon": "https://ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
+   "id": "52cae724a415",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "Audi clashes with workers over plan to cut 12,500 jobs",
+   "summary": "Workers fight proposed factory closures in Germany but have backed a plan for the VW subsidiary to open a new US plant",
+   "url": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T10:34:52+00:00",
+   "canon": "https://ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
+   "id": "d0ed6f7d49bd",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "Alphaville LLC releases its 2027 Outlook",
+   "summary": "Years for no fears",
+   "url": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T10:24:24+00:00",
+   "canon": "https://ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
+   "id": "a534ccf0212d",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "Pay growth supports Bank of Japan\u2019s quarterly tightening schedule",
+   "summary": "Real wage growth has been positive every month of this year",
+   "url": "https://www.ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T10:19:21+00:00",
+   "canon": "https://ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
+   "id": "d31f896e9b7c",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "EU countries set to scrap new carbon charges on flights",
+   "summary": "Plan to force flights departing the EU to pay for carbon emissions was opposed by airlines and many member states",
+   "url": "https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T10:07:06+00:00",
+   "canon": "https://ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1",
+   "id": "8ec2459f2c29",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
+  },
+  {
+   "title": "Bank of Korea chief defends rising rates in face of AI boom",
+   "summary": "Korea has increased borrowing costs three times since July as it seeks to spread chip windfall through economy",
+   "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-08T10:05:45+00:00",
+   "canon": "https://ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
+   "id": "63420599a59e",
+   "first_seen": "2026-12-08T12:07:05.376138+00:00"
   }
  ],
- "updated": "2026-12-08T10:15:01.933715+00:00"
+ "updated": "2026-12-08T12:07:05.376138+00:00"
 }
