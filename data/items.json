@@ -1,105 +1,6 @@
 {
  "items": [
   {
-   "title": "What we know about Trump's Thanksgiving tariffs",
-   "summary": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs.",
-   "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-25T19:38:05+00:00",
-   "canon": "https://bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
-   "id": "f765aba33b7a",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "UK food inflation could hit 5% next year, Bank of England says",
-   "summary": "Sharp rise expected as cost pressures mount, with experts factoring in energy price cap hike and potential impact of El Ni\u00f1o Food price inflation in the UK could hit 5% next year, the Bank of England has said, despite rising less sharply than feared since the onset of the Iran war. The deputy governor Clare Lombardelli told MPs on the cross-party Treasury select committee: \u201cFood price inflation is coming in under what we expected [it] to be, and in fact under what the industry expected it to be.\u201d Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-25T19:25:57+00:00",
-   "canon": "https://theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-   "id": "1d3ab0fbee22",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "Ministers can\u2019t control gas prices, but they can attack other energy costs more ruthlessly",
-   "summary": "Louise Haigh talked the right talk at the CBI this week, but greater ambition and tighter timelines are needed Shocked by average annual energy bills at \u00a32,166 for the first three months of next year? Here\u2019s worse news. It is currently possible, and perhaps even likely, that the regulator, Ofgem, will set the price cap at \u00a32,000-plus in every quarter of 2027. Predictions for bills are less certain the further out one looks, it should be said. Gas prices, the overwhelming culprit in the \u00a3443 hike in the cap announced on Wednesday, can always fall \u2013 and might do so if calm returns to the strait ",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/25/energy-bills-gas-prices-electricity-costs",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-25T19:21:16+00:00",
-   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/nov/25/energy-bills-gas-prices-electricity-costs",
-   "id": "3c485c78cdb3",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "Nvidia is heading for its first \u2018death cross\u2019 since March 2025 as stock continues to struggle",
-   "summary": "This tape has not been kind to Nvidia.",
-   "url": "https://www.marketwatch.com/story/nvidia-is-heading-for-its-first-death-cross-since-march-2025-as-stock-continues-to-struggle-a611b99c?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-25T19:43:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidia-is-heading-for-its-first-death-cross-since-march-2025-as-stock-continues-to-struggle-a611b99c?mod=mw_rss_topstories",
-   "id": "31f2b11ead96",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "The Fed says inflation hasn\u2019t gotten any better ahead of its key December vote to raise rates",
-   "summary": "Just ahead of pivotal December vote to raise U.S. interest rates, the Federal Reserve on Wednesday said stubborn inflation remains a thorn in the side of an expanding economy.",
-   "url": "https://www.marketwatch.com/story/the-fed-says-inflation-hasnt-gotten-any-better-ahead-of-its-key-december-vote-to-raise-rates-65024d33?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-25T19:39:00+00:00",
-   "canon": "https://marketwatch.com/story/the-fed-says-inflation-hasnt-gotten-any-better-ahead-of-its-key-december-vote-to-raise-rates-65024d33?mod=mw_rss_topstories",
-   "id": "e5037acdf907",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "New-home sales just hit a 2026 high as builders dangle low mortgages and Black Friday deals",
-   "summary": "Sales of newly built homes surged to the highest level of the year in October, as home builders offered aggressive discounts to buyers.",
-   "url": "https://www.marketwatch.com/story/new-home-sales-just-hit-a-2026-high-as-builders-dangle-low-mortgages-and-black-friday-deals-291a3b62?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-25T19:20:00+00:00",
-   "canon": "https://marketwatch.com/story/new-home-sales-just-hit-a-2026-high-as-builders-dangle-low-mortgages-and-black-friday-deals-291a3b62?mod=mw_rss_topstories",
-   "id": "1fdf4e0ae25b",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "Why macro investor Raoul Pal says the dollar is the signal to watch for stocks and crypto",
-   "summary": "Real Vision CEO Raoul Pal explains how liquidity moves stocks and crypto, why he does not expect a recession in 2027 and how emotion cost him in 2009",
-   "url": "https://www.marketwatch.com/story/why-macro-investor-raoul-pal-says-the-dollar-is-the-signal-to-watch-for-stocks-and-crypto-d36f3c49?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-25T19:16:00+00:00",
-   "canon": "https://marketwatch.com/story/why-macro-investor-raoul-pal-says-the-dollar-is-the-signal-to-watch-for-stocks-and-crypto-d36f3c49?mod=mw_rss_topstories",
-   "id": "7bb2446a66d4",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-11-25T20:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "id": "a3e03f410608",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-11-25T20:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "id": "c1ddcc13fe2b",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
    "title": "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
    "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
    "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
@@ -207,28 +108,6 @@
    "published": "2026-11-26T06:10:56+00:00",
    "canon": "https://theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
    "id": "34bec5f7a7dc",
-   "first_seen": "2026-11-26T07:02:45.707756+00:00"
-  },
-  {
-   "title": "Treasury raises cost concerns over Milburn plan on youth unemployment",
-   "summary": "Chancellor wants system laid out in Alan Milburn\u2019s review to break even at an earlier date, sources say The Treasury has raised concerns about the level of spending on support proposed in Alan Milburn\u2019s review into youth unemployment, amid pressure for the welfare bill to start reducing more quickly. Whitehall sources have told the Guardian that the chancellor, John Healey, is not happy with the level of spending required under the proposals and wants the system to break even at an earlier date. Continue reading...",
-   "url": "https://www.theguardian.com/society/2026/nov/25/treasury-spending-concerns-proposed-support-youth-unemployment-milburn-review",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-25T19:15:00+00:00",
-   "canon": "https://theguardian.com/society/2026/nov/25/treasury-spending-concerns-proposed-support-youth-unemployment-milburn-review",
-   "id": "7a8522895b72",
-   "first_seen": "2026-11-26T07:02:45.707756+00:00"
-  },
-  {
-   "title": "Vance says Jensen Huang doesn\u2019t need pardon after Trump says \u2018it\u2019s an option\u2019",
-   "summary": "Vice-president says he supports reinstatement of Nvidia CEO after \u2018assurances\u2019 from top US officials was \u2018under no investigation\u2019 JD Vance said on Wednesday that Jensen Huang , the recently reinstalled Nvidia CEO , was never under criminal investigation and therefore did not need a pardon after Donald Trump said he would be open to offering one to the tech executive. The vice-president told reporters he supported Huang being reinstated as Nvidia CEO after receiving \u201cassurances\u201d from the attorney general and other top US officials that Huang was \u201cunder no investigation\u201d. Continue reading...",
-   "url": "https://www.theguardian.com/us-news/2026/nov/25/trump-open-to-pardoning-jensen-huang-nvidia",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-25T19:36:22+00:00",
-   "canon": "https://theguardian.com/us-news/2026/nov/25/trump-open-to-pardoning-jensen-huang-nvidia",
-   "id": "b7407aa0e5d0",
    "first_seen": "2026-11-26T07:02:45.707756+00:00"
   },
   {
@@ -17324,7 +17203,73 @@
    "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "id": "6602629b2772",
    "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+   "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+   "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-09T17:45:48+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+   "id": "89a3d404ba5a",
+   "first_seen": "2026-12-09T20:28:35.622601+00:00"
+  },
+  {
+   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-09T19:12:42+00:00",
+   "canon": "https://bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "id": "3cb11fe89229",
+   "first_seen": "2026-12-09T20:28:35.622601+00:00"
+  },
+  {
+   "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank\u2019s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-09T19:38:16+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "id": "c18e6b37d3d9",
+   "first_seen": "2026-12-09T20:28:35.622601+00:00"
+  },
+  {
+   "title": "Here is what changed in the new Fed statement",
+   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+   "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-09T19:17:00+00:00",
+   "canon": "https://cnbc.com/2026/12/09/fed-decision-redline.html",
+   "id": "d9e94fd2b904",
+   "first_seen": "2026-12-09T20:28:35.622601+00:00"
+  },
+  {
+   "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
+   "summary": "Further tightening ahead as Fed releases hawkish projections for next year",
+   "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T19:22:39+00:00",
+   "canon": "https://ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+   "id": "407f55d5ec8a",
+   "first_seen": "2026-12-09T20:28:35.622601+00:00"
+  },
+  {
+   "title": "Supreme Court questions Trump\u2019s 24-hour deportations to third countries",
+   "summary": "Justices heard the first of three major cases on the president\u2019s aggressive immigration policies",
+   "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T19:04:10+00:00",
+   "canon": "https://ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+   "id": "329d4a527b68",
+   "first_seen": "2026-12-09T20:28:35.622601+00:00"
   }
  ],
- "updated": "2026-12-09T19:04:10.617704+00:00"
+ "updated": "2026-12-09T20:28:35.622601+00:00"
 }
