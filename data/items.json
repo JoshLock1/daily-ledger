@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "title": "Martin Lewis' tips on staying warm this winter",
-   "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-   "url": "https://www.bbc.co.uk/news/videos/cjr4gw12k2lwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-25T17:59:14+00:00",
-   "canon": "https://bbc.co.uk/news/videos/cjr4gw12k2lwo?at_medium=RSS&at_campaign=rss",
-   "id": "e428001b0e9e",
-   "first_seen": "2026-11-25T18:59:59.762022+00:00"
-  },
-  {
-   "title": "Grocery stores have \u2018staggering deals\u2019 for Thanksgiving \u2014 but don\u2019t get used to these lower prices",
-   "summary": "Walmart, Target and Amazon are some of the retailers offering meal-basket deals this year.",
-   "url": "https://www.marketwatch.com/story/grocery-stores-have-staggering-deals-for-thanksgiving-but-dont-get-used-to-these-lower-prices-just-yet-7adfc7f5?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-25T18:52:00+00:00",
-   "canon": "https://marketwatch.com/story/grocery-stores-have-staggering-deals-for-thanksgiving-but-dont-get-used-to-these-lower-prices-just-yet-7adfc7f5?mod=mw_rss_topstories",
-   "id": "264554655023",
-   "first_seen": "2026-11-25T18:59:59.762022+00:00"
-  },
-  {
-   "title": "Why this stock-market selloff is probably going to get worse before it gets better",
-   "summary": "Monday\u2019s rally helped to paper over deeper issues that must be resolved before a durable bottom can arrive.",
-   "url": "https://www.marketwatch.com/story/why-this-stock-market-selloff-is-probably-going-to-get-worse-before-it-gets-better-fce63a89?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-25T17:39:00+00:00",
-   "canon": "https://marketwatch.com/story/why-this-stock-market-selloff-is-probably-going-to-get-worse-before-it-gets-better-fce63a89?mod=mw_rss_topstories",
-   "id": "5454d108946f",
-   "first_seen": "2026-11-25T18:59:59.762022+00:00"
-  },
-  {
-   "title": "The fund manager\u2019s dilemma over AI",
-   "summary": "Assessing concentration risks may be more complicated than it seems",
-   "url": "https://www.ft.com/content/c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-25T18:05:53+00:00",
-   "canon": "https://ft.com/content/c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a?syn-25a6b1a6=1",
-   "id": "92583ed52c46",
-   "first_seen": "2026-11-25T18:59:59.762022+00:00"
-  },
-  {
-   "title": "UK inflation may peak at lower rate than BoE forecast, says governor",
-   "summary": "But Andrew Bailey refuses to rule out another interest rate increase next month",
-   "url": "https://www.ft.com/content/402e640b-8933-4b3c-bb4c-ce12a7994ac6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-25T17:55:48+00:00",
-   "canon": "https://ft.com/content/402e640b-8933-4b3c-bb4c-ce12a7994ac6?syn-25a6b1a6=1",
-   "id": "f4f697fa319c",
-   "first_seen": "2026-11-25T18:59:59.762022+00:00"
-  },
-  {
    "title": "What we know about Trump's Thanksgiving tariffs",
    "summary": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs.",
    "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
@@ -86,17 +31,6 @@
    "published": "2026-11-25T19:21:16+00:00",
    "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/nov/25/energy-bills-gas-prices-electricity-costs",
    "id": "3c485c78cdb3",
-   "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "The Guardian view on rising energy prices: only bold action can win public confidence | Editorial",
-   "summary": "Andy Burnham needs a radical vision of economic change to move on from policies aimed at giving voters \u2018breathing space\u2019 Ask Andy Burnham a question and it won\u2019t be long before he mentions the cost of living. Responding to the results of midterm elections in the US earlier this month, he said that the Democratic party\u2019s triumph meant that there was \u201can opportunity now to unite around the issue that is affecting us all, and that\u2019s the cost of living\u201d. This wasn\u2019t a non sequitur. The Republicans lost control of Congress in large part because Donald Trump failed to address concerns about the cost",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/25/the-guardian-view-on-rising-energy-prices-only-bold-action-can-win-public-confidence",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-25T18:33:21+00:00",
-   "canon": "https://theguardian.com/commentisfree/2026/nov/25/the-guardian-view-on-rising-energy-prices-only-bold-action-can-win-public-confidence",
-   "id": "d78933825ef5",
    "first_seen": "2026-11-25T21:02:49.872755+00:00"
   },
   {
@@ -164,17 +98,6 @@
    "canon": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "id": "c1ddcc13fe2b",
    "first_seen": "2026-11-25T21:02:49.872755+00:00"
-  },
-  {
-   "title": "Ben Jennings on Andy Burnham\u2019s help with winter fuel bills \u2013 cartoon",
-   "summary": "Continue reading...",
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/nov/25/ben-jennings-burnham-help-with-winter-fuel-bills-cartoon",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-25T17:41:10+00:00",
-   "canon": "https://theguardian.com/commentisfree/picture/2026/nov/25/ben-jennings-burnham-help-with-winter-fuel-bills-cartoon",
-   "id": "3c6f1fb75e92",
-   "first_seen": "2026-11-25T23:01:38.911952+00:00"
   },
   {
    "title": "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
@@ -295,17 +218,6 @@
    "published": "2026-11-25T19:15:00+00:00",
    "canon": "https://theguardian.com/society/2026/nov/25/treasury-spending-concerns-proposed-support-youth-unemployment-milburn-review",
    "id": "7a8522895b72",
-   "first_seen": "2026-11-26T07:02:45.707756+00:00"
-  },
-  {
-   "title": "Trump administration approves Elon Musk\u2019s plan for datacenters in space",
-   "summary": "The FCC approved 1m Starmind satellites, with the deployment of 100,000 no later than November 2035 US federal regulators approved a constellation of datacenters to process data in space on Wednesday, saying that they would \u201csupport America\u2019s booming super intelligence economy\u201d. The Federal Communications Commission (FCC) said in a statement that regulators had approved 1m Starmind orbital satellites, or compute modules, built by Elon Musk\u2019s SpaceX. It is the first such authorization in US history. Continue reading...",
-   "url": "https://www.theguardian.com/us-news/2026/nov/25/spacex-datacenter-satellites-approval",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-25T18:21:47+00:00",
-   "canon": "https://theguardian.com/us-news/2026/nov/25/spacex-datacenter-satellites-approval",
-   "id": "da743748259c",
    "first_seen": "2026-11-26T07:02:45.707756+00:00"
   },
   {
@@ -17214,7 +17126,205 @@
    "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "id": "20a65c758d69",
    "first_seen": "2026-12-09T17:34:20.655110+00:00"
+  },
+  {
+   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+   "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-09T17:57:17+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+   "id": "17775c31015a",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Hackers access Hargreaves Lansdown client data after cyber-attack",
+   "summary": "Balance information and NI numbers of customers visible during security breach for online investment platform The investment company Hargreaves Lansdown has been hit by a cyber-attack in which hackers accessed balance information and national insurance numbers of potentially millions of customers. The online investment platform started contacting customers on Wednesday, informing them that it had suffered a security breach and that an \u201cunauthorised third party\u201d had accessed some client data. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-09T17:48:31+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+   "id": "e0fbc182bfe2",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
+   "summary": "Takeover terms from US private equity duo are hardly knockout for a company with a bullish trading update \u2013 and outlook Melrose Industries, the FTSE 100 owner of the famous GKN Aerospace business, was founded on a private equity-style \u201cbuy, improve, sell\u201d philosophy, so perhaps one can\u2019t be surprised if today\u2019s directors remember the third part of the mantra. But here\u2019s the problem: the \u201csell\u201d part is only meant to happen if the offer price is splendid. The takeover terms Melrose\u2019s board is \u201cminded to recommend\u201d from a couple of real private equity funds surely don\u2019t fit a knockout description",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-09T18:53:54+00:00",
+   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
+   "id": "5a386ff60b99",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "John Healey promises to put \u2018cheap energy first\u2019 in 10-year plan",
+   "summary": "Chancellor declines to commit to further help for households with soaring bills, as he visits India on trade trip John Healey has declared the government will put \u201ccheap energy first\u201d with measures to reduce prices in its forthcoming 10-year plan, but would not commit to any further help on soaring bills this winter. The chancellor spoke about the pressure facing UK households on a trade visit to India , where he said his priority was delivering his pledge to give millions a \u00a3100 rebate this winter. Continue reading...",
+   "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-09T18:00:04+00:00",
+   "canon": "https://theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+   "id": "0833c909d7bb",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
+   "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn\u2019t absorbed.",
+   "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-09T18:46:00+00:00",
+   "canon": "https://marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+   "id": "849aa09924f1",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+   "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them \u2014 usually for good reason.",
+   "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-09T18:30:00+00:00",
+   "canon": "https://marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+   "id": "494ae8944324",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+   "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
+   "url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-09T18:21:00+00:00",
+   "canon": "https://marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+   "id": "f84a923b7e20",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "The AI buildout is proving lucrative for SpaceX \u2014 and it shows no signs of slowing down",
+   "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn\u2019t appear to be cooling, according to a key executive.",
+   "url": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-09T17:59:00+00:00",
+   "canon": "https://marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+   "id": "38daf61917a5",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+   "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-09T17:47:00+00:00",
+   "canon": "https://marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "id": "ce443431da1d",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "An alarming watershed in Germany",
+   "summary": "The AfD\u2019s ascent to power in Saxony-Anhalt is a test for postwar democracy",
+   "url": "https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T18:22:37+00:00",
+   "canon": "https://ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
+   "id": "87a1fe58ac7c",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Weil\u2019s London staff angered over pay deal U-turn",
+   "summary": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
+   "url": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T18:15:24+00:00",
+   "canon": "https://ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+   "id": "98536e8bb236",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Reducing UK energy costs to EU levels may take 10 years, Healey says",
+   "summary": "Chancellor says he cannot \u2018remove entirely\u2019 the pressures facing households",
+   "url": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T18:00:00+00:00",
+   "canon": "https://ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
+   "id": "de401de2e229",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Fed raises rates for second time in 2026 in bid to tame inflation",
+   "summary": "Decision defies Donald Trump\u2019s calls for central bank to slash borrowing costs",
+   "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T17:59:42+00:00",
+   "canon": "https://ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+   "id": "3bd696a9c368",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "How Merz should counter the AfD",
+   "summary": "The best response to the far-right\u2019s win in Saxony-Anhalt is for the CDU and SPD to demonstrate that government can deliver",
+   "url": "https://www.ft.com/content/9ec406aa-e878-4deb-ac8e-3daea52b4266",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T17:54:54+00:00",
+   "canon": "https://ft.com/content/9ec406aa-e878-4deb-ac8e-3daea52b4266",
+   "id": "81038b400cf2",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+   "summary": "Marc Rowan highlights risks of Silicon Valley\u2019s dependence on the chipmaker for capital as well as computing power",
+   "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T17:39:41+00:00",
+   "canon": "https://ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+   "id": "240b944ee90e",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Anduril to build helicopter drones for British Army",
+   "summary": "Selection of US start-up could attract scrutiny at a time when the UK has promised to prioritise domestic defence suppliers",
+   "url": "https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-09T17:35:44+00:00",
+   "canon": "https://ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6?syn-25a6b1a6=1",
+   "id": "d8e95c33ff48",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Federal Reserve Press Releases",
+   "tier": "primary",
+   "published": "2026-12-09T19:00:00+00:00",
+   "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "id": "57dfa2d13846",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
+  },
+  {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "source": "Federal Reserve Press Releases",
+   "tier": "primary",
+   "published": "2026-12-09T19:00:00+00:00",
+   "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "id": "6602629b2772",
+   "first_seen": "2026-12-09T19:04:10.617704+00:00"
   }
  ],
- "updated": "2026-12-09T17:34:20.655110+00:00"
+ "updated": "2026-12-09T19:04:10.617704+00:00"
 }
