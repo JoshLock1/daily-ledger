@@ -1,0 +1,717 @@
+{
+ "headline": "The Federal Reserve's December decision, which was expected to be a rate rise, dominates a day of AI-trade jitters, rising cyber-security worries and a high oil price, though the supplied evidence does not include the decision itself.",
+ "stories": [
+  {
+   "id": "fed-december-decision",
+   "category": "central-banks",
+   "headline": "Fed publishes its December decision and projections; a quarter-point rise was expected, amid open White House pressure",
+   "label": "reported",
+   "what_happened": "The Federal Reserve released its policy statement and its Summary of Economic Projections (the committee members' forecasts for growth, unemployment, inflation and interest rates) after the 8-9 December meeting of its rate-setting body, the Federal Open Market Committee (FOMC). Both releases are confirmed by primary sources. The text supplied to us contains only the titles, so we cannot tell you what was decided or what the projections say.\n\nBefore the decision, CNBC reported that the Fed was expected to raise rates by 25 basis points (a quarter of a percentage point) to a range of 4%-4.25% as it tries to bring down above-target inflation. That is a single outlet's account of market expectations, not a confirmed outcome. Check the statement itself to see whether the expectation was met.\n\nThe political backdrop is also reported rather than confirmed. CNBC says President Trump demanded the lowest rates 'of any Country' ahead of the verdict. MarketWatch reports, citing other reporting, that he emailed Fed board members directly with his views on policy, though 'there's still one line he hasn't crossed'. The summary does not say what that line is. Separately, MarketWatch said stocks rose on Tuesday but that 'under the hood' the bounce looked tentative. The Financial Times reported that investors are betting on higher interest rates into 2029 across major economies, even though economists predict inflation will ease.",
+   "why_happened": "The reported reason for a rise is that inflation remains above the Fed's target (CNBC). The evidence does not say what is driving inflation. Higher oil prices are one candidate, but that link is our inference and is not confirmed. The President's public and private pressure for lower rates runs against that, and the Fed is formally independent of the White House.",
+   "why_matters": "US policy rates set the price of money globally. They feed into mortgage rates, corporate borrowing costs, the dollar and the valuation of shares, particularly long-duration technology stocks whose profits lie far in the future. If the FT's account of market pricing is right, investors expect rates to stay high for years. That would mean tighter financial conditions for longer than many households and companies had planned. A visible attempt to lean on the Fed also tests the credibility of the central bank, since markets price in inflation partly on whether they believe the Fed will act when needed.",
+   "what_next": "Read the statement and the projections (especially the median forecast for rates) to see whether officials signal further rises. Watch the Fed chair's press conference remarks and how Treasury yields and the dollar respond. Also watch for any further public or private attempts by the White House to influence board members.",
+   "who_affected": "US borrowers and savers; emerging-market economies with dollar debt; equity investors, especially in tech; Treasury and bond markets; the Fed's institutional standing.",
+   "key_takeaway": "The decision documents are out but the supplied evidence does not contain their content. The reported expectation was a 25bp rise to 4%-4.25%, with markets pricing high rates into 2029 and the President pushing the other way.",
+   "vs_expectations": "Cannot be assessed: the expectation (a 25bp rise to 4%-4.25%, per CNBC) is supplied, but the actual decision is not.",
+   "importance": 8,
+   "importance_reason": "Fed decisions affect asset prices and borrowing costs worldwide, and the independence question adds a further layer. The score is held back because we cannot verify the outcome.",
+   "glossary": [
+    {
+     "term": "Basis point",
+     "meaning": "One hundredth of a percentage point; 25 basis points is a quarter of a point."
+    },
+    {
+     "term": "Summary of Economic Projections",
+     "meaning": "Quarterly forecasts from individual Fed officials for growth, unemployment, inflation and the policy rate, including the 'dot plot'."
+    },
+    {
+     "term": "Central bank independence",
+     "meaning": "The principle that politicians do not direct interest-rate decisions, so that policy is not bent to short-term political goals."
+    }
+   ],
+   "connections": [
+    "ai-trade-scrutiny",
+    "markets-gold-dollar-oil"
+   ],
+   "sources": [
+    {
+     "id": "57dfa2d13846",
+     "title": "Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "Federal Reserve Press Releases",
+     "tier": "primary",
+     "published": "2026-12-09T19:00:00+00:00"
+    },
+    {
+     "id": "6602629b2772",
+     "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+     "source": "Federal Reserve Press Releases",
+     "tier": "primary",
+     "published": "2026-12-09T19:00:00+00:00"
+    },
+    {
+     "id": "00a4fd8bd74d",
+     "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+     "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-09T03:15:59+00:00"
+    },
+    {
+     "id": "679a652f7f86",
+     "title": "Trump reportedly emailed Fed board members \u2014 but there\u2019s still one line he hasn\u2019t crossed",
+     "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T09:19:00+00:00"
+    },
+    {
+     "id": "47145a352a1d",
+     "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
+     "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-08T22:06:00+00:00"
+    },
+    {
+     "id": "001112701e01",
+     "title": "Investors bet on higher interest rates into 2029",
+     "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:00:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-trade-scrutiny",
+   "category": "financial-markets",
+   "headline": "US tech stocks come under pressure as scrutiny of Nvidia and the AI build-out grows",
+   "label": "reported",
+   "what_happened": "MarketWatch reports that the technology sector of the S&P 500 has 'plunged' this quarter as scrutiny grows of Nvidia, chip smuggling and the wider AI trade, while the rest of the US market is holding up. The Financial Times reported Nasdaq futures falling ahead of the Fed decision as investors awaited the deadline for Nvidia's delayed quarterly report (a 10-Q, the regulatory filing of quarterly accounts). MarketWatch says that if Nvidia missed the Wednesday deadline it would be found in non-compliance with filing rules. The evidence does not say whether it filed.\n\nOther signs of strain in AI financing: the FT reports that Nscale, an Nvidia-backed data-centre group, has dropped a $1.65bn acquisition to shore up its finances. An FT piece asks how sturdy the investment-grade ratings are on deals that channel private capital into AI. A Guardian analysis of a Scottish Enterprise evaluation estimates \u00a343.8bn of hyperscale data-centre investment would create only 3,240 full-time jobs by 2040, roughly one job per \u00a313m. Elsewhere, MarketWatch says Lululemon trimmed its full-year forecast, citing softer sales during the 'Cyber Five' period; Tesla has lost more than $180bn of market value since SpaceX merger talks ended, according to MarketWatch.\n\nMost of these are single-outlet reports, and the FT items are headlines only, so details are limited.",
+   "why_happened": "No source gives a single cause. Possible drivers include doubts about Nvidia's reporting and chip export controls, worries that AI spending is financed with increasingly stretched credit, and higher-for-longer interest rates reducing the present value of future tech profits. These are interpretations, not confirmed causes.",
+   "why_matters": "A large share of US equity value and of recent corporate investment is tied to AI. If financing tightens or earnings disappoint, the effect could spread to credit markets, construction and power demand. The jobs analysis also raises a policy question: whether the local economic benefit of data centres justifies the public support and planning changes they attract. A softer start to holiday trading at a single retailer is not a trend, but it is worth noting alongside a rate-rise cycle.",
+   "what_next": "Watch whether Nvidia files its overdue 10-Q and what it discloses, the market reaction to the Fed, and further signs of credit stress in AI-linked borrowers.",
+   "who_affected": "Technology shareholders and index funds; data-centre developers and their lenders; Nvidia's customers and suppliers; local authorities weighing data-centre applications; retailers.",
+   "key_takeaway": "The AI trade is facing scrutiny on three fronts at once: accounting and compliance at Nvidia, how it is financed, and how much real economic benefit it brings.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "Tech dominates index weights, so a sustained slide matters widely, but the evidence is mostly single-source and partial.",
+   "glossary": [
+    {
+     "term": "10-Q",
+     "meaning": "The quarterly financial report US-listed companies must file with the regulator."
+    },
+    {
+     "term": "Investment-grade rating",
+     "meaning": "A credit rating signalling relatively low default risk, which lets a borrower tap a wider pool of cheap capital."
+    },
+    {
+     "term": "Hyperscale data centre",
+     "meaning": "A very large facility used by cloud and AI companies."
+    }
+   ],
+   "connections": [
+    "fed-december-decision",
+    "ai-cyber-cryptography"
+   ],
+   "sources": [
+    {
+     "id": "62c0a3ea2094",
+     "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
+     "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-08T21:26:00+00:00"
+    },
+    {
+     "id": "e3d46ab3e858",
+     "title": "US tech stocks under pressure ahead of Fed decision",
+     "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T08:29:30+00:00"
+    },
+    {
+     "id": "2c3f702e0b6d",
+     "title": "Nvidia\u2019s delayed 10-Q is due today. Here\u2019s what\u2019s at stake.",
+     "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T11:00:00+00:00"
+    },
+    {
+     "id": "22970a229e40",
+     "title": "The rating agencies fuelling the AI boom",
+     "url": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:00:32+00:00"
+    },
+    {
+     "id": "433ae4579b78",
+     "title": "Nscale ditches $1.65bn acquisition to shore up finances",
+     "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T10:15:14+00:00"
+    },
+    {
+     "id": "8ffd1425a260",
+     "title": "One job for every \u00a313m: analysis raises questions over local benefits of datacentre investment",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-09T06:00:05+00:00"
+    },
+    {
+     "id": "4bd713490def",
+     "title": "Lululemon has gotten off to a tough start this holiday season",
+     "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-08T22:00:00+00:00"
+    },
+    {
+     "id": "dc22cbfff46a",
+     "title": "Ferrari boss says controversial EV was launched in wrong colour",
+     "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-09T04:23:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-cyber-cryptography",
+   "category": "companies",
+   "headline": "Anthropic bans use of Claude to crack encryption as officials worry about AI and cyber resilience",
+   "label": "confirmed",
+   "what_happened": "Anthropic announced on Tuesday that it is banning use of its Claude chatbot for research into cracking the protections for secure communications and transactions across the internet (The Guardian, BBC; two outlets, so confirmed). The Guardian said the usage-policy change came as the US National Security Agency was reportedly weighing restrictions on AI-assisted research into cryptography, and that concern is growing in governments and industry after 'worrying security breakthroughs'. The BBC says tech giants have urged organisations to strengthen cyber-security over fears of AI attacks.\n\nOfficial bodies are active on the same theme. The Bank of England published news of the first meeting of its Systemic Resilience Council, which brings authorities and industry leaders together to strengthen the cyber and operational resilience of the UK financial system. The ECB published a speech by Frank Elderson titled 'Bank resilience in the age of AI and emerging risks to cryptography' (text not supplied). CNBC reports the CEOs of JPMorgan Chase, Goldman Sachs and IBM are due to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "why_happened": "The evidence points to concern that AI could weaken the cryptography that protects payments and communications. It does not give details of the 'breakthroughs'. The timing of the central-bank, regulatory and White House activity suggests the risk is being taken seriously at senior levels, but the exact trigger is not stated.",
+   "why_matters": "Modern finance rests on encryption: card payments, interbank messaging, online banking and securities settlement all depend on it. A material weakening would be a systemic risk, not just a company one, which is why central banks and bank chiefs are involved. It also adds regulatory and compliance cost for banks and AI developers.",
+   "what_next": "Watch for any NSA restrictions, outputs from the Bank of England council, supervisory guidance from the ECB, and what comes out of the White House roundtable.",
+   "who_affected": "Banks and payment firms; AI developers; regulators; any business or consumer relying on online security.",
+   "key_takeaway": "AI-related cryptography risk has moved from a technical worry to a matter for central banks and the White House, though the evidence gives no sign of an actual breach.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Potentially systemic, but the evidence is about precautions and policy, not an incident.",
+   "glossary": [
+    {
+     "term": "Cryptography",
+     "meaning": "The mathematical methods that scramble data so only intended parties can read it."
+    },
+    {
+     "term": "Operational resilience",
+     "meaning": "A firm's or system's ability to keep critical services running through disruptions such as cyber attacks."
+    }
+   ],
+   "connections": [
+    "ai-trade-scrutiny"
+   ],
+   "sources": [
+    {
+     "id": "e54f9e855b24",
+     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-08T22:37:46+00:00"
+    },
+    {
+     "id": "9c7b31074c02",
+     "title": "Anthropic blocks Claude AI from being used to crack security systems",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-09T06:36:58+00:00"
+    },
+    {
+     "id": "20a65c758d69",
+     "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-09T17:30:00+00:00"
+    },
+    {
+     "id": "a491dd88b599",
+     "title": "First meeting of the Systemic Resilience Council",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+     "source": "Bank of England News",
+     "tier": "primary",
+     "published": "2026-12-09T15:00:00+00:00"
+    },
+    {
+     "id": "2d56e2a98af4",
+     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+     "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+     "source": "CNBC Markets",
+     "tier": "news",
+     "published": "2026-12-09T08:47:35+00:00"
+    },
+    {
+     "id": "e9748943de1c",
+     "title": "Frank Elderson: Interview with Milano Finanza",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+     "source": "ECB Press",
+     "tier": "primary",
+     "published": "2026-12-10T07:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "china-export-pressure",
+   "category": "global-economy",
+   "headline": "'China shock 2.0': Brussels prepares tools to curb Chinese exports as industrial-policy gap is highlighted",
+   "label": "reported",
+   "what_happened": "The Financial Times is running a leader-style piece on 'China shock 2.0', arguing the dominance of Western producers is at an end. It also reports that Brussels is to unveil a 'kill switch' and other tools to curb Chinese exports, and that talks have stalled over the EU's latest cars deal. These are headlines only, so the content of the tools is not known. CNBC, citing the Center for Strategic and International Studies (CSIS), says China spent more than $5 trillion on industrial policy between 2019 and 2024, over five times the US figure.\n\nSeparately, the FT reports that Japan's trade minister has sent two letters to US commerce secretary Lutnick protesting a US demand for cash linked to a $550bn funding arrangement. The details are not supplied.",
+   "why_happened": "The evidence implies China's state-backed industrial capacity is producing goods that Western producers struggle to match on price. The 'China shock' label refers to the earlier period when cheap Chinese imports hit manufacturing jobs in advanced economies. Whether the new episode matches it is opinion, not established fact.",
+   "why_matters": "If the EU adopts tools to restrict imports, it would shift trade policy toward protection, raising prices for some goods but protecting some jobs. Trade frictions among allies (Japan and the US) add uncertainty for firms planning investment.",
+   "what_next": "Watch the formal EU proposal, Chinese retaliation, and whether the EU-cars talks resume.",
+   "who_affected": "EU and Chinese manufacturers, particularly in cars; Japanese firms and government; consumers facing import prices.",
+   "key_takeaway": "Trade defences against Chinese overcapacity are being readied in Brussels, but the supplied evidence is thin on detail.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Potentially significant for trade patterns, but the evidence is headline-level.",
+   "glossary": [
+    {
+     "term": "Industrial policy",
+     "meaning": "Government support, such as subsidies and cheap credit, aimed at developing particular industries."
+    },
+    {
+     "term": "Overcapacity",
+     "meaning": "Producing more than domestic demand can absorb, pushing the surplus into export markets."
+    }
+   ],
+   "connections": [
+    "uk-industry-housing-strain"
+   ],
+   "sources": [
+    {
+     "id": "f2cfa1d54606",
+     "title": "China shock 2.0 is shaking global trade",
+     "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:00:24+00:00"
+    },
+    {
+     "id": "fe7fca66b308",
+     "title": "Brussels to unveil \u2018kill switch\u2019 and other tools to curb Chinese exports",
+     "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T06:00:03+00:00"
+    },
+    {
+     "id": "2d393fa6d66e",
+     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+     "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-09T02:19:47+00:00"
+    },
+    {
+     "id": "0f5289124e88",
+     "title": "Japan protests to Lutnick as row over $550bn funding escalates",
+     "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:00:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "oil-gulf-security",
+   "category": "geopolitics",
+   "headline": "Houthi strike on Riyadh tower and Pakistan\u2013Afghanistan clashes add risk while Brent holds near $89",
+   "label": "reported",
+   "what_happened": "The Financial Times reports a Houthi attack on Saudi Arabia's Kingdom Tower in Riyadh that injured 13, describing it as the latest strike on skyscrapers in the Saudi capital. It also reports that Pakistan and Afghanistan traded attacks after an assault on the Reko Diq copper project, with dozens killed and Islamabad blaming the Taliban. Both are single-outlet, headline-only items.\n\nBrent crude closed at $89.46 on 10 December, down 0.27% on the day and 3.74% over five days, but roughly 52% above its 52-week low of $58.92 and well under the high of $118.35. The BBC reports that high oil prices are forcing households and businesses to find ways to save money, and the FT says Scotland's oil and gas specialists are turning to defence as the North Sea declines.",
+   "why_happened": "The market data do not say why Brent fell over five days despite the attacks. Possible explanations include demand worries, positioning ahead of the Fed, or the market judging that supply was not directly hit. None is confirmed.",
+   "why_matters": "Attacks on Saudi Arabia, the world's largest oil exporter, matter for energy prices even when production is untouched, because they raise the risk premium. High oil feeds into heating, transport and manufacturing costs, and so into inflation, which is the central bank's concern.",
+   "what_next": "Watch for any strike on energy infrastructure, Brent's reaction, and Pakistan's response involving the Reko Diq copper project.",
+   "who_affected": "Oil importers and heating-oil households; Gulf states; mining investors in Pakistan; central banks.",
+   "key_takeaway": "Security risks in the Gulf persist and oil remains elevated but not at its highs; the link to inflation keeps central banks cautious.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Regionally serious and relevant to energy prices, but no confirmed supply disruption in the evidence.",
+   "glossary": [
+    {
+     "term": "Risk premium",
+     "meaning": "Extra price investors demand, or build into a price, to compensate for uncertainty."
+    }
+   ],
+   "connections": [
+    "fed-december-decision",
+    "markets-gold-dollar-oil"
+   ],
+   "sources": [
+    {
+     "id": "c7047b715d1f",
+     "title": "Houthi attack on Saudi Arabia\u2019s Kingdom Tower injures 13",
+     "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T09:09:27+00:00"
+    },
+    {
+     "id": "f9148551e4af",
+     "title": "Pakistan and Afghanistan trade attacks after copper mine assault",
+     "url": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:08:30+00:00"
+    },
+    {
+     "id": "a2e860472b95",
+     "title": "'Oil costs are so high I boil a kettle to wash up'",
+     "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-09T06:38:04+00:00"
+    },
+    {
+     "id": "5a120369fa35",
+     "title": "Scotland\u2019s oil and gas specialists turn to defence as North Sea dries up",
+     "url": "https://www.ft.com/content/465aa0ac-9fb2-4338-9742-a63be7515b94?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:00:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk-industry-housing-strain",
+   "category": "global-economy",
+   "headline": "UK strain: energy-intensive output down 21% in five years, London new-home prices fall, retailers warn on seasonal jobs",
+   "label": "reported",
+   "what_happened": "The Financial Times reports that output at British cement and chemicals manufacturers fell by 21% in the five years to September 2026 because of plant closures and production cuts, attributed to high energy costs. The Guardian reports that Berkeley, a leading London housebuilder, said its average selling price in London and the south-east was \u00a3473,000 in the six months to 31 October, down from \u00a3570,000 a year earlier, as the capital's property market slowdown deepens.\n\nThe British Retail Consortium warned that many of the roughly 100,000 retail jobs usually created at Christmas could be at risk from rising employment costs and reforms under Labour's Employment Rights Act, including a ban on zero-hours contracts and more guaranteed hours. That is a trade-body warning and therefore advocacy. The FT also reports L&G is making more than 300 compulsory job cuts.",
+   "why_happened": "Sources point to energy costs for industry, a weak property market, and higher employment costs for retailers. Causality is asserted by the FT and the BRC respectively; we have not seen the underlying data. Berkeley's average price may also reflect which homes it sold, not just market prices.",
+   "why_matters": "Together, the items suggest pressure on UK output and the labour market from several directions, at a time when global rates may stay high. Cheaper energy is a recurring concern for industrial competitiveness.",
+   "what_next": "Watch the Bank of England's assessment of the housing market and labour market, plus winter retail data.",
+   "who_affected": "UK manufacturers, housebuilders and buyers, retailers and seasonal workers, financial-sector employees.",
+   "key_takeaway": "Several UK sectors report costs and demand pressures; none is conclusive alone but they point the same way.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Noteworthy domestic signals drawn largely from single sources.",
+   "glossary": [
+    {
+     "term": "Zero-hours contract",
+     "meaning": "A job contract with no guaranteed working hours."
+    },
+    {
+     "term": "Average selling price",
+     "meaning": "Total revenue divided by homes sold; it shifts with the mix of homes as well as market prices."
+    }
+   ],
+   "connections": [
+    "china-export-pressure"
+   ],
+   "sources": [
+    {
+     "id": "5b0561b515e3",
+     "title": "High energy costs weigh on British cement and chemicals manufacturers",
+     "url": "https://www.ft.com/content/3d9bfb16-fab1-465a-b06f-94378317f2c9?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:00:05+00:00"
+    },
+    {
+     "id": "3c7ed459d7fc",
+     "title": "Selling price of builder Berkeley\u2019s London homes slumps by almost \u00a3100,000",
+     "url": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-09T11:04:40+00:00"
+    },
+    {
+     "id": "5a6e0a2c1f8a",
+     "title": "Christmas retail jobs in UK \u2018could be at risk from employment reforms\u2019",
+     "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-09T00:01:52+00:00"
+    },
+    {
+     "id": "0092c4596ce3",
+     "title": "L&G to make more than 300 compulsory job cuts",
+     "url": "https://www.ft.com/content/18671d81-22ce-400a-8dad-7aa43706535f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T10:32:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "crypto-rout",
+   "category": "financial-markets",
+   "headline": "Bitcoin is down about a fifth in a month; losses hit a Trump-linked media group's $2.5bn bet",
+   "label": "reported",
+   "what_happened": "Bitcoin closed at $49,721.72 on 9 December, up 5.13% on the day and 9.62% over five days, but down 21.06% over a month and well below its 52-week high of $86,602.91 (low: $43,018.34). The FT newsletter headline says the crypto rout has sunk the Trump media group's $2.5bn bitcoin bet, a single-outlet report with no further detail supplied.\n\nThe FT also reports that Polymarket's $1bn fundraising is held up as investors fret over political backlash, with the prediction-market operator behind rival Kalshi and US Democrats promising to crack down on the sector. Separately, Christine Lagarde said a digital euro will be 'much better' than stablecoins ahead of an expected deal between member states and the European Parliament.",
+   "why_happened": "No source gives a cause for the crypto fall. Higher rate expectations, a weaker appetite for risk (consistent with the tech sell-off) and political risk are possible but unconfirmed drivers.",
+   "why_matters": "A company holding a large share of its treasury in bitcoin is exposed to mark-to-market losses, an example of how volatile assets can strain corporate balance sheets. The regulatory debate over stablecoins and prediction markets will shape how this sector is integrated into mainstream finance.",
+   "what_next": "Watch for the EU digital euro deal, US moves on prediction markets and further losses for companies with bitcoin treasuries.",
+   "who_affected": "Crypto holders and treasury-holding companies, prediction-market firms, European regulators and banks.",
+   "key_takeaway": "Bitcoin has bounced in the past week but remains about 43% below its 52-week high, which is consistent with a broader fall in risk appetite.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Contained to a niche asset class, though it is a barometer of speculative appetite.",
+   "glossary": [
+    {
+     "term": "Stablecoin",
+     "meaning": "A crypto token designed to hold a steady value, usually pegged to a currency such as the dollar."
+    },
+    {
+     "term": "Prediction market",
+     "meaning": "A platform where people trade contracts on the outcomes of events."
+    }
+   ],
+   "connections": [
+    "ai-trade-scrutiny"
+   ],
+   "sources": [
+    {
+     "id": "a15a24a02535",
+     "title": "FirstFT: Crypto rout sinks Trump media group\u2019s $2.5bn bitcoin bet",
+     "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:30:11+00:00"
+    },
+    {
+     "id": "c9acc0e06841",
+     "title": "Polymarket\u2019s $1bn fundraising held up as investors fret over political backlash",
+     "url": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T05:00:06+00:00"
+    },
+    {
+     "id": "09233386cc93",
+     "title": "Lagarde says digital euro will be \u2018much better\u2019 than stablecoins",
+     "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T10:53:45+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Higher-for-longer rates meet a stretched AI trade",
+   "story_ids": [
+    "fed-december-decision",
+    "ai-trade-scrutiny",
+    "crypto-rout"
+   ],
+   "mechanism": "If markets expect rates to stay high (FT, into 2029), the discount rate applied to far-off profits rises. That hits long-duration assets first: AI-linked tech shares and speculative assets such as bitcoin. Highly leveraged AI financing also becomes costlier to refinance. The sequence is plausible and consistent with the data, but not stated by any single source.",
+   "caveats": "The Fed outcome is not in the evidence, market closes are on different dates, and the causal link is an interpretation."
+  },
+  {
+   "title": "Energy, inflation and the UK's industrial squeeze",
+   "story_ids": [
+    "oil-gulf-security",
+    "uk-industry-housing-strain",
+    "fed-december-decision"
+   ],
+   "mechanism": "Gulf security risks and high oil prices keep energy costs elevated. That feeds inflation, which keeps central banks restrictive, and weighs on energy-intensive UK industry and household budgets.",
+   "caveats": "Evidence does not confirm oil as the driver of the Fed's inflation concerns, and Brent fell over five days."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "S&P 500",
+   "what_happened": "Closed at 7,297.07 on 4 December (the latest close supplied, so it may lag), down 1.47% on the day, flat over five days (-0.01%) and down 5.09% over a month. The 52-week range is 6,343.72 to 7,818.93.",
+   "significance": "The index sits about 6.7% below its 52-week high; the monthly fall is consistent with the reported tech weakness.",
+   "possible_drivers": [
+    {
+     "driver": "Scrutiny of Nvidia and the AI trade (MarketWatch reports tech has plunged this quarter)",
+     "status": "confirmed"
+    },
+    {
+     "driver": "Higher-for-longer rate expectations ahead of the Fed",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investor confidence in tech leadership is fragile; the rest of the market is reported as holding up.",
+   "wider_economy": "Equity wealth effects and corporate investment plans depend on AI-linked valuations.",
+   "watch_next": "Reaction to the Fed and Nvidia's filing."
+  },
+  {
+   "market": "Nikkei 225",
+   "what_happened": "Closed at 59,944.73 on 4 December, down 2.7% on the day, up 2.1% over five days and down 3.61% over a month; the 52-week high is 72,366.34.",
+   "significance": "About 17% below the high, indicating global risk-off pressure on tech-heavy markets.",
+   "possible_drivers": [
+    {
+     "driver": "Spillover from US tech weakness",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Cautious sentiment in Asian equities.",
+   "wider_economy": "Japan's exporters are also dealing with the US trade-funding row.",
+   "watch_next": "Direction after the Fed decision."
+  },
+  {
+   "market": "Gold (USD/oz)",
+   "what_happened": "Closed at $3,754.10 on 4 December, down 0.45% on the day, up 3.15% over five days and down 7.83% over a month, versus a 52-week high of $5,318.40.",
+   "significance": "Gold is about 29% below its high, which does not fit a simple 'fear' story.",
+   "possible_drivers": [
+    {
+     "driver": "Higher real rates and a firm dollar reduce the appeal of non-yielding gold",
+     "status": "possible"
+    },
+    {
+     "driver": "Profit-taking after a large run",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Investors are not currently using gold as the main safe haven.",
+   "wider_economy": "Reflects expectations of restrictive monetary policy.",
+   "watch_next": "Moves after the Fed outcome."
+  },
+  {
+   "market": "Brent crude",
+   "what_happened": "$89.46 on 10 December, down 0.27% on the day, down 3.74% over five days, down 2.22% over a month; 52-week range $58.92-$118.35.",
+   "significance": "Elevated relative to the range low, which is why heating and fuel costs are in the news.",
+   "possible_drivers": [
+    {
+     "driver": "Gulf security risk (Houthi strike on Riyadh)",
+     "status": "possible"
+    },
+    {
+     "driver": "Demand concerns",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "The market is not pricing a major supply disruption.",
+   "wider_economy": "Feeds into inflation and central-bank caution.",
+   "watch_next": "Any attacks on energy infrastructure."
+  },
+  {
+   "market": "US dollar index",
+   "what_happened": "Closed at 104.649 on 7 December, down 0.24% on the day, up 0.25% over five days and up 3.05% over a month, close to the 52-week high of 105.04.",
+   "significance": "A strong dollar tightens financial conditions for dollar borrowers abroad.",
+   "possible_drivers": [
+    {
+     "driver": "Expectations of higher US rates",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Market expects US policy to stay relatively tight.",
+   "wider_economy": "Pressure on emerging markets and on commodity prices quoted in dollars.",
+   "watch_next": "Reaction to the Fed's projections."
+  },
+  {
+   "market": "Bitcoin (USD)",
+   "what_happened": "$49,721.72 on 9 December, up 5.13% on the day, up 9.62% over five days, down 21.06% over a month; the 52-week range is $43,018.34-$86,602.91.",
+   "significance": "A bounce within a sharp downtrend.",
+   "possible_drivers": [
+    {
+     "driver": "Weaker appetite for risk",
+     "status": "possible"
+    },
+    {
+     "driver": "Regulatory and political risk",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Speculative appetite is subdued.",
+   "wider_economy": "Limited direct effect, but losses at treasury-holding firms are visible.",
+   "watch_next": "Whether the bounce holds."
+  }
+ ],
+ "market_relationships": "Closing dates differ (equities 4 December, dollar 7 December, bitcoin 9 December, Brent 10 December), so the picture is only roughly synchronised. Interpretation, not confirmed fact: a dollar near its 52-week high, gold well below its peak, and equities and bitcoin down over a month are what one would expect if investors were pricing more restrictive US monetary policy, with higher real yields hurting gold and long-duration assets while supporting the dollar. Oil at around $89 adds an inflation concern. The relationships are loose, and other drivers (AI-specific scrutiny, positioning) may matter as much.",
+ "reports": [
+  {
+   "title": "InfluenceMap: global carbon emissions at record high in 2025",
+   "examines": "Global carbon emissions from fossil fuels, including gas and coal, over 2015-2025.",
+   "producer": "InfluenceMap, a thinktank, as reported by The Guardian.",
+   "credibility": "Advocacy-oriented thinktank; reported via a single outlet; the underlying dataset is not supplied.",
+   "key_findings": "Emissions were at their highest ever recorded last year (2025); emissions from burning and producing gas rose by more than a tenth since 2015; coal use produced 7% more CO2 in 2025 than in 2015.",
+   "statistics_mean": "The comparison is 2025 against 2015, the Paris agreement year, so it shows the trend since that agreement was signed.",
+   "implications": "Challenges the idea of gas as a 'transition fuel' and bears on UK policy debates about climate pledges (see CCC adviser concern in the Guardian).",
+   "limitations": "Only summary supplied; methodology unknown.",
+   "monitor": "Next national and international emissions datasets.",
+   "sources": [
+    {
+     "id": "4ee8b9770d69",
+     "title": "Global carbon emissions hit record high last year, new data shows",
+     "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-09T10:00:38+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Scottish Enterprise impact evaluation on data-centre jobs",
+   "examines": "The local employment effect of hyperscale data-centre investment in Scotland.",
+   "producer": "Scottish Enterprise (2025 evaluation), as analysed by The Guardian.",
+   "credibility": "Official agency analysis, but reported second-hand and 'newly unearthed', so context may be missing.",
+   "key_findings": "\u00a343.8bn of investment would create 3,240 full-time jobs by 2040, about one direct job per \u00a313m.",
+   "statistics_mean": "Only direct jobs are counted; indirect and construction jobs may be excluded.",
+   "implications": "Raises questions about the justification for planning and policy support.",
+   "limitations": "Forecast, not outcome; scope unclear.",
+   "monitor": "The Scottish government's 26-week consultation on defining a 'green' data centre.",
+   "sources": [
+    {
+     "id": "8ffd1425a260",
+     "title": "One job for every \u00a313m: analysis raises questions over local benefits of datacentre investment",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-09T06:00:05+00:00"
+    }
+   ]
+  }
+ ],
+ "historical": [
+  {
+   "title": "Central-bank independence under political pressure",
+   "story_ids": [
+    "fed-december-decision"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In the early 1970s, Fed chair Arthur Burns was widely seen as having faced pressure from President Nixon to keep policy easy ahead of the 1972 election; inflation rose through the decade. In 2018, President Trump publicly criticised Fed rate rises; the Fed raised rates in December 2018 and then paused in 2019.",
+   "conditions_then": "1970s: oil shocks and loose policy. 2018: a tightening cycle after the financial crisis.",
+   "similarities": "A president publicly pushing for lower rates while the Fed weighs inflation.",
+   "differences": "Today's evidence reports direct emails to board members and a possible rise, and the inflation and rate backdrop differs; we do not have the Fed's decision.",
+   "lessons": "Markets tend to demand higher inflation compensation if they doubt a central bank will resist political pressure.",
+   "not_a_prediction": "History is not a prediction; outcomes depended on circumstances that may not recur.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [],
+ "concept": {
+  "name": "Central bank reaction function (and how to read the dot plot)",
+  "level": "advanced",
+  "meaning": "A central bank's reaction function is the implicit rule describing how its interest-rate decisions respond to incoming data, such as inflation, unemployment and growth. The 'dot plot' is the chart in the Fed's Summary of Economic Projections in which each official marks where they expect the policy rate to be at year-ends.",
+  "how_it_works": "Markets do not just wait for decisions; they try to infer the reaction function, then price the path of future rates from each new data release. The dot plot reveals officials' expectations for the path conditional on their own forecasts, not a promise. The median dot is a summary, and the spread of dots shows disagreement. If data surprises, the dots can move quickly and the market-implied path can diverge from the Fed's. A credible, independent reaction function anchors inflation expectations, whereas political pressure can lead markets to assume the bank will respond less aggressively, which can push up long-term yields.",
+  "why_matters": "Long-term rates, mortgages, the dollar and share valuations depend more on the expected path of rates than on today's setting.",
+  "example": "Suppose the Fed raises rates by a quarter point but the dots show no further rises: markets may read that as hawkish-lite and yields may fall. The same rise with dots pointing to two more would be a more restrictive signal.",
+  "relates_to_today": "The Fed has released its projections, while the FT reports that markets expect higher rates into 2029. Comparing the dots with that market-implied path, and judging whether political pressure alters the reaction function, is the key to reading the decision."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-10",
+ "generated": "2026-12-10T09:15:10.324805+00:00",
+ "evidence_items": 192,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
