@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-   "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-   "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-26T19:55:58+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-   "id": "0d3b670d943e",
-   "first_seen": "2026-11-26T21:02:04.434541+00:00"
-  },
-  {
    "title": "\u2018I\u2019ve been a stay-at-home mom\u2019: I\u2019m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
    "summary": "\u201cOur financial and healthcare situation has become increasingly concerning.\u201d",
    "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
@@ -17368,7 +17357,84 @@
    "canon": "https://ft.com/content/9f44f524-8f40-43dc-b05d-025566555309?syn-25a6b1a6=1",
    "id": "a41568989bc7",
    "first_seen": "2026-12-10T19:28:09.545612+00:00"
+  },
+  {
+   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-10T21:17:19+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "id": "b2b5f2be5ea5",
+   "first_seen": "2026-12-10T21:19:47.289594+00:00"
+  },
+  {
+   "title": "Trump Media\u2019s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+   "summary": "Truth Social\u2019s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
+   "url": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-10T21:00:00+00:00",
+   "canon": "https://marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+   "id": "08e6455a6a9a",
+   "first_seen": "2026-12-10T21:19:47.289594+00:00"
+  },
+  {
+   "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+   "summary": "Huang\u2019s prepared remarks for House appearance reveal plans for a system that \u201cwould have addressed the diversion concerns raised about Megaspeed\u201d had they been in place earlier.",
+   "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-10T20:19:00+00:00",
+   "canon": "https://marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+   "id": "0cd19f923fd0",
+   "first_seen": "2026-12-10T21:19:47.289594+00:00"
+  },
+  {
+   "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+   "summary": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu\u2019s grip on power",
+   "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-10T21:08:24+00:00",
+   "canon": "https://ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+   "id": "d010d6d9becd",
+   "first_seen": "2026-12-10T21:19:47.289594+00:00"
+  },
+  {
+   "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+   "summary": "CEO Jensen Huang tells Congress mooted change to its business model would have avoided chip giant\u2019s smuggling issues",
+   "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-10T20:16:17+00:00",
+   "canon": "https://ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+   "id": "c677768ce149",
+   "first_seen": "2026-12-10T21:19:47.289594+00:00"
+  },
+  {
+   "title": "Motorway-inspired performance art wins Turner Prize",
+   "summary": "Huddersfield-born artist Simeon Barclay is awarded \u00a325,000 for \u2018The Ruin\u2019 spoken word piece",
+   "url": "https://www.ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-10T19:50:19+00:00",
+   "canon": "https://ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
+   "id": "6443a8a21b87",
+   "first_seen": "2026-12-10T21:19:47.289594+00:00"
+  },
+  {
+   "title": "Nscale board considers selling off flagship West Virginia site",
+   "summary": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
+   "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-10T19:29:53+00:00",
+   "canon": "https://ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+   "id": "d5b11e6dca6d",
+   "first_seen": "2026-12-10T21:19:47.289594+00:00"
   }
  ],
- "updated": "2026-12-10T19:28:09.545612+00:00"
+ "updated": "2026-12-10T21:19:47.289594+00:00"
 }
