@@ -309,17 +309,6 @@
    "first_seen": "2026-11-28T10:56:50.049860+00:00"
   },
   {
-   "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-   "summary": "At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and corrupt ruling class We are at a pivotal moment in history. Never before in human history have so few people held so much wealth and so much power. And never before have we seen such an unprecedented level of greed, arrogance and irresponsibility on the part of the world\u2019s ruling class. Here is the good news: leaders from around the world are finally starting to wake up. This week, elected officials and economists from around the world \u2013 including four Nobel prize winners \u2013 cam",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-27T22:10:08+00:00",
-   "canon": "https://theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-   "id": "1de6631c22d5",
-   "first_seen": "2026-11-28T10:56:50.049860+00:00"
-  },
-  {
    "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
    "summary": "Experts suggest AI companies may be sitting on \u2018bombshell\u2019 that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat \u2013 a \u201cbombshell\u201d revelation about encryption. Depending on what it is, it could have major consequences for the world\u2019s secret information, and the banks and governments that hold and transmit it. This is because of recent, startling mathematical advances made by AI models, which are still being understood. Continue reading...",
    "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
@@ -14202,17 +14191,6 @@
    "first_seen": "2026-12-09T15:43:55.687995+00:00"
   },
   {
-   "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-   "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
-   "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-11-27T21:45:41+00:00",
-   "canon": "https://cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-   "id": "749406a939d4",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
    "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
    "summary": "Petco\u2019s stock is sinking after the company acknowledged that animal owners \u201cskipped nonessential tests\u201d and \u201cstretched the time between visits\u201d to the vet.",
    "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
@@ -17786,7 +17764,84 @@
    "canon": "https://federalreserve.gov/newsevents/speech/cook20261211a.htm",
    "id": "b912c0550b5e",
    "first_seen": "2026-12-11T20:31:04.366445+00:00"
+  },
+  {
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-11T21:22:27+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "id": "10949198cbd9",
+   "first_seen": "2026-12-11T22:11:04.640288+00:00"
+  },
+  {
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-11T21:49:15+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "id": "81d2c2341f37",
+   "first_seen": "2026-12-11T22:11:04.640288+00:00"
+  },
+  {
+   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+   "summary": "While some S&P 500 stocks saw increased volumes during the new \u2018overnight\u2019 session, most of the investors who traded were based in Asia.",
+   "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T22:08:00+00:00",
+   "canon": "https://marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+   "id": "8e07d09de4ce",
+   "first_seen": "2026-12-11T22:11:04.640288+00:00"
+  },
+  {
+   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years \u2014 suggesting the rate peaked",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T21:41:00+00:00",
+   "canon": "https://marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "id": "c7cea2db074d",
+   "first_seen": "2026-12-11T22:11:04.640288+00:00"
+  },
+  {
+   "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+   "summary": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
+   "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T20:56:00+00:00",
+   "canon": "https://marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+   "id": "b06c2358e3f4",
+   "first_seen": "2026-12-11T22:11:04.640288+00:00"
+  },
+  {
+   "title": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+   "summary": "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.",
+   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T20:31:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+   "id": "2b2b6adec0c2",
+   "first_seen": "2026-12-11T22:11:04.640288+00:00"
+  },
+  {
+   "title": "Business leaders warn Burnham\u2019s 10-year plan could be \u2018toxic\u2019 for investors",
+   "summary": "Labour MPs and officials are nervous the plan is a \u2018rush job\u2019 put out before the Christmas break",
+   "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T21:00:06+00:00",
+   "canon": "https://ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
+   "id": "f5f86a942350",
+   "first_seen": "2026-12-11T22:11:04.640288+00:00"
   }
  ],
- "updated": "2026-12-11T20:31:04.366445+00:00"
+ "updated": "2026-12-11T22:11:04.640288+00:00"
 }
