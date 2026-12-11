@@ -1,0 +1,627 @@
+{
+ "headline": "The Federal Reserve raised rates again and pointed to more increases in 2027, while a scandal at Nvidia and signs of strain in AI funding and low-grade credit made the day's mood more cautious.",
+ "stories": [
+  {
+   "id": "fed-hike-2027",
+   "category": "central-banks",
+   "headline": "Fed raises rates for a second time in 2026 and signals more increases next year, defying Trump",
+   "label": "confirmed",
+   "what_happened": "The US Federal Reserve raised its policy interest rate by a quarter of a percentage point on Wednesday 9 December (CNBC, BBC, FT). The Financial Times describes it as the second increase of 2026 and says it came despite President Donald Trump's demands for deep cuts. Several outlets report that the Fed also signalled further rises in 2027. The supplied items do not give the new level of the policy rate, so it is not stated here.\n\nThe reports differ on how many more rises are indicated. MarketWatch's first report says the Fed 'sees as many as three rate hikes next year'. A later MarketWatch piece says the central bank 'pointed toward two more rate increases' and that leading Wall Street economists were split on how to read Chairman Kevin Warsh's press conference. One plausible reconciliation is that two is the central projection and three is the upper end of the range, but the items do not say so. This is an interpretation.\n\nTrump had called higher rates 'very unfair' and said lower rates would help the government pay down its debt (BBC, reporting his remarks). A CNBC opinion column (Peterson) argues that Warsh is neither riding to Wall Street's rescue nor doing Trump any favours. That is the columnist's view, not a finding. MarketWatch describes the inflation problem as 'stubborn'.\n\nMarkets took the news in stages. The S&P 500 made a late comeback on Wednesday and closed with a slight gain (MarketWatch). By Thursday morning the FT reported that US stock futures pointed to a lower open after the 'hawkish' projections. A CNBC preview published on 9 December said the consumer price index (CPI, the monthly measure of consumer price inflation) due on Thursday was expected to show a headline decline of 0.1%. The supplied items do not include the actual result, so it is not reported here.",
+   "why_happened": "Confirmed by the reporting: the Fed is responding to inflation that MarketWatch calls stubborn. The Fed's own statement and projections are not in the supplied items, so the detailed reasoning is not available. The expected 0.1% fall in headline CPI sits oddly beside a rate rise. A possible explanation is that the Fed focuses on underlying price pressures rather than the headline figure, which energy prices can drag down. That is speculation, because the items do not break the figures down.",
+   "why_matters": "Higher US rates raise borrowing costs for households, companies and governments worldwide, and they tend to strengthen the dollar and pressure risk assets. The episode is also a test of central bank independence. The Fed has raised rates against open presidential pressure to cut, and the market's reading of that independence feeds into how it prices long-term US debt. The government's debt-servicing burden is central to Trump's argument, so the political tension will persist.",
+   "what_next": "Forecast, not certain: markets will focus on whether data support two or three more rises in 2027. Watch the CPI outcome (not in the supplied items), Trump's response and the pace of other central banks. A weaker labour market or a financial accident, such as stress in low-grade credit, could change the path.",
+   "who_affected": "US borrowers and savers, equity and bond investors, emerging markets with dollar debt, growth and technology stocks, and the government's financing costs.",
+   "key_takeaway": "The Fed has chosen to raise rates, again, against political pressure. The disagreement among economists is over how many more rises are coming, not whether more are likely.",
+   "vs_expectations": "Not stated in the evidence for the rate decision itself. The projections were described by the FT as 'hawkish' (more aggressive than hoped), and futures fell after them. The CPI forecast was a 0.1% headline decline, but the actual figure is not supplied.",
+   "importance": 8,
+   "importance_reason": "A rate rise with signals of more to come, delivered against open presidential pressure, affects financial conditions worldwide.",
+   "glossary": [
+    {
+     "term": "Hawkish",
+     "meaning": "Favouring higher interest rates to fight inflation, as opposed to 'dovish' (favouring lower rates)."
+    },
+    {
+     "term": "Consumer price index (CPI)",
+     "meaning": "A monthly measure of the average change in prices paid by consumers; 'headline' CPI includes volatile items such as energy and food."
+    },
+    {
+     "term": "Futures",
+     "meaning": "Contracts to buy or sell an asset at a set price on a future date; stock index futures trade before the market opens and signal the likely open."
+    }
+   ],
+   "connections": [
+    "junk-credit-spreads",
+    "ai-spending-squeeze",
+    "us-bank-capital-rules"
+   ],
+   "sources": [
+    {
+     "id": "d53de5ab30a6",
+     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-09T21:02:37+00:00"
+    },
+    {
+     "id": "76a13bac0ba3",
+     "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+     "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T21:23:00+00:00"
+    },
+    {
+     "id": "27605085898b",
+     "title": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
+     "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T21:33:55+00:00"
+    },
+    {
+     "id": "30bccf28a66b",
+     "title": "Fed defies Trump with interest rate rise and \u2018hawkish\u2019 projections",
+     "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T21:48:49+00:00"
+    },
+    {
+     "id": "84e5e249a067",
+     "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+     "source": "CNBC Markets",
+     "tier": "news",
+     "published": "2026-12-09T22:10:57+00:00"
+    },
+    {
+     "id": "c71a58b6c933",
+     "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+     "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T22:10:00+00:00"
+    },
+    {
+     "id": "1ea271532b63",
+     "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+     "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-09T22:59:12+00:00"
+    },
+    {
+     "id": "72de5157a98a",
+     "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+     "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-10T10:09:00+00:00"
+    },
+    {
+     "id": "a9af06d223c4",
+     "title": "US stocks set to fall as forecasts show more rate rises to come",
+     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T08:15:33+00:00"
+    },
+    {
+     "id": "3f7a66c0c961",
+     "title": "Hawks, flying in unison",
+     "url": "https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T06:30:01+00:00"
+    },
+    {
+     "id": "7be40fd457de",
+     "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+     "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+     "source": "CNBC Economy",
+     "tier": "news",
+     "published": "2026-12-09T21:38:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-filing",
+   "category": "companies",
+   "headline": "Nvidia files its delayed quarterly report, cuts Jensen Huang's pay to $1 and lists government investigations",
+   "label": "confirmed",
+   "what_happened": "Nvidia filed its quarterly report (a 10-Q, the US quarterly financial filing) on Wednesday, meeting an extended deadline after missing the first one. The FT says the delay followed the company flagging 'material weaknesses' (a formal accounting-control term) after revelations about CEO Jensen Huang's affairs. The Guardian and BBC report the filing lists several known government investigations, and MarketWatch says Nvidia warned of stock volatility and investor lawsuits. The BBC says it also warned of potential fines.\n\nThe filing says Huang will be paid a $1 annual base salary, down from $1.5m, with no bonuses until 2028 (BBC). The Guardian says he gave up unvested equity awards valued at $189m. Other executives handling the scandal receive retention bonuses if they stay (MarketWatch, Guardian). MarketWatch says Huang took the pay cut when he returned to the company after last month's upheaval.\n\nThe underlying allegation, reported by the Guardian, is that Huang had an affair with a woman whom US intelligence believes to be a Chinese spy. The Guardian separately describes a woman suspected of helping smuggle Nvidia chips to China. These are allegations reported by the media and not established in the supplied items. The Guardian also reports that Huang was due to testify on Thursday to a closed-door House intelligence committee session, his fourth appearance before a government committee. An FT opinion piece argues that Huang 'was not too big to fail. Neither is the AI trade'.",
+   "why_happened": "Confirmed: the filing disclosed the control weaknesses, the investigations and the pay changes. The causes of the scandal are as reported by the Guardian and BBC above. The pay cut with retention bonuses looks designed to show accountability while keeping the executive team in place; that is an interpretation.",
+   "why_matters": "Nvidia is the central company in the AI hardware boom, so questions about governance, chip export controls and national security matter well beyond one firm. Key-person risk (dependence on one individual) has become visible, and investors are being told explicitly to expect volatility and litigation.",
+   "what_next": "Watch the outcome of the investigations, any fines, and the content of Huang's congressional testimony (closed-door, so details may stay limited). Also watch how customers and regulators treat Nvidia's chip sales to China. All of these are open questions.",
+   "who_affected": "Nvidia shareholders, AI supply-chain companies, US-China technology policy, and investors with heavy exposure to AI stocks through index funds.",
+   "key_takeaway": "The filing is a confirmed disclosure of legal and control risk at the most important AI chip maker. The spy allegation itself comes from media reports citing US intelligence.",
+   "vs_expectations": null,
+   "importance": 6,
+   "importance_reason": "A major company and market bellwether faces investigations and governance uncertainty, but the financial impact is not yet quantified.",
+   "glossary": [
+    {
+     "term": "Material weakness",
+     "meaning": "A serious flaw in a company's internal financial controls that creates a reasonable chance of a significant error in its accounts going undetected."
+    },
+    {
+     "term": "Unvested equity awards",
+     "meaning": "Shares or options promised to an executive that have not yet been earned, usually because they depend on staying for a set period."
+    }
+   ],
+   "connections": [
+    "ai-spending-squeeze"
+   ],
+   "sources": [
+    {
+     "id": "bb1838244b04",
+     "title": "Nvidia files quarterly financials after missing first deadline",
+     "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T21:47:32+00:00"
+    },
+    {
+     "id": "56206f457b09",
+     "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-09T23:38:18+00:00"
+    },
+    {
+     "id": "ae727fd68b6f",
+     "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+     "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-10T01:05:00+00:00"
+    },
+    {
+     "id": "b4b816a4cca7",
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-10T03:59:52+00:00"
+    },
+    {
+     "id": "caf77150177b",
+     "title": "What Jensen Huang's $1 Nvidia salary actually means",
+     "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "tier": "news",
+     "published": "2026-12-10T07:44:17+00:00"
+    },
+    {
+     "id": "f4b0bf53623f",
+     "title": "Jensen Huang\u2019s Nvidia pay is now just $1 \u2014 while his fellow executives get big bonuses if they stay on",
+     "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T22:52:00+00:00"
+    },
+    {
+     "id": "2d9e3f81052c",
+     "title": "Jensen Huang to testify before the House intelligence committee",
+     "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-10T10:00:24+00:00"
+    },
+    {
+     "id": "8413658973f4",
+     "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
+     "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T05:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai-spending-squeeze",
+   "category": "financial-markets",
+   "headline": "AI boom shows cracks and strengths at once: Nscale halts a datacentre, Adobe and Microsoft fall, Broadcom soars",
+   "label": "reported",
+   "what_happened": "The Guardian reports that UK infrastructure provider Nscale has paused construction of a datacentre project in West Virginia, described in the headline as a $45bn Anthropic project, 'amid funding squeeze'. It says Nscale also abandoned a $1.65bn merger with the software start-up Anyscale in favour of a strategic partnership. A company quote in the item says it has 'put more discipline in place on spending'. The Guardian says fears that the AI boom is slowing are intensifying. This is a single-outlet report, based on a live blog.\n\nCompany news elsewhere was mixed (all MarketWatch). Broadcom rose after forecasting that revenue would double, following 245% growth in AI chip revenue in the latest quarter. Adobe fell on a weak outlook that added to 'the software sector's gloom'. Microsoft had its worst day since June, which analysts attributed to cybersecurity jitters and new cloud regulations in Europe. Micron led S&P 500 gainers as it rebounded from a bruising selloff; one analyst says the market is 'barely giving credit' to its long-term supply agreements.\n\nSeparately, CNBC reports that, as of Thursday, no Chinese AI model made the top 10 in Artificial Analysis rankings, suggesting US models lead on performance.",
+   "why_happened": "The evidence does not give a single cause. Possible drivers, all unconfirmed: tighter funding conditions as the Fed raises rates; investors discriminating between firms that are demonstrably making money from AI (Broadcom) and those whose software revenue may be threatened by it (Adobe); and idiosyncratic issues such as cybersecurity and European regulation for Microsoft.",
+   "why_matters": "Much of the recent stock market gain has been tied to AI spending. If the financing of datacentres tightens while rates rise, the investment that supports chip makers and the wider economy could slow. The mixed signals show the market is separating winners from losers rather than moving as one trade.",
+   "what_next": "Watch for further datacentre delays or cancelled deals, how the Nscale pause is explained, and whether Broadcom's strength spreads to other chip makers. This is a developing theme, not a confirmed trend.",
+   "who_affected": "Chip makers, software firms, cloud providers, datacentre developers and their lenders, and holders of US technology stocks.",
+   "key_takeaway": "The AI story is splitting: demand for AI chips looks strong in company reports, while financing and software-sector confidence look weaker. One live-blog report is not yet a trend.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "Signals of strain in a key investment theme, but based on separate company reports and one report on Nscale.",
+   "glossary": [
+    {
+     "term": "Datacentre",
+     "meaning": "A large facility housing the computers that run cloud services and train or operate AI models."
+    },
+    {
+     "term": "Long-term supply agreements",
+     "meaning": "Contracts fixing volumes and often prices over several years, which cushion a producer against price swings."
+    }
+   ],
+   "connections": [
+    "nvidia-huang-filing",
+    "fed-hike-2027",
+    "junk-credit-spreads"
+   ],
+   "sources": [
+    {
+     "id": "ae727fd68b6f",
+     "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+     "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-10T01:05:00+00:00"
+    },
+    {
+     "id": "8413658973f4",
+     "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
+     "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T05:00:12+00:00"
+    },
+    {
+     "id": "1ff1be5f8cb2",
+     "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double",
+     "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T21:48:00+00:00"
+    },
+    {
+     "id": "818a441d7054",
+     "title": "Adobe\u2019s stock falls as weak outlook adds to the software sector\u2019s gloom",
+     "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T21:55:00+00:00"
+    },
+    {
+     "id": "4c27f4a8f11d",
+     "title": "Microsoft\u2019s stock just had its worst day since June. Here\u2019s why.",
+     "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T22:38:00+00:00"
+    },
+    {
+     "id": "b97bf6bf921c",
+     "title": "Micron\u2019s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
+     "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+     "source": "MarketWatch Top Stories",
+     "tier": "news",
+     "published": "2026-12-09T21:36:00+00:00"
+    },
+    {
+     "id": "ad98436640a0",
+     "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+     "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-10T07:58:30+00:00"
+    },
+    {
+     "id": "14185ee62aef",
+     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+     "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+     "source": "CNBC Markets",
+     "tier": "news",
+     "published": "2026-12-10T07:24:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "junk-credit-spreads",
+   "category": "financial-markets",
+   "headline": "Weakest junk-bond issuers face widest yield penalty since the start of the Covid pandemic",
+   "label": "reported",
+   "what_happened": "The Financial Times reports that the lowest-rated junk issuers have been hit by higher borrowing costs. The gap between the yields of triple-C issuers and double-B issuers has reached its widest since the start of the Covid-19 pandemic. Only the headline and a one-line summary are in the supplied evidence, and this is a single-source item, so there are no figures for the level of the gap or the issuers affected.\n\nJunk (or high-yield) bonds are issued by companies rated below investment grade. Double-B is the top rung of junk; triple-C is deep in the lower tier, where default risk is much higher.",
+   "why_happened": "The item does not state a cause. Possible drivers, unconfirmed: higher policy rates raising refinancing costs, investors becoming choosier about risk, or stress at particular weak borrowers. The Fed's latest rise is consistent with the first, but the link is an interpretation.",
+   "why_matters": "A widening gap means markets see weak companies as much riskier than stronger ones, even though the broad market is not necessarily stressed. It often shows up before defaults rise and can restrict the weakest firms' ability to refinance.",
+   "what_next": "Watch whether the gap keeps widening, and whether it spreads to double-B and investment-grade spreads, which would signal broader stress. Also watch any rise in defaults. None of this is predicted by the evidence.",
+   "who_affected": "Highly indebted companies, private-credit and high-yield investors, lenders and workers at weak firms.",
+   "key_takeaway": "Higher rates are being felt most by the weakest borrowers. This is a lead indicator to watch, based on one headline-only source.",
+   "vs_expectations": null,
+   "importance": 5,
+   "importance_reason": "A credit-stress signal of potentially wide relevance, but limited detail is available.",
+   "glossary": [
+    {
+     "term": "Junk bond",
+     "meaning": "A bond rated below investment grade (below BBB-), paying higher yields because of greater default risk."
+    },
+    {
+     "term": "Yield gap (spread)",
+     "meaning": "The difference between the yields on two bonds; a wider gap means investors demand more extra return for taking more risk."
+    }
+   ],
+   "connections": [
+    "fed-hike-2027",
+    "ai-spending-squeeze"
+   ],
+   "sources": [
+    {
+     "id": "3e30e2aa9807",
+     "title": "Lowest-rated junk issuers hit by higher borrowing costs",
+     "url": "https://www.ft.com/content/7c4c0457-8e05-4791-999a-05945d74eb46?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T05:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "supply-chain-chokepoints",
+   "category": "geopolitics",
+   "headline": "Strategic metals, chemicals and plastics: supply-chain dependence is back on the agenda as the Iran war drags on",
+   "label": "reported",
+   "what_happened": "A group of mostly headline-only items points to the same theme. The FT reports that the Japanese conglomerate Mitsui, backed by Berkshire, plans to sharpen its focus on a new age of food and energy scarcity and on rising supply-chain chokepoints. The Economist asks whether blacklisted Russian firms still channel a vital alloy to the US, noting that 'China may not be the only risky source of strategic metals'. An FT opinion piece calls critical chemicals 'the next hidden vulnerability', and the FT reports that Europe has become a net importer of plastics as domestic production falls, with industry warning of reliance on China.\n\nThe backdrop is the war with Iran. An FT feature is headlined '285 days of war', and the FT also has a piece on how the world's biggest threats, including Russia, Iran and AI, overlap. Brent crude closed at $89.46 on 10 December, down 0.27% on the day and 3.74% over five days, against a 52-week range of $58.92 to $118.35 (market data).",
+   "why_happened": "The items do not give causes beyond the themes stated. Interpretation: the war, sanctions and Chinese industrial dominance have pushed companies and governments to treat supply security as a priority alongside cost.",
+   "why_matters": "Dependence on a single country or on sanctioned suppliers makes prices and availability vulnerable to political decisions. Over time that can raise costs and keep inflation higher, which complicates the work of central banks.",
+   "what_next": "Watch for government policy on stockpiles and domestic production, any further sanctions action, and whether Brent moves back towards its recent high. These are watch points, not predictions.",
+   "who_affected": "Manufacturers, chemicals and plastics industries in Europe, defence and technology firms that use strategic metals, energy importers and consumers.",
+   "key_takeaway": "Several separate reports show the same vulnerability: key inputs depend on a few, sometimes unreliable, suppliers. Most of the detail is behind paywalls and not in the evidence.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "A slow-moving structural theme without a single decisive event today.",
+   "glossary": [
+    {
+     "term": "Chokepoint",
+     "meaning": "A narrow point in a supply chain or shipping route where disruption can have outsized effects."
+    },
+    {
+     "term": "Net importer",
+     "meaning": "A country or region that buys more of a good from abroad than it sells abroad."
+    }
+   ],
+   "connections": [
+    "fed-hike-2027"
+   ],
+   "sources": [
+    {
+     "id": "5197c9015451",
+     "title": "Berkshire-backed Mitsui gears up for new age of food and energy scarcity",
+     "url": "https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-09T22:00:01+00:00"
+    },
+    {
+     "id": "10edb5d4c81e",
+     "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+     "source": "The Economist Finance (headlines only)",
+     "tier": "analysis",
+     "published": "2026-12-09T22:23:54+00:00"
+    },
+    {
+     "id": "ba3c0192ad2b",
+     "title": "Critical chemicals are the next hidden vulnerability",
+     "url": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T05:00:12+00:00"
+    },
+    {
+     "id": "e03fc306d8ec",
+     "title": "Europe becomes net plastics importer as domestic production falls",
+     "url": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T05:00:12+00:00"
+    },
+    {
+     "id": "e2e1ba12ef30",
+     "title": "285 days of war: How the plan to topple Iran\u2019s regime fell apart",
+     "url": "https://www.ft.com/content/32b1fcc7-2ce7-43bb-9f98-ff58b06d7d3f?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T05:00:00+00:00"
+    },
+    {
+     "id": "ea6e386c4626",
+     "title": "Russia, Iran and AI: how the world\u2019s biggest threats overlap",
+     "url": "https://www.ft.com/content/bfa327db-5ddc-4d46-ae5f-9dd253261538?syn-25a6b1a6=1",
+     "source": "Financial Times (headlines only)",
+     "tier": "news",
+     "published": "2026-12-10T05:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "us-bank-capital-rules",
+   "category": "central-banks",
+   "headline": "US agencies finalise rules to 'modernize' bank capital requirements",
+   "label": "confirmed",
+   "what_happened": "The Federal Reserve's press release page (a primary source) says US banking agencies issued final rules on Wednesday 10 December to 'modernize the regulatory capital framework and maintain the strength of the banking system'. The supplied item contains only the headline, so the specific changes, such as ratio levels or which banks are affected, are not available here.\n\nSeparately, the Guardian reports that Senator Elizabeth Warren, who is poised to become chair of the Senate banking committee, said executives who 'set loose AI that puts people at risk' should face serious consequences including jail time. That is a statement of her opinion and not a policy proposal that has passed.",
+   "why_happened": "The release states the aims as modernisation and maintaining strength. The reasons for the specific changes are not in the evidence.",
+   "why_matters": "Capital requirements determine how much loss-absorbing funding banks must hold against their risks. That affects how much they can lend and how safe they are, which matters more when rates are rising and weak borrowers are under pressure. The prospect of Warren chairing the banking committee suggests more political scrutiny of finance and technology.",
+   "what_next": "Read the final text to see whether requirements go up or down overall, and watch banks' responses. Watch also how Warren's committee role develops.",
+   "who_affected": "US banks, borrowers, regulators and, indirectly, investors in bank shares.",
+   "key_takeaway": "A confirmed, potentially important change to bank rules whose content is not yet visible in the evidence. Details matter more than the label 'modernize'.",
+   "vs_expectations": null,
+   "importance": 4,
+   "importance_reason": "Official regulatory change with potentially wide effects, but detail is missing.",
+   "glossary": [
+    {
+     "term": "Regulatory capital",
+     "meaning": "The equity and similar funding banks must hold as a buffer against losses, set as a minimum by regulators."
+    }
+   ],
+   "connections": [
+    "fed-hike-2027",
+    "junk-credit-spreads"
+   ],
+   "sources": [
+    {
+     "id": "bf080fe1dfcc",
+     "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+     "source": "Federal Reserve Press Releases",
+     "tier": "primary",
+     "published": "2026-12-10T16:45:00+00:00"
+    },
+    {
+     "id": "5f4ac69ba754",
+     "title": "Elizabeth Warren suggests jail time for AI executives who \u2018put people at risk\u2019",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+     "source": "The Guardian Business",
+     "tier": "news",
+     "published": "2026-12-09T21:20:38+00:00"
+    }
+   ]
+  }
+ ],
+ "bigger_picture": [
+  {
+   "title": "Tighter money meets an expensive AI boom and fragile borrowers",
+   "story_ids": [
+    "fed-hike-2027",
+    "ai-spending-squeeze",
+    "junk-credit-spreads",
+    "nvidia-huang-filing"
+   ],
+   "mechanism": "The Fed is raising rates and signalling more. Higher rates raise the cost of funding for any project that relies on debt, from datacentres to weak companies. Investors then become more selective: the weakest borrowers pay a wider yield penalty (junk spreads), and stocks tied to uncertain growth or governance risk (Adobe, Nvidia) are punished more than those with visible earnings (Broadcom). This chain is an interpretation; the evidence confirms the individual events but not the causal links between them.",
+   "caveats": "The items are separate reports. Nscale and the junk-spread story are each single-source. Several effects may have other causes, such as company-specific problems."
+  },
+  {
+   "title": "Central bank independence and the politics of rates",
+   "story_ids": [
+    "fed-hike-2027",
+    "us-bank-capital-rules"
+   ],
+   "mechanism": "Trump argues lower rates would help pay down government debt, while the Fed argues inflation needs higher rates. If investors doubt the central bank's independence they demand higher yields for long-term debt, which would work against the president's aim. A banking committee under Warren could add another political layer to regulation.",
+   "caveats": "This is a general mechanism. The evidence does not show market pricing of independence risk."
+  }
+ ],
+ "markets_telling_us": [
+  {
+   "market": "S&P 500",
+   "what_happened": "The latest supplied close is 4 December (a week old): 7,297.07, down 1.47% on the day, flat over five days and down 5.09% over a month, against a 52-week range of 6,343.72 to 7,818.93. It does not include the Fed decision. Reports say the index made a late comeback on 9 December to close slightly higher, and that futures pointed lower on 10 December.",
+   "significance": "The index was already about 7% below its 52-week high before the Fed's signal.",
+   "possible_drivers": [
+    {
+     "driver": "Expectations of higher rates reducing the value placed on future profits",
+     "status": "possible"
+    },
+    {
+     "driver": "Concern about AI spending and individual company news (Nvidia, Microsoft, Adobe)",
+     "status": "possible"
+    },
+    {
+     "driver": "Fed rate rise and hawkish projections as the reason for lower futures on 10 December",
+     "status": "confirmed"
+    }
+   ],
+   "what_it_suggests": "Investors are nervous but still buying dips, as the Wednesday rebound shows.",
+   "wider_economy": "Equity weakness can reduce household wealth and corporate funding appetite.",
+   "watch_next": "Updated closes after the Fed, and whether Thursday's CPI data changes rate expectations."
+  },
+  {
+   "market": "Brent crude",
+   "what_happened": "Brent closed at $89.46 on 10 December, down 0.27% on the day, down 3.74% over five days and 2.22% over a month. The 52-week range is $58.92 to $118.35.",
+   "significance": "Oil remains far above its 52-week low, and about 24% below its high.",
+   "possible_drivers": [
+    {
+     "driver": "Continued Iran war and supply risk (the war is confirmed by FT headlines, but its effect on today's price is not)",
+     "status": "possible"
+    },
+    {
+     "driver": "Demand concerns from higher interest rates",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "The market is pricing meaningful geopolitical risk but not an acute new shock.",
+   "wider_economy": "Oil feeds into petrol and transport costs, so a lower price helps headline inflation.",
+   "watch_next": "Any change in the Iran conflict and the reaction of fuel prices."
+  },
+  {
+   "market": "Gold, US dollar and Nikkei",
+   "what_happened": "Gold closed at $3,754.10 on 4 December, down 0.45% on the day, up 3.15% over five days, down 7.83% over a month, and far below its 52-week high of $5,318.40. The dollar index was 104.649 on 7 December, down 0.24% on the day, up 3.05% over a month, near its 52-week high of 105.04. The Nikkei 225 fell 2.70% to 59,944.73 on 4 December.",
+   "significance": "A strong dollar and rising US rate expectations are the usual headwinds for gold; the data fit that pattern but do not prove it. Dates are before the Fed meeting.",
+   "possible_drivers": [
+    {
+     "driver": "Higher US rate expectations lifting the dollar and weighing on gold",
+     "status": "possible"
+    },
+    {
+     "driver": "Profit-taking after gold's earlier rise",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Markets have been pricing a tighter-for-longer Fed for some weeks.",
+   "wider_economy": "A strong dollar eases US import prices but squeezes countries and firms that owe dollars.",
+   "watch_next": "Fresh closes for all three after the Fed decision."
+  },
+  {
+   "market": "Bitcoin",
+   "what_happened": "Bitcoin closed at $49,721.72 on 9 December, up 5.13% on the day and 9.62% over five days, but down 21.06% over a month. The 52-week range is $43,018.34 to $86,602.91.",
+   "significance": "A sharp bounce inside a large month-long slide.",
+   "possible_drivers": [
+    {
+     "driver": "Headlines about a quantum-computing threat to encryption (Coinbase's CFO says the selloff has been driven by headlines more than real problems and that most of its stored bitcoins are already 'postquantum resilient'; this is the company's claim)",
+     "status": "possible"
+    },
+    {
+     "driver": "Wider risk-off mood and higher rates",
+     "status": "possible"
+    }
+   ],
+   "what_it_suggests": "Crypto traders are highly sensitive to narrative and to liquidity.",
+   "wider_economy": "Limited direct effect, but it signals appetite for speculative assets.",
+   "watch_next": "Whether the rebound holds above the 52-week low."
+  }
+ ],
+ "market_relationships": "Interpretation, not confirmed by the evidence: the common thread is the price of money. Rising US rate expectations tend to lift the dollar (the index sits near its 52-week high), weigh on non-yielding gold (down about 8% in a month), and force investors to pay less for distant profits, which hits richly valued growth and AI stocks. At the riskier edge of credit, the widest triple-C versus double-B gap since the start of Covid fits the same story. Oil is moving the other way: Brent is down 3.7% in five days, which could ease headline inflation, but the Fed appears to be responding to underlying price pressure. The Wednesday rebound in the S&P 500 and Thursday's lower futures show that markets are still working out how hawkish the Fed will really be. Many closes are stale (4 to 9 December), so the relationships here are approximate.",
+ "reports": [],
+ "historical": [
+  {
+   "title": "A Fed that keeps raising rates under presidential criticism: late 2018",
+   "story_ids": [
+    "fed-hike-2027"
+   ],
+   "macro_series": [],
+   "what_happened_then": "In December 2018 the Fed raised rates for the fourth time that year while President Trump publicly criticised it. US stocks had fallen sharply in the final quarter, by close to 20% from peak to trough in the S&P 500. The Fed then paused in early 2019 and cut rates later that year.",
+   "conditions_then": "Inflation was close to the Fed's 2% target, unemployment was low, and the Fed was normalising rates after the post-crisis period.",
+   "similarities": "A Fed hiking against political criticism; equity weakness around the decisions; markets arguing over how many more increases would follow.",
+   "differences": "Today's reports describe inflation as stubborn rather than near target, the Fed is led by Kevin Warsh, and the market is more concentrated in AI stocks. The 2018 Fed paused because growth worries grew, which was not inevitable.",
+   "lessons": "Markets can be sensitive to the pace of tightening, and a central bank can shift course if financial conditions tighten sharply. Political pressure has not by itself determined Fed decisions.",
+   "not_a_prediction": "History is not a prediction. The conditions differ and the 2018 outcome should not be assumed to repeat.",
+   "basis": "background"
+  }
+ ],
+ "calendar": [],
+ "concept": {
+  "name": "Credit spreads and the quality gap in high-yield bonds",
+  "level": "advanced",
+  "meaning": "A credit spread is the extra yield a risky borrower pays over a safe benchmark, usually a government bond of similar maturity. The 'quality gap' is the difference between the spreads (or yields) of lower-rated and higher-rated junk issuers, such as triple-C versus double-B.",
+  "how_it_works": "A bond's yield contains the risk-free rate plus compensation for expected losses from default and a premium for bearing uncertainty and illiquidity. When investors become more worried, they demand more compensation, and spreads widen. The widening is usually sharpest at the bottom of the rating scale, because those firms are most likely to default and most dependent on refinancing. A rise in the risk-free rate raises all yields, but a widening of spreads means the penalty for weakness has grown on top of that.",
+  "why_matters": "Spreads are a real-time market view of default risk and credit availability. When they widen for the weakest firms, it can mean refinancing becomes hard, investment is cut and defaults rise. Central banks watch them as a gauge of financial conditions, because tighter credit can slow the economy even without further rate increases.",
+  "example": "Suppose a double-B company pays 2 percentage points more than a government bond and a triple-C company pays 8. The quality gap is 6 points. If higher rates make investors doubt that weak firms can roll over their debt, the triple-C spread might rise to 10 while the double-B moves less, and the gap widens to 8. These numbers are invented to illustrate the idea, not today's data.",
+  "relates_to_today": "The FT reports that the triple-C versus double-B yield gap is the widest since the start of the Covid-19 pandemic, just as the Fed has raised rates and signalled more increases. This may suggest investors are separating strong from weak borrowers, though the evidence gives no figures."
+ },
+ "weekly_outlook": null,
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-11",
+ "generated": "2026-12-11T08:58:58.154450+00:00",
+ "evidence_items": 206,
+ "source_health": {
+  "BBC Business": true,
+  "The Guardian Business": true,
+  "CNBC Economy": true,
+  "CNBC Markets": true,
+  "MarketWatch Top Stories": true,
+  "The Conversation Economy": true,
+  "Financial Times (headlines only)": true,
+  "The Economist Finance (headlines only)": true,
+  "Federal Reserve Press Releases": true,
+  "Federal Reserve Speeches": true,
+  "Bank of England News": true,
+  "ECB Press": true,
+  "BLS Latest Numbers": false
+ }
+}
