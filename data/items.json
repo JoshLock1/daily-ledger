@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-   "summary": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
-   "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-27T13:21:56+00:00",
-   "canon": "https://cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-   "id": "097482a1339e",
-   "first_seen": "2026-11-27T13:24:33.539509+00:00"
-  },
-  {
-   "title": "Brexit bear traps for Labour, Tories and Reform",
-   "summary": "Plus, influencer row engulfs No 10",
-   "url": "https://www.ft.com/content/8de00d12-8965-41e0-929a-76e80b1ada8e?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T13:13:04+00:00",
-   "canon": "https://ft.com/content/8de00d12-8965-41e0-929a-76e80b1ada8e?syn-25a6b1a6=1",
-   "id": "3ee25253a2a3",
-   "first_seen": "2026-11-27T13:24:33.539509+00:00"
-  },
-  {
-   "title": "UK\u2019s taste for cow\u2019s milk sours as sales hit record low",
-   "summary": "Environmental and animal welfare concerns, and taste preferences, are behind rising popularity of vegan alternatives Has milk gotta lotta bottle? It may not have as much as it used to, with official data showing Britons are buying less cow\u2019s milk than at any point since records began. Guardian analysis of the government\u2019s family food survey shows the average person bought 1.8 pints (1,024ml) of cow\u2019s milk a week in 2024-25 \u2013 the lowest level in the record\u2019s 52-year history and less than half the amount of milk bought in 1974. Continue reading...",
-   "url": "https://www.theguardian.com/food/2026/nov/27/britain-cows-milk-sales-record-low-oat-almond",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-27T13:32:07+00:00",
-   "canon": "https://theguardian.com/food/2026/nov/27/britain-cows-milk-sales-record-low-oat-almond",
-   "id": "51e20f3127c3",
-   "first_seen": "2026-11-27T15:04:12.686582+00:00"
-  },
-  {
    "title": "Artificial intelligence usage is exploding, yet spending is stalling. Why a foundational rule of economics is breaking.",
    "summary": "For frontier model lab developers, the increased consumption of AI tokens (the means by which they get paid for their compute) is a positive. However, they don\u2019t seem to be generating revenues from it at the same rate.",
    "url": "https://www.marketwatch.com/story/artificial-intelligence-usage-is-exploding-yet-spending-is-stalling-why-a-foundational-rule-of-economics-is-breaking-9c7ad4b3?mod=mw_rss_topstories",
@@ -42,61 +9,6 @@
    "published": "2026-11-27T15:01:00+00:00",
    "canon": "https://marketwatch.com/story/artificial-intelligence-usage-is-exploding-yet-spending-is-stalling-why-a-foundational-rule-of-economics-is-breaking-9c7ad4b3?mod=mw_rss_topstories",
    "id": "f57abafdb2b7",
-   "first_seen": "2026-11-27T15:04:12.686582+00:00"
-  },
-  {
-   "title": "Renters are now a national political constituency that can influence elections",
-   "summary": "Renters backed Democrats 61% to 31% in the midterms, a 30-point margin, according to YouGov.",
-   "url": "https://www.marketwatch.com/story/renters-are-now-a-national-political-constituency-that-can-influence-elections-8f028445?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-27T13:30:00+00:00",
-   "canon": "https://marketwatch.com/story/renters-are-now-a-national-political-constituency-that-can-influence-elections-8f028445?mod=mw_rss_topstories",
-   "id": "fc09b62039c3",
-   "first_seen": "2026-11-27T15:04:12.686582+00:00"
-  },
-  {
-   "title": "Inflation and interest rates tracker: see how your country compares",
-   "summary": "Explore the latest data through interactive charts",
-   "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T13:39:05+00:00",
-   "canon": "https://ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-   "id": "f3242e37d84b",
-   "first_seen": "2026-11-27T15:04:12.686582+00:00"
-  },
-  {
-   "title": "The reforms the NHS needs (and those it doesn\u2019t)",
-   "summary": "Different age groups make totally different demands on healthcare \u2014 here\u2019s what I learnt in adapting how the London Ambulance Service responds",
-   "url": "https://www.ft.com/content/901cc148-f3ed-460b-b2ed-8024f9ddff1d",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T13:27:45+00:00",
-   "canon": "https://ft.com/content/901cc148-f3ed-460b-b2ed-8024f9ddff1d",
-   "id": "a6103001d165",
-   "first_seen": "2026-11-27T15:04:12.686582+00:00"
-  },
-  {
-   "title": "EU weighs tighter export controls to prevent battery waste going to China",
-   "summary": "\u2018Black mass\u2019 containing key minerals is often processed abroad and the extracted metals re-exported to Europe",
-   "url": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T13:26:26+00:00",
-   "canon": "https://ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65?syn-25a6b1a6=1",
-   "id": "905757813207",
-   "first_seen": "2026-11-27T15:04:12.686582+00:00"
-  },
-  {
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-27T14:00:00+00:00",
-   "canon": "https://ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "id": "cafb58003384",
    "first_seen": "2026-11-27T15:04:12.686582+00:00"
   },
   {
@@ -317,17 +229,6 @@
    "published": "2026-11-27T17:29:29+00:00",
    "canon": "https://ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398?syn-25a6b1a6=1",
    "id": "40001c795a11",
-   "first_seen": "2026-11-27T19:05:27.175036+00:00"
-  },
-  {
-   "title": "Former UK Supreme Court justice Jonathan Sumption: \u2018We never got back control\u2019",
-   "summary": "The barrister and medieval historian on the fragility of democracy, the folly of Brexit and why politicians need to learn from the past",
-   "url": "https://www.ft.com/content/97f1dda5-2219-4e14-a716-569aab163e08?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T12:30:04+00:00",
-   "canon": "https://ft.com/content/97f1dda5-2219-4e14-a716-569aab163e08?syn-25a6b1a6=1",
-   "id": "8407ea2674a9",
    "first_seen": "2026-11-27T19:05:27.175036+00:00"
   },
   {
@@ -14565,17 +14466,6 @@
    "first_seen": "2026-12-09T15:43:55.687995+00:00"
   },
   {
-   "title": "Liesman: Nvidia whiplash tests Kevin Warsh\u2019s push to read market signals",
-   "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-   "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-27T13:29:43+00:00",
-   "canon": "https://cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-   "id": "80ac52405082",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
    "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
    "summary": "Petco\u2019s stock is sinking after the company acknowledged that animal owners \u201cskipped nonessential tests\u201d and \u201cstretched the time between visits\u201d to the vet.",
    "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
@@ -17544,7 +17434,216 @@
    "canon": "https://ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
    "id": "e4c1e18431b1",
    "first_seen": "2026-12-11T12:29:56.550002+00:00"
+  },
+  {
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-11T13:53:36+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "id": "9b8e0bee4631",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "NHS contract with Palantir to cost three times original estimate",
+   "summary": "The original estimate was \u00a3163m over five years until 2029, but the NHS now expects to spend \u00a3570m.",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-11T13:44:53+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+   "id": "3aa2e6c00c5a",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+   "summary": "Reports online suggest hack carried out by group specialising in data theft with aim of gaining ransom payments Business live \u2013 latest updates The websites of three of Britain\u2019s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack. On Friday, the B&Q, Wickes and Travis Perkins websites were inaccessible for browsing or transactions, showing only holding messages. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-11T14:10:41+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+   "id": "5959ed208408",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "\u2018Disgraceful\u2019: Thames Water has spent \u00a3438m on fighting temporary nationalisation",
+   "summary": "Exclusive: Labour MP criticises huge sums spent on legal and other fees, which campaigner Feargal Sharkey says are an \u2018abomination\u2019 Business live \u2013 latest updates Thames Water has spent almost half a billion pounds on legal and other professional fees as it attempts to stave off special administration, it has emerged. The troubled water supplier has spent huge sums attempting to avoid the form of temporary nationalisation, in a move labelled an \u201cabomination\u201d by campaigners as Thames struggles under a nearly \u00a320bn debt pile, continues to pollute rivers and recently increased water bills . Conti",
+   "url": "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-11T13:58:52+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees",
+   "id": "a9a4e4ec864b",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "UK economy stalled in October as consumers faced higher energy costs",
+   "summary": "ONS figures show Britain\u2019s GDP remained flat after modest increase in previous month Business live \u2013 latest updates Britain\u2019s economy unexpectedly stalled in October despite a boom in AI-related activity, as households come under pressure amid the fallout from the war in the Middle East. Figures from the Office for National Statistics (ONS) showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists\u2019 forecasts for growth of 0.1%. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-11T07:01:21+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+   "id": "b3c53b3fdde5",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Burnham insists all funding options for BBC remain on the table",
+   "summary": "Exclusive: Prime minister responds to recent backlash and says government on verge of unveiling plans for corporation Andy Burnham has insisted that all options for funding the BBC remain on the table, including the merits of subscription models, as he said the government was on the verge of unveiling its plans for the corporation. Speaking to the Guardian, the prime minister said two weeks of attacks on the various plans being considered to rescue the broadcaster from its financial peril had been deployed by those with an \u201cagenda against the BBC\u201d. Continue reading...",
+   "url": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-11T13:08:15+00:00",
+   "canon": "https://theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+   "id": "65e65d687fd6",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-11T14:01:23+00:00",
+   "canon": "https://cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "id": "36aeb9b407fa",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+   "summary": "Nicky Hilton Rothschild has apologized for complaining about her nanny\u2019s order in \u2018lobster salad gate.\u2019 It still raises the question: how should you handle lunch with your boss?",
+   "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T14:39:00+00:00",
+   "canon": "https://marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+   "id": "f9e0a99e5902",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Gadi Eisenkot\u2019s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+   "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
+   "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T14:11:00+00:00",
+   "canon": "https://marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+   "id": "15f71aceb513",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Inside Texas\u2019 AI data center boom: 286 projects and zero customers",
+   "summary": "The majority of data centers reviewed by the operator of Texas\u2019 power grid have not secured any customers.",
+   "url": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T13:36:00+00:00",
+   "canon": "https://marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories",
+   "id": "665dd66d840a",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "A \u2018buyers strike\u2019 has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday\u2019s selloff.",
+   "summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill.",
+   "url": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T12:52:00+00:00",
+   "canon": "https://marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+   "id": "560b362a80a3",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Tyson Fury v Anthony Joshua: why the biggest British boxing match in years isn\u2019t on pay-per-view",
+   "summary": "The fight could be on for a new business model.",
+   "url": "https://theconversation.com/tyson-fury-v-anthony-joshua-why-the-biggest-british-boxing-match-in-years-isnt-on-pay-per-view-298654",
+   "source": "The Conversation Economy",
+   "tier": "analysis",
+   "published": "2026-12-11T14:50:57+00:00",
+   "canon": "https://theconversation.com/tyson-fury-v-anthony-joshua-why-the-biggest-british-boxing-match-in-years-isnt-on-pay-per-view-298654",
+   "id": "ca6de708e5e9",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Car bomb kills three senior military officers in Kyiv",
+   "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman",
+   "url": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T14:05:10+00:00",
+   "canon": "https://ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
+   "id": "a4052efce674",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Democrats are flirting with competence",
+   "summary": "Wiser heads recognise that the party\u2019s midterms victory was the first act in a two-part play",
+   "url": "https://www.ft.com/content/27e40d1b-0dab-4426-a410-e7e925d4fa37?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T14:00:01+00:00",
+   "canon": "https://ft.com/content/27e40d1b-0dab-4426-a410-e7e925d4fa37?syn-25a6b1a6=1",
+   "id": "e6873119d4f3",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Oil tumbles to four-month low over Iran peace hopes",
+   "summary": "Brent crude falls as much as 6% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
+   "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T13:33:22+00:00",
+   "canon": "https://ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+   "id": "930149292f57",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Swiss parliament delays crucial vote on UBS capital rules",
+   "summary": "Postponement of decision until at least March will prolong uncertainty for bank",
+   "url": "https://www.ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T13:11:34+00:00",
+   "canon": "https://ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144?syn-25a6b1a6=1",
+   "id": "befc4b052e1f",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Amphibious homes: the quest to help bolster flood resilience",
+   "summary": "As governments grapple with the effects of a more volatile climate, architects are exploring how to reset our relationship with water, creating test-bed homes for strategies that could be scaled up",
+   "url": "https://www.ft.com/content/ba78efc2-21b4-4035-80ed-016a1828116b",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T12:00:02+00:00",
+   "canon": "https://ft.com/content/ba78efc2-21b4-4035-80ed-016a1828116b",
+   "id": "c326eed82d1c",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Young people embrace powers of attorney after Covid mortality shock",
+   "summary": "Greater awareness of caring responsibilities and easier digital access have driven a boom in LPA applications",
+   "url": "https://www.ft.com/content/156983bd-8e49-4594-a932-b26086b30e91?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T12:00:02+00:00",
+   "canon": "https://ft.com/content/156983bd-8e49-4594-a932-b26086b30e91?syn-25a6b1a6=1",
+   "id": "e4506d3e2a9c",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
+  },
+  {
+   "title": "Britain and Europe need grand strategy, not micromanagement",
+   "summary": "We must work together to protect our interests in a world of much greater disorder",
+   "url": "https://www.ft.com/content/4699ae25-97a9-4f8f-b582-9b5a16e786a6",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T11:28:04+00:00",
+   "canon": "https://ft.com/content/4699ae25-97a9-4f8f-b582-9b5a16e786a6",
+   "id": "b37f4237cf8e",
+   "first_seen": "2026-12-11T14:52:51.093201+00:00"
   }
  ],
- "updated": "2026-12-11T12:29:56.550002+00:00"
+ "updated": "2026-12-11T14:52:51.093201+00:00"
 }
