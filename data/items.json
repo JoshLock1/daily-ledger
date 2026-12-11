@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "ECB Consumer Expectations Survey results \u2013 October 2026",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-27T09:00:00+00:00",
-   "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "id": "3f36a6739057",
-   "first_seen": "2026-11-27T09:16:38.480296+00:00"
-  },
-  {
-   "title": "Pizza history: AI agent\u2019s cardless purchase is a first for UK",
-   "summary": "Papa John\u2019s order was made without sharing bank security details \u2013 tech that could revolutionise shopping Retailers enter the unknown with AI shopping assistants on Black Friday An order of Papa John\u2019s margherita pizzas has become the first purchase in the UK to be made using an AI agent using cardless payment technology. The order of nine mini pizzas was made as part of the Financial Conduct Authority\u2019s (FCA) regulated sandbox trials to test the technology, using Lloyds Bank and payment specialist TrueLayer. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-27T09:53:11+00:00",
-   "canon": "https://theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-   "id": "be4fdb5ba2c7",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "Banks may pass on \u00a31.5bn tax rise to customers, warns Bank of England chief",
-   "summary": "Big lenders will aim to \u2018protect their earnings\u2019 amid temporary increase in corporation tax surcharge, says Andrew Bailey Business live \u2013 latest updates The governor of the Bank of England has warned that banks could look to pass on the \u00a31.5bn cost of Labour\u2019s increase to tax on their profits amid pressure on household finances. John Healey, the chancellor, used his first budget last month to temporarily increase the bank corporation tax surcharge from 3% to 6% for a 15 month period from January, with the proceeds to be used to fund \u201cbreathing space\u201d measures for households. Continue reading..",
-   "url": "https://www.theguardian.com/business/2026/nov/27/bank-tax-rise-customers-bank-of-england-andrew-bailey",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-27T10:10:29+00:00",
-   "canon": "https://theguardian.com/business/2026/nov/27/bank-tax-rise-customers-bank-of-england-andrew-bailey",
-   "id": "0ebcdb1c9987",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "Labour backs bill to stop lawsuits used to silence journalists and whistleblowers",
-   "summary": "Anti-Slapps campaigners criticise draft bill, saying process of dismissing claims will be challenging and costly The government is to back legislation aimed at preventing wealthy and powerful individuals using the courts to silence critics and curb free speech. The justice minister Sarah Sackman told parliament on Friday that Labour would support a private member\u2019s bill sponsored by the Conservative MP Sir John Whittingdale, who is spearheading the latest attempt to bring in anti-Slapp measures. Continue reading...",
-   "url": "https://www.theguardian.com/media/2026/nov/27/labour-backs-bill-lawsuits-journalists-whistleblowers-slapps",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-27T10:14:03+00:00",
-   "canon": "https://theguardian.com/media/2026/nov/27/labour-backs-bill-lawsuits-journalists-whistleblowers-slapps",
-   "id": "c9f82e739e74",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
    "title": "Stocks are poised for a Friday jump \u2014 right into a $100 billion wave of automated selling, Goldman Sachs warns",
    "summary": "Goldman Sachs traders say one big bout of selling is left for stocks this year by some trend-following trend funds.",
    "url": "https://www.marketwatch.com/story/stocks-are-poised-for-a-friday-jump-right-into-a-100-billion-wave-of-automated-selling-goldman-sachs-warns-aba6440f?mod=mw_rss_topstories",
@@ -67,50 +23,6 @@
    "first_seen": "2026-11-27T10:59:47.392523+00:00"
   },
   {
-   "title": "This investment strategist is 100% in cash \u2014 and warns that buying the Nasdaq dip is like catching a falling knife",
-   "summary": "Strategist Darius Dale\u2019s model portfolios both turned bearish earlier in the fall, with concerns about an overheating economy, too-hot inflation and upward pressure on interest rates. At some point, the market will start to discount an easing cycle and better conditions for risk-on, but not yet.",
-   "url": "https://www.marketwatch.com/story/this-investment-strategist-is-100-in-cash-and-warns-that-buying-the-nasdaq-dip-is-like-catching-a-falling-knife-64f5b233?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-27T10:37:00+00:00",
-   "canon": "https://marketwatch.com/story/this-investment-strategist-is-100-in-cash-and-warns-that-buying-the-nasdaq-dip-is-like-catching-a-falling-knife-64f5b233?mod=mw_rss_topstories",
-   "id": "0b63f5a046e1",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "The AI stock crash is mostly over, JPMorgan says \u2014 but a worse phase could be coming in 2027",
-   "summary": "The crash in artificial-intelligence stocks has just about run its course, but a worse phase could be in store for next year, say JPMorgan\u2019s European quant team.",
-   "url": "https://www.marketwatch.com/story/the-ai-stock-crash-is-mostly-over-jpmorgan-says-but-a-worse-phase-could-be-coming-in-2027-fa769fbd?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-27T10:32:00+00:00",
-   "canon": "https://marketwatch.com/story/the-ai-stock-crash-is-mostly-over-jpmorgan-says-but-a-worse-phase-could-be-coming-in-2027-fa769fbd?mod=mw_rss_topstories",
-   "id": "854b29d5f372",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my children through the same ordeal?",
-   "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for clearing out your house.",
-   "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-27T10:15:00+00:00",
-   "canon": "https://marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "id": "b6034afdedc4",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "Hollywood Hills home of the late Presley Gerber listed for $3.6 million, 2 months after his death",
-   "summary": "Presley Gerber\u2019s Hollywood Hills home has hit the market for $3.59 million, less than two months after the model\u2019s death at age 27.",
-   "url": "https://www.marketwatch.com/story/hollywood-hills-home-of-the-late-presley-gerber-listed-for-3-6-million-2-months-after-his-death-92497183?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-27T09:59:00+00:00",
-   "canon": "https://marketwatch.com/story/hollywood-hills-home-of-the-late-presley-gerber-listed-for-3-6-million-2-months-after-his-death-92497183?mod=mw_rss_topstories",
-   "id": "1492ef3e46ff",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
    "title": "Indonesia arrests three over alleged market manipulation",
    "summary": "Move follows MSCI\u2019s threat to downgrade country to standalone market status",
    "url": "https://www.ft.com/content/50626b00-6d7b-47ac-b1f2-4b150ff9417e?syn-25a6b1a6=1",
@@ -130,50 +42,6 @@
    "published": "2026-11-27T10:54:25+00:00",
    "canon": "https://ft.com/content/bc44826f-2c9c-4f3e-a065-72e64d14ee84?syn-25a6b1a6=1",
    "id": "1d6b84e38a42",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "92 Labour MPs call for Rosebank oilfield to be rejected",
-   "summary": "Letter addressed to prime minister says approving the project would \u2018permanently damage our climate credentials\u2019",
-   "url": "https://www.ft.com/content/76befc28-cba3-4c9b-bdc3-cced4b304ab1?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T10:21:13+00:00",
-   "canon": "https://ft.com/content/76befc28-cba3-4c9b-bdc3-cced4b304ab1?syn-25a6b1a6=1",
-   "id": "2b5fad41f4a4",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "Ladbrokes owner to settle Australia money laundering case",
-   "summary": "Entain agrees preliminary settlement with financial crimes watchdog for $124mn over breaches of rules ahead of court hearing",
-   "url": "https://www.ft.com/content/5fe8a858-6ed2-40f0-a0f3-e8742b7656aa?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T09:51:44+00:00",
-   "canon": "https://ft.com/content/5fe8a858-6ed2-40f0-a0f3-e8742b7656aa?syn-25a6b1a6=1",
-   "id": "62f4f666fbb9",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "UK Department for Work and Pensions hit by cyber incident",
-   "summary": "Agency says it has taken some online services down but regular pension and benefit payments are not affected",
-   "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T09:32:47+00:00",
-   "canon": "https://ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-   "id": "aa7684cab564",
-   "first_seen": "2026-11-27T10:59:47.392523+00:00"
-  },
-  {
-   "title": "How do you solve a problem like the Met?",
-   "summary": "Narrowing the focus of the UK\u2019s largest police force may be the key triumph of Shabana Mahmood\u2019s reforms",
-   "url": "https://www.ft.com/content/c9aefc31-fedc-489a-8b77-0547d7f6f29f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-27T09:30:05+00:00",
-   "canon": "https://ft.com/content/c9aefc31-fedc-489a-8b77-0547d7f6f29f?syn-25a6b1a6=1",
-   "id": "cebd2bbc1687",
    "first_seen": "2026-11-27T10:59:47.392523+00:00"
   },
   {
@@ -17555,7 +17423,95 @@
    "canon": "https://ft.com/content/bff76e92-00c7-475f-b9a0-81e00d390d21?syn-25a6b1a6=1",
    "id": "eece9fafd1e2",
    "first_seen": "2026-12-11T08:58:58.154450+00:00"
+  },
+  {
+   "title": "Lewis Hamilton\u2019s collision course with Elon Musk sets a much-needed example for us | Emma John",
+   "summary": "It\u2019s tempting to feel sceptical in mirror-maze of hypocrisy, but F1 star has presented an invitation well worth taking up Motor racing has never been a particularly relatable sport. Overtaking traffic like Kimi Antonelli is, thankfully, something that society tends not to tolerate. But the speeds, and the dangers, are only half of the issue. Racing cars is a ruinously expensive hobby, and its professional tiers are notoriously inaccessible to all but the already wealthy. Formula One, whose billionaires\u2019 boys club vibe so long made it seem aloof, outdated and just a bit gross, suddenly seems po",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-11T08:00:09+00:00",
+   "canon": "https://theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
+   "id": "e242feffdaee",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
+  },
+  {
+   "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+   "summary": "\u201cJurassic World\u201d star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million\u2014nearly $3 million under their initial asking price.",
+   "url": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T10:02:00+00:00",
+   "canon": "https://marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+   "id": "5e1b2e932e7c",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
+  },
+  {
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+   "summary": "\u201cMy wife loves it and calls it her happy place.\u201d",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T10:00:00+00:00",
+   "canon": "https://marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "id": "250027d33549",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
+  },
+  {
+   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "summary": "Recession risks are still underpriced by the market \u2014 and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+   "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-11T09:32:00+00:00",
+   "canon": "https://marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+   "id": "fdb0a7c01fd4",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
+  },
+  {
+   "title": "Businessman linked to coal baron becomes Indonesia\u2019s vice-president",
+   "summary": "Parliament appoints Andi Amran Sulaiman, a close ally of President Prabowo Subianto",
+   "url": "https://www.ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T10:13:00+00:00",
+   "canon": "https://ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?syn-25a6b1a6=1",
+   "id": "2caecd9d660a",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
+  },
+  {
+   "title": "Bessent\u2019s market interventions fade as investors bet against \u2018the house\u2019",
+   "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+   "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T09:45:00+00:00",
+   "canon": "https://ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+   "id": "0ff91d9af151",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
+  },
+  {
+   "title": "Government reviews must recognise that not every concern is equal",
+   "summary": "\u2018Co-production\u2019 approach to policy probes leads to recommendations that inevitably founder when they have to be implemented",
+   "url": "https://www.ft.com/content/6c6dd604-43e7-4803-965d-10c0c914a67f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-11T09:30:01+00:00",
+   "canon": "https://ft.com/content/6c6dd604-43e7-4803-965d-10c0c914a67f?syn-25a6b1a6=1",
+   "id": "f143fd176df3",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
+  },
+  {
+   "title": "New rules ensure safeguards for insurers\u2019 use of funded reinsurance",
+   "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers\u2019 balance sheets.",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "source": "Bank of England News",
+   "tier": "primary",
+   "published": "2026-12-11T10:00:00+00:00",
+   "canon": "https://bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+   "id": "9ae23cb48356",
+   "first_seen": "2026-12-11T10:45:55.333791+00:00"
   }
  ],
- "updated": "2026-12-11T08:58:58.154450+00:00"
+ "updated": "2026-12-11T10:45:55.333791+00:00"
 }
