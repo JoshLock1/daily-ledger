@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-   "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday, with many still appearing to be offline 24 hours later. A spokesperson confirmed the attack on Saturday afternoon, adding: \u201cAlongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-28T16:46:36+00:00",
-   "canon": "https://theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-   "id": "90eb29f1066e",
-   "first_seen": "2026-11-28T18:58:44.437684+00:00"
-  },
-  {
    "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who\u2019s right?",
    "summary": "\u201cWe have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.\u201d",
    "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
@@ -17830,7 +17819,51 @@
    "canon": "https://ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
    "id": "7920fa6ffe51",
    "first_seen": "2026-12-12T16:10:25.443804+00:00"
+  },
+  {
+   "title": "Lego owner set to take over UK theme park giant",
+   "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+   "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-12T07:25:38+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+   "id": "29f56eb7e0a8",
+   "first_seen": "2026-12-12T18:04:48.859400+00:00"
+  },
+  {
+   "title": "Manchester City may have avoided paying up to \u00a358m tax, analysis suggests",
+   "summary": "Thinktank claims club\u2019s \u00a310m-a-year payments to players for \u2018image rights\u2019 were largely disguised wages Manchester City may have avoided paying as much as \u00a358m of tax in just eight seasons, according to expert analysis. The club is facing investigations into its finances, and Andy Burnham has faced questions for the number of meetings he had with officials while he was the mayor of Greater Manchester. Continue reading...",
+   "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-12T16:17:01+00:00",
+   "canon": "https://theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+   "id": "329bedfff8ff",
+   "first_seen": "2026-12-12T18:04:48.859400+00:00"
+  },
+  {
+   "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+   "summary": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every throw of the dice. Across parts of the economy \u2013 from fixed energy tariffs to home loans \u2013 industries have been built around consumers\u2019 desire to bet on a deal coming good. Consumers look to price comparison websites and artificial intelligence as they attempt to make informed decisions on deals staked on future market moves. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-12T16:00:38+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+   "id": "dcffc8c0b804",
+   "first_seen": "2026-12-12T18:04:48.859400+00:00"
+  },
+  {
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-12T16:00:01+00:00",
+   "canon": "https://cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "id": "701fc298f91a",
+   "first_seen": "2026-12-12T18:04:48.859400+00:00"
   }
  ],
- "updated": "2026-12-12T16:10:25.443804+00:00"
+ "updated": "2026-12-12T18:04:48.859400+00:00"
 }
