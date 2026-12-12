@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Being scammed is 'such a challenge to overcome'",
-   "summary": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-28T15:05:00+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
-   "id": "8f03d13167f8",
-   "first_seen": "2026-11-28T16:56:36.162878+00:00"
-  },
-  {
-   "title": "How Burnham\u2019s 10-year plan can turn more happiness into higher growth",
-   "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc refreshing the idea of a modern, \u201ccradle to grave\u201d welfare state, the document will, according to some sources, define what the state can do for young people, those in middle age, and older people. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-28T16:00:43+00:00",
-   "canon": "https://theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-   "id": "f292c8e71d0b",
-   "first_seen": "2026-11-28T16:56:36.162878+00:00"
-  },
-  {
-   "title": "China-friendly candidate clings on to power in Taipei mayoral race",
-   "summary": "The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president\u2019s re-election hopes",
-   "url": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-28T14:50:41+00:00",
-   "canon": "https://ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1",
-   "id": "bc1818ef51d1",
-   "first_seen": "2026-11-28T16:56:36.162878+00:00"
-  },
-  {
    "title": "Department for Work and Pensions confirms cyber-attack on its systems",
    "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Friday, with many still appearing to be offline 24 hours later. A spokesperson confirmed the attack on Saturday afternoon, adding: \u201cAlongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to",
    "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
@@ -17852,7 +17819,18 @@
    "canon": "https://ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
    "id": "7a0d28a4e742",
    "first_seen": "2026-12-12T14:31:02.205202+00:00"
+  },
+  {
+   "title": "Belgian government collapses over budget crisis",
+   "summary": "Prime Minister Bart De Wever\u2019s resignation is accepted by King Philippe",
+   "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-12T14:19:49+00:00",
+   "canon": "https://ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+   "id": "7920fa6ffe51",
+   "first_seen": "2026-12-12T16:10:25.443804+00:00"
   }
  ],
- "updated": "2026-12-12T14:31:02.205202+00:00"
+ "updated": "2026-12-12T16:10:25.443804+00:00"
 }
