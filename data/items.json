@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who\u2019s right?",
-   "summary": "\u201cWe have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.\u201d",
-   "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-28T18:15:00+00:00",
-   "canon": "https://marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-   "id": "dfcaf00dcbaf",
-   "first_seen": "2026-11-28T18:58:44.437684+00:00"
-  },
-  {
-   "title": "Police target Le Pen aide in probe over judicial leaks",
-   "summary": "French far-right leader has denied involvement in allegations that her party received confidential government information",
-   "url": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-28T19:01:25+00:00",
-   "canon": "https://ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
-   "id": "f320e78a8f6c",
-   "first_seen": "2026-11-28T20:54:54.658111+00:00"
-  },
-  {
-   "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-   "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
-   "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-28T18:05:51+00:00",
-   "canon": "https://ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-   "id": "5f6cc0446dde",
-   "first_seen": "2026-11-28T20:54:54.658111+00:00"
-  },
-  {
    "title": "What do people think of Translink's off-peak discount ending?",
    "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
    "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
@@ -17863,7 +17830,29 @@
    "canon": "https://cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
    "id": "701fc298f91a",
    "first_seen": "2026-12-12T18:04:48.859400+00:00"
+  },
+  {
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-12T18:00:01+00:00",
+   "canon": "https://cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "id": "96d16fc56452",
+   "first_seen": "2026-12-12T19:18:33.100997+00:00"
+  },
+  {
+   "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+   "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+   "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-12T17:11:14+00:00",
+   "canon": "https://ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+   "id": "7ec8ee963702",
+   "first_seen": "2026-12-12T19:18:33.100997+00:00"
   }
  ],
- "updated": "2026-12-12T18:04:48.859400+00:00"
+ "updated": "2026-12-12T19:18:33.100997+00:00"
 }
