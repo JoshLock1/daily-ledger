@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Nvidia\u2019s governance back in spotlight as Huang heads to Washington",
-   "summary": "Chipmaker\u2019s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
-   "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-29T18:15:03+00:00",
-   "canon": "https://ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
-   "id": "e059096d78c9",
-   "first_seen": "2026-11-29T20:56:51.517132+00:00"
-  },
-  {
    "title": "Far right wins chance to join Spanish government as S\u00e1nchez concedes defeat",
    "summary": "Conservative People\u2019s Party and populist Vox on course to secure parliamentary majority in election that ends eight years of Socialist rule",
    "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
@@ -17984,7 +17973,62 @@
    "canon": "https://ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1",
    "id": "7b80c347a5ad",
    "first_seen": "2026-12-13T18:06:56.094990+00:00"
+  },
+  {
+   "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+   "summary": "Chancellor says Britain in discussions with alliance as he prepares pathway to 3.5% of GDP on defence by 2035 John Healey has indicated that the UK could seek to redefine spending on defence as it prepares to set a pathway to meeting the Nato target of 3.5% of gross domestic product by 2035. The chancellor said Britain was having discussions with the western defence alliance about the level, nature and definition of spending. Continue reading...",
+   "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-13T18:00:10+00:00",
+   "canon": "https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+   "id": "14a1362c438b",
+   "first_seen": "2026-12-13T20:22:35.010322+00:00"
+  },
+  {
+   "title": "How to mitigate the impact of datacentres | Letters",
+   "summary": "Philip Oliver points to some solutions to the problems caused by datacentres, while Elizabeth Grist questions the idea that humanity needs them John Harris recites the familiar objections to datacentres ( As datacentres multiply, so does the people\u2019s anger. The rebellion I witnessed is just the start, 6 December ). Where are the solutions? In Falun, Sweden, a datacentre is built largely from timber and runs on renewables . Scotland generated a record 38.5 TWh of renewable electricity last year, far more than it uses, yet over 10 TWh of British wind power, almost all of it Scottish, was switche",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-13T17:56:30+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+   "id": "7cde3e7fb7ec",
+   "first_seen": "2026-12-13T20:22:35.010322+00:00"
+  },
+  {
+   "title": "Burnham and Costa will not boycott Putin video call at G20 summit",
+   "summary": "UK prime minister and European Council president intend to stay in the room and \u2018call out\u2019 Russia\u2019s full-scale invasion of Ukraine",
+   "url": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-13T20:00:07+00:00",
+   "canon": "https://ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
+   "id": "03fbae5f833b",
+   "first_seen": "2026-12-13T20:22:35.010322+00:00"
+  },
+  {
+   "title": "National leaders head to Miami",
+   "summary": "G20 summit kicks off in Florida, Lutnick to be grilled on Nvidia, inflation stations",
+   "url": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-13T18:15:08+00:00",
+   "canon": "https://ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
+   "id": "c785ac632061",
+   "first_seen": "2026-12-13T20:22:35.010322+00:00"
+  },
+  {
+   "title": "UK lobbies Nato to broaden definition of defence spending",
+   "summary": "Treasury explores whether state-backed investments in military suppliers can count towards alliance\u2019s 2035 target",
+   "url": "https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-13T18:00:07+00:00",
+   "canon": "https://ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1",
+   "id": "8b9344da3ba1",
+   "first_seen": "2026-12-13T20:22:35.010322+00:00"
   }
  ],
- "updated": "2026-12-13T18:06:56.094990+00:00"
+ "updated": "2026-12-13T20:22:35.010322+00:00"
 }
