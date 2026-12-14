@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Anthropic to announce it has cracked advanced data protection encryption",
-   "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic\u2019s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Guardian understands. The revelation came as the $1.3tn (\u00a31tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI b",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T18:30:45+00:00",
-   "canon": "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "id": "f4035bcc72c4",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
    "title": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
    "summary": "PM says UK\u2019s G20 presidency should be \u2018a line in the sand\u2019, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create \u201csignificant harm\u201d, the prime minister has warned, after his own advisers predicted the technology is set to outstrip human control. It also emerged on Monday that a cyber-attack which brought down parts of the UK welfare system was AI-enabled. Signalling a new urgency from Downing Street to tackle risks from fast-advancing AI, Andy Burnham said it was time to \u201cdraw a line in the sand\u201d and called for global action to make c",
    "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
@@ -34,61 +23,6 @@
    "first_seen": "2026-11-30T20:07:05.670437+00:00"
   },
   {
-   "title": "Residents claim victory as \u2018monster\u2019 UK warehouse is blocked from expanding",
-   "summary": "Whistl faces restrictions on Greater Manchester hub after campaigners said noise was causing \u2018catastrophic\u2019 impact Residents who fought a legal challenge against a \u201cmonster\u201d warehouse metres from their homes have declared victory after the distribution firm Whistl was blocked from expanding its operations. Concerns about an 18-metre-high \u201cmegashed\u201d in the village of Astley in Greater Manchester were examined by Great Britain\u2019s traffic commission at a public inquiry last month. Continue reading...",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/astley-whistl-warehouse-blocked-expanding-operations-greater-manchester",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T18:00:00+00:00",
-   "canon": "https://theguardian.com/uk-news/2026/nov/30/astley-whistl-warehouse-blocked-expanding-operations-greater-manchester",
-   "id": "c907510f2272",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Vistry\u2019s muddle-through strategy hits a wall. A summer fundraising would have been safer | Nils Pratley",
-   "summary": "The roof has fallen in at the beleaguered housebuilder, whose share price is down 75% in a day. The board was guilty of over-optimism Back in July, the new-ish chief executive of Vistry reckoned self-help measures would allow the beleaguered housebuilder \u2013 owner of the Bovis and Countryside brands \u2013 to get by without having to conduct emergency repairs to its balance sheet. By September, Adam Daniels was more convinced than ever. \u201cWe are committed to entering 2027 on the right footing and, following the actions taken, do not anticipate any need to raise equity,\u201d he declared cheerfully. Continu",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T18:24:27+00:00",
-   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
-   "id": "e31972ce1bd3",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
-   "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic to announce it has cracked advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a \u201cbombshell\u201d revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. Now, new details have emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic. Continue reading...",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T19:13:30+00:00",
-   "canon": "https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-   "id": "3f8f1e64fb86",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Welcome to the liaison committee, home to Andy Burnham\u2019s cosy AI apocalypse | John Crace",
-   "summary": "In a remarkably polite committee hearing, the prime minister insisted he didn\u2019t want to alarm anyone, having done just that Sometimes the liaison committee is as interesting for what doesn\u2019t get asked as for what does. You might have thought this super-committee, made up of the chairs of the various select committees, would have had plenty of questions for their first-ever session with the new prime minister. After all, it\u2019s been a busy four months for Andy Burnham. But no one seemed too keen to ask anything about the government\u2019s ambitions for its reset with the EU. Nor to inquire on reports ",
-   "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T19:12:22+00:00",
-   "canon": "https://theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
-   "id": "5f01b7583fa2",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "How well can Andy Burnham handle a 90-minute grilling from MPs? | Politics Weekly",
-   "summary": "Andy Burnham will, for the first time, face scrutiny from 12 MPs on the liaison committee. Sometimes these hearings can produce fiery back-and-forths as the PM is pushed for details of policies. After being under fire for his relationship with TikTok influencers and his curated media appearances, could this be the moment when Andy Burnham crumbles under pressure? And as Peter Mandelson is back in the news, Pippa explains what\u2019s in the latest set of Mandelson files, and why it matters Continue reading...",
-   "url": "https://www.theguardian.com/politics/video/2026/nov/30/how-well-can-andy-burnham-handle-a-90-minute-grilling-from-mps-politics-weekly",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T18:24:39+00:00",
-   "canon": "https://theguardian.com/politics/video/2026/nov/30/how-well-can-andy-burnham-handle-a-90-minute-grilling-from-mps-politics-weekly",
-   "id": "550cdf5054de",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
    "title": "Bond traders are betting on more Fed rate hikes beyond December",
    "summary": "Friday\u2019s jobs report for November and a more stable backdrop for stocks could open the door to more Fed rate hikes",
    "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
@@ -108,39 +42,6 @@
    "published": "2026-11-30T19:47:00+00:00",
    "canon": "https://marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
    "id": "085fc1e6b234",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "New proposal \u2018would fundamentally change Medicare as we now know it\u2019",
-   "summary": "Some seniors would be auto-enrolled in Medicare Advantage under Trump administration plan",
-   "url": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T19:19:00+00:00",
-   "canon": "https://marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
-   "id": "c9fdf2a38f68",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Bloom Energy\u2019s stock could more than double from here, this analyst says",
-   "summary": "More regulation is not necessarily a negative for Bloom, according to UBS.",
-   "url": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T18:24:00+00:00",
-   "canon": "https://marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-   "id": "599f53154af8",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "This chip stock is Morgan Stanley\u2019s new top pick \u2014 after Nvidia got the boot",
-   "summary": "Broadcom\u2019s stock has had a rough year, but Morgan Stanley thinks it could rally more than 50% from current levels.",
-   "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T18:05:00+00:00",
-   "canon": "https://marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
-   "id": "63652fda184f",
    "first_seen": "2026-11-30T20:07:05.670437+00:00"
   },
   {
@@ -174,39 +75,6 @@
    "published": "2026-11-30T19:28:24+00:00",
    "canon": "https://ft.com/content/9b7e22a0-abbe-4929-ac11-dd3e754b7021?syn-25a6b1a6=1",
    "id": "88274ed2c842",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Spain\u2019s conservatives need to hold the line against Vox",
-   "summary": "Ousting S\u00e1nchez is not a mandate for radical nationalism or defiance of the EU",
-   "url": "https://www.ft.com/content/46322e64-6180-43e6-8c87-72b1d4324887?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T18:13:50+00:00",
-   "canon": "https://ft.com/content/46322e64-6180-43e6-8c87-72b1d4324887?syn-25a6b1a6=1",
-   "id": "5ba8babd227f",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "GCSE exam time will be cut 10% to reduce students\u2019 stress",
-   "summary": "Many English 16-year-olds spend between 24 and 31 hours in external exams, roughly twice as long as those in Canada, New Zealand or Ireland",
-   "url": "https://www.ft.com/content/31dba5f2-82ea-4745-9cef-d0dd5c77ef46?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T17:59:11+00:00",
-   "canon": "https://ft.com/content/31dba5f2-82ea-4745-9cef-d0dd5c77ef46?syn-25a6b1a6=1",
-   "id": "0a0e9977806e",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Meat is getting more expensive\u2014except pork",
-   "summary": "Pigs no longer bring home the bacon",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-11-30T19:14:44+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
-   "id": "8585bc689376",
    "first_seen": "2026-11-30T20:07:05.670437+00:00"
   },
   {
@@ -17918,7 +17786,161 @@
    "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
    "id": "aee64a6cfb5f",
    "first_seen": "2026-12-14T17:41:04.753132+00:00"
+  },
+  {
+   "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+   "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India\u2019s largest airline cancelled 287 flights Microsoft service outages in India and western Europe hit business operations and forced India\u2019s largest airline to cancel nearly 300 flights on Monday. In India, the tech giant\u2019s Azure cloud computing service suffered outages. In Europe, \u201cnetwork-level issues\u201d affected Microsoft\u2019s 365 services, which include Word, Teams, PowerPoint, and Outlook, according to a statement from the company. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T18:26:54+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+   "id": "7593a79493a9",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
+   "summary": "Despite offer of unusually high rate of interest, struggling company unable to raise the \u00a3250m it was seeking The debt-laden utility company South East Water has shelved a fundraising plan for the second time in three months after investors balked at the regulatory uncertainty facing the UK water industry. The company was aiming to raise \u00a3250m by the end of Monday after warning of \u201cmaterial uncertainty\u201d over its finances earlier this year. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T18:50:08+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+   "id": "3a2d64e2a53e",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+   "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank. The design \u2013 which features birds and rivers on one side of the notes and the buildings of the EU\u2019s main political, legal and financial institutions on the other \u2013 was the \u201coverwhelming choice\u201d of the almost 10 million people who took part in a survey, the ECB\u2019s presiden",
+   "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T18:13:02+00:00",
+   "canon": "https://theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+   "id": "862cccd59549",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "The question for Burnham after BP\u2019s exit: how many barrels do you want from the North Sea? | Nils Pratley",
+   "summary": "Despite the politics around the area\u2019s oil and gas production, there are still other companies capable of managing it BP announces $3.6bn deal to exit North Sea after more than 60 years The surprise, perhaps, is that BP waited so long to sell its North Sea oil and gas assets . Most of the rest of the Big Oil brigade quit years ago, or shoved their operations into joint ventures. The unsentimental explanation offered by the BP chief executive, Meg O\u2019Neill \u2013 that the business \u201cdoesn\u2019t compete for capital\u201d within a global portfolio \u2013 could have been given by her two predecessors. John Underhill, ",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T19:04:35+00:00",
+   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+   "id": "a6cb651c8504",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI\u2019s conquest of the world of work | Gaby Hinsliff",
+   "summary": "Youngsters are being frozen out of the job market. Yet the party of organised labour is doing precious little to help them Imagine a future where a lone entrepreneur can make billions without ever employing another fellow human, by controlling swarms of AI agents. Or if that\u2019s not dystopian enough for you, then imagine super-intelligent AIs running their own companies, hiring lowly humans only when strictly necessary \u2013 maybe to lobby politicians on the boss\u2019s behalf. Continue reading...",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T18:13:09+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
+   "id": "cdcff47c3ccd",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Is it last orders for getting a round in at the pub? | Letters",
+   "summary": "Readers respond to an article by Morwenna Ferrier in which she explores why almost half of UK pub-goers now prefer to buy their own drinks I agree that four people is ideal for a round ( The death of the round: is this the end of British pub culture?, 9 December ). In 1980, four of us were whiling away a glorious afternoon in a Crete bar. After three rounds, someone suggested returning to the beach. My mate Eric was horrified, memorably saying: \u201cWe can\u2019t go yet, we haven\u2019t had a square round!\u201d Needless to say, we didn\u2019t need much persuasion to square the round circle. Andrew Keeley Warrington,",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/is-it-last-orders-for-getting-a-round-in-at-the-pub",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T17:49:31+00:00",
+   "canon": "https://theguardian.com/lifeandstyle/2026/dec/14/is-it-last-orders-for-getting-a-round-in-at-the-pub",
+   "id": "5aaecedccc44",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Feeling checked out at work? Here\u2019s how to get your spark back.",
+   "summary": "U.S. worker engagement fell to 29% this year \u2014 the lowest it\u2019s been since 2011.",
+   "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T19:19:00+00:00",
+   "canon": "https://marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+   "id": "258561436f64",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Subprime d\u00e9j\u00e0 vu? BofA sees 2008-style risks building amid the AI boom.",
+   "summary": "A bear market would cut the value of stocks held by U.S. residents by roughly $25 trillion, J.P. Morgan Asset Management said.",
+   "url": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T19:15:00+00:00",
+   "canon": "https://marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
+   "id": "2ef77951d86f",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+   "summary": "Targets have ranged from state unemployment systems to NASA",
+   "url": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T19:07:00+00:00",
+   "canon": "https://marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+   "id": "198e218f4847",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
+   "summary": "The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and what the market is missing about Meta",
+   "url": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T18:45:00+00:00",
+   "canon": "https://marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
+   "id": "8317bddd5b72",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake",
+   "summary": "Wall Street\u2019s colourful bank chief takes a stake in private members\u2019 club",
+   "url": "https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T18:52:30+00:00",
+   "canon": "https://ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1",
+   "id": "2ad0f94a9bd9",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Wall Street banks bullish on Anthropic as quiet period ends",
+   "summary": "A total of 46 out of 50 lenders and research groups open coverage with \u2018buy\u2019 ratings",
+   "url": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T18:30:36+00:00",
+   "canon": "https://ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+   "id": "fa7cccd8eef3",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Where globalisation is still alive and well",
+   "summary": "Anti-globalism is making political advances, but commerce tells another story",
+   "url": "https://www.ft.com/content/657eaceb-9323-43a6-9e97-bd1751f9f22f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T18:10:26+00:00",
+   "canon": "https://ft.com/content/657eaceb-9323-43a6-9e97-bd1751f9f22f?syn-25a6b1a6=1",
+   "id": "3b9bb2abca10",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "UK waters down green jet fuel rules after airline lobbying",
+   "summary": "Government says it \u2018will continue our work with industry to deliver on our ambitions to reach 10% sustainable fuel by 2030\u2019",
+   "url": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T18:06:22+00:00",
+   "canon": "https://ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
+   "id": "acb8f011ef6a",
+   "first_seen": "2026-12-14T19:28:20.435217+00:00"
   }
  ],
- "updated": "2026-12-14T17:41:04.753132+00:00"
+ "updated": "2026-12-14T19:28:20.435217+00:00"
 }
