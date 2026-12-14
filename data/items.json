@@ -1,83 +1,6 @@
 {
  "items": [
   {
-   "title": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
-   "summary": "PM says UK\u2019s G20 presidency should be \u2018a line in the sand\u2019, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create \u201csignificant harm\u201d, the prime minister has warned, after his own advisers predicted the technology is set to outstrip human control. It also emerged on Monday that a cyber-attack which brought down parts of the UK welfare system was AI-enabled. Signalling a new urgency from Downing Street to tackle risks from fast-advancing AI, Andy Burnham said it was time to \u201cdraw a line in the sand\u201d and called for global action to make c",
-   "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T19:44:56+00:00",
-   "canon": "https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-   "id": "69f516168c91",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Labour on collision course with unions as workers face real-terms pay cut next year",
-   "summary": "Treasury wants to limit public sector pay awards to 2.4% for 2027-28 and says bigger increase could mean cuts to services Labour is on a collision course with unions over public sector pay after it emerged that millions of workers face real-terms wage cuts next year, at a time when many are already struggling with the cost of living. The chancellor, John Healey, wants to limit pay increases for workers including nurses, prison officers and local government staff to 2.4% in 2027-8, saying that higher awards could put frontline services at risk. Continue reading...",
-   "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T19:55:48+00:00",
-   "canon": "https://theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
-   "id": "487d3704f207",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Bond traders are betting on more Fed rate hikes beyond December",
-   "summary": "Friday\u2019s jobs report for November and a more stable backdrop for stocks could open the door to more Fed rate hikes",
-   "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T20:03:00+00:00",
-   "canon": "https://marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
-   "id": "ef3d1d8a1099",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
-   "summary": "Elon Musk doesn\u2019t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
-   "url": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T19:47:00+00:00",
-   "canon": "https://marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-   "id": "085fc1e6b234",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Board of Peace says \u2018International Stablisation Force\u2019 to enter Gaza",
-   "summary": "Peacekeepers could deploy to the territory as soon as January after months of delays",
-   "url": "https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T19:46:48+00:00",
-   "canon": "https://ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677?syn-25a6b1a6=1",
-   "id": "5405e49f333d",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Analysts\u2019 views: 2027 rate paths moved up in November",
-   "summary": "Our November consensus showed forecasters expect higher rate paths for Federal Reserve and Bank of England than in October",
-   "url": "https://www.ft.com/content/c02f0314-ed34-465e-a045-86b3c5cd7334",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T19:33:15+00:00",
-   "canon": "https://ft.com/content/c02f0314-ed34-465e-a045-86b3c5cd7334",
-   "id": "64ce87fa71ed",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
-   "title": "Netflix hires ex-Warner Bros executives to lead new film production unit",
-   "summary": "Pam Abdy and Mike De Luca to join streaming group as it seeks to boost revenue growth and recapture viewer attention",
-   "url": "https://www.ft.com/content/9b7e22a0-abbe-4929-ac11-dd3e754b7021?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T19:28:24+00:00",
-   "canon": "https://ft.com/content/9b7e22a0-abbe-4929-ac11-dd3e754b7021?syn-25a6b1a6=1",
-   "id": "88274ed2c842",
-   "first_seen": "2026-11-30T20:07:05.670437+00:00"
-  },
-  {
    "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
    "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday\u2019s cybersecurity rally.",
    "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
@@ -339,17 +262,6 @@
    "published": "2026-12-01T05:01:13+00:00",
    "canon": "https://theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
    "id": "0c081ae9bc34",
-   "first_seen": "2026-12-01T09:43:11.469877+00:00"
-  },
-  {
-   "title": "Italian court fines Netflix over movie joke about Michelangelo\u2019s David\u2019s penis",
-   "summary": "Court orders streamer to pay over \u20ac400,000 for comment in Michael Bay thriller 6 Underground, starring Ryan Reynolds A Florence court has ordered Netflix to pay more than \u20ac400,000 to Italy\u2019s ministry of culture over an allegedly crude joke made in a film about the size of the penis on Michelangelo\u2019s famous sculpture, David. The dispute centred on a digitised car chase scene in the centre of Florence in the 2019 action thriller 6 Underground, starring Ryan Reynolds, during which the actors speed through the Galleria d\u2019Accademia, make a brief stop by the 17ft marble sculpture and joke about Davi",
-   "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T19:45:38+00:00",
-   "canon": "https://theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
-   "id": "76c196715dde",
    "first_seen": "2026-12-01T09:43:11.469877+00:00"
   },
   {
@@ -17940,7 +17852,62 @@
    "canon": "https://ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
    "id": "acb8f011ef6a",
    "first_seen": "2026-12-14T19:28:20.435217+00:00"
+  },
+  {
+   "title": "Ben Jennings on Andy Burnham at the G20 \u2013 cartoon",
+   "summary": "Continue reading...",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/14/ben-jennings-andy-burnham-g20-cartoon",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T18:22:49+00:00",
+   "canon": "https://theguardian.com/commentisfree/picture/2026/dec/14/ben-jennings-andy-burnham-g20-cartoon",
+   "id": "01c8ff025cd1",
+   "first_seen": "2026-12-14T21:17:07.727953+00:00"
+  },
+  {
+   "title": "Here\u2019s how we will know if U.S. inflation is starting to slow",
+   "summary": "If inflation in the U.S. starts to cool off, the first signs should appear in the wholesale prices that businesses pays for supplies. Just don\u2019t expect much evidence of that before the end of the year.",
+   "url": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T20:24:00+00:00",
+   "canon": "https://marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+   "id": "999c2dedf07b",
+   "first_seen": "2026-12-14T21:17:07.727953+00:00"
+  },
+  {
+   "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+   "summary": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems",
+   "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T19:37:00+00:00",
+   "canon": "https://marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+   "id": "69920f0aa39e",
+   "first_seen": "2026-12-14T21:17:07.727953+00:00"
+  },
+  {
+   "title": "$11bn deal exposes battle to consolidate chip supply chain",
+   "summary": "Critics say JSR\u2019s acquisition by Mitsui Chemicals risks squandering Japan\u2019s lead in next-generation semiconductor technology",
+   "url": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T21:00:07+00:00",
+   "canon": "https://ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
+   "id": "76eee5040c8f",
+   "first_seen": "2026-12-14T21:17:07.727953+00:00"
+  },
+  {
+   "title": "Putin appearance at G20 overshadows Trump\u2019s Miami summit",
+   "summary": "Russian president\u2019s hardline comments condemned by European leaders",
+   "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T20:11:51+00:00",
+   "canon": "https://ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+   "id": "8d82e86480e2",
+   "first_seen": "2026-12-14T21:17:07.727953+00:00"
   }
  ],
- "updated": "2026-12-14T19:28:20.435217+00:00"
+ "updated": "2026-12-14T21:17:07.727953+00:00"
 }
