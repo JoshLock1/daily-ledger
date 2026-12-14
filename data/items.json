@@ -1,171 +1,6 @@
 {
  "items": [
   {
-   "title": "This biotech\u2019s stock rocketed 68% after lung-cancer drug outperforms Merck\u2019s Keytruda",
-   "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
-   "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T13:59:00+00:00",
-   "canon": "https://marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-   "id": "55d4510ca5f4",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-11-30T14:30:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "id": "35e83c3831ea",
-   "first_seen": "2026-11-30T14:32:03.471249+00:00"
-  },
-  {
-   "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
-   "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-   "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-11-30T15:40:24+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-   "id": "545077c2298a",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Scottish Mortgage manager warns over \u2018fraudulent\u2019 claims it is in liquidation",
-   "summary": "Baillie Gifford, manager of FTSE 100 investment trust, says it will take legal action over statements made online Business live \u2013 latest updates The manager of Scottish Mortgage Investment Trust has warned that two announcements published suggesting it had been put into compulsory liquidation were fraudulent. On Monday morning, two statements were issued claiming that the well-known technology investor had been put into liquidation and a \u00a321.9bn asset sale completed, with an application for the FTSE 100-listed shares to be suspended from trading. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T14:47:56+00:00",
-   "canon": "https://theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
-   "id": "cf6c7d3decc6",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-   "summary": "PM\u2019s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud UK politics live \u2013 latest updates A hack that has crippled parts of the Department for Work and Pensions\u2019 IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a line in the sand to ensure humans stay in control of the fast-advancing technology. Andy Burnham told MPs that last week\u2019s attack on the benefits system, which has left universal credit, pension and personal independence payments claimants locked out for a fourth day running, was \u201ca se",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T15:45:27+00:00",
-   "canon": "https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-   "id": "33e059b08964",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
-   "summary": "Exclusive: Ministry of Justice rejects call to extend \u2018positions of trust\u2019 rules to employers and managers UK politics live \u2013 latest updates A call for a ban on employers and managers having sex with staff aged 16 or 17 has been rejected by the government. Darren Jones, who served as Keir Starmer\u2019s chief secretary, wants ministers to use secondary legislation to protect young staff from exploitation at work. Continue reading...",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T13:59:16+00:00",
-   "canon": "https://theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
-   "id": "f059120ae468",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Chip stocks could be \u2018stuck in limbo for a while.\u2019 Here\u2019s why.",
-   "summary": "A Seaport analyst is bullish on AI adoption but thinks it will take longer than the industry and Wall Street are expecting.",
-   "url": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T15:48:00+00:00",
-   "canon": "https://marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
-   "id": "d8ee8b05fcfc",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Before buying cheap tech stocks, consider this warning sign",
-   "summary": "Tech stocks might look cheap, because analysts haven\u2019t gotten around to cutting their estimates yet as stock prices have fallen.",
-   "url": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T15:39:00+00:00",
-   "canon": "https://marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
-   "id": "e79e9d22c12a",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Dads are using paternity leave to save their families thousands of dollars \u2014 but it\u2019s still a \u2018boss lottery\u2019",
-   "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
-   "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T15:10:00+00:00",
-   "canon": "https://marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-   "id": "51cc2163678f",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
-   "summary": "\u201cMy costs last year came to $3,000, and they went straight onto my credit card.\u201d",
-   "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T14:49:00+00:00",
-   "canon": "https://marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-   "id": "014edc852d36",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Cyber attack on UK pensions department was \u2018AI-enabled\u2019, says Burnham",
-   "summary": "Prime minister warns development of the technology without human controls poses \u2018potentially significant consequences for harm\u2019",
-   "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T15:43:34+00:00",
-   "canon": "https://ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-   "id": "0c6927b700f4",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing",
-   "summary": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
-   "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T14:53:05+00:00",
-   "canon": "https://ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
-   "id": "6b86ad47f189",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Submit your questions: Will Britain\u2019s economic recovery last?",
-   "summary": "Take part in a live Ask an Expert Q&A with the FT\u2019s economics editors on Thursday, December 3, at 1pm GMT",
-   "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T14:17:01+00:00",
-   "canon": "https://ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
-   "id": "48c02808156f",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Spain\u2019s coalition talks to hinge on far-right immigration demands",
-   "summary": "Conservative People\u2019s Party has taken more cautious approach to the mass deportations its populist partner Vox has campaigned on",
-   "url": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T14:10:57+00:00",
-   "canon": "https://ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
-   "id": "e5bee5736156",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies",
-   "summary": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
-   "url": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T14:06:07+00:00",
-   "canon": "https://ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
-   "id": "70920216b063",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
    "title": "East Midlands Railway to enter public ownership in May",
    "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
    "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
@@ -185,17 +20,6 @@
    "published": "2026-11-30T16:49:18+00:00",
    "canon": "https://theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
    "id": "ebe888ebc11a",
-   "first_seen": "2026-11-30T18:07:22.117099+00:00"
-  },
-  {
-   "title": "Paolo Bulgari obituary",
-   "summary": "Jeweller and chairman of the family firm patronised by Hollywood stars such as Elizabeth Taylor When Paolo Bulgari entered his family\u2019s jewellery business in 1960, its fabulous creations were known only to those with millions to blow in its Via Condotti headquarters in Rome: Euro-aristos, Italian business magnates living the dolce vita , and movie stars, local and Hollywood, shooting at Cinecitt\u00e0 studios. Elizabeth Taylor dropped by in 1961 and 1962 to what she called its \u201cnice little shop\u201d to covet pieces as extravagant as the fake antiques she was wearing on set while filming Cleopatra. Her ",
-   "url": "https://www.theguardian.com/fashion/2026/nov/30/paolo-bulgari-obituary",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T15:47:58+00:00",
-   "canon": "https://theguardian.com/fashion/2026/nov/30/paolo-bulgari-obituary",
-   "id": "6e253904f43a",
    "first_seen": "2026-11-30T18:07:22.117099+00:00"
   },
   {
@@ -17940,7 +17764,249 @@
    "canon": "https://ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
    "id": "c3dff7d58fa0",
    "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Trade wars, real wars and the economics of the G20",
+   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+   "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-14T15:44:55+00:00",
+   "canon": "https://bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+   "id": "92c68f16f96e",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "What's happening with BP's sell-off in the North Sea?",
+   "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+   "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-14T14:38:35+00:00",
+   "canon": "https://bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+   "id": "022c412d4b1c",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "AJ Bell investment platform says customers\u2019 data accessed in cyber-attack",
+   "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown Business live \u2013 latest updates AJ Bell has said its customers\u2019 data has been accessed after it was targeted by a cyber-attack over the weekend, as the investment platform becomes the latest business to be hit by hackers. The company, which manages billions of pounds of assets for clients, said the incident resulted in a \u201csmall number\u201d of customers being accessed by a third party. However, it added that no customer assets or investments were accessed. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T12:45:01+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+   "id": "fa25e1f3ef28",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Somalia\u2019s national airline takes off again 35 years after outbreak of civil war",
+   "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines\u2019 return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
+   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T09:57:54+00:00",
+   "canon": "https://theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "id": "e3372958f18f",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Did Russia really try to hack the UK\u2019s energy network, and how do we know?",
+   "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about \u2018geopolitical posturing\u2019 En route to the G20, Andy Burnham said it was almost certainthat Russia\u2019s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer \u2013 the \u201cfirst known offensive cyber-attack against Britain\u201d by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T15:35:35+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+   "id": "558b96acfe62",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Frontier AI companies are running a mafia-style protection racket - we need urgent government action now | Alan Finkel",
+   "summary": "The role of the government is to protect its citizens, including their data. Tech firms must be held accountable In the first half of December, we have seen an explosion of AI weaponisation to hack government and corporate databases to steal sensitive information for sale or blackmail. Just this month, hacking attacks in Australia have reached a crescendo , with major data breaches affecting millions of customers at Woolworths, Australia Post and NAB. In the US, the national Cyber Command was breached, the Pentagon closed down systems in self-defence and 17 state unemployment systems were hit.",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T03:39:58+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks",
+   "id": "3b4fecbd1044",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "New foundations to fix England\u2019s housing crisis | Letters",
+   "summary": "In response to an editorial, Miles Gibson favours development levies over compulsory purchase, while John Westbrook draws inspiration from historical housebuilding schemes If I had a penny for every time compulsory land purchase is suggested as an \u201cimaginative\u201d housing crisis panacea, I would be able to buy some land myself ( Editorial, 6 December ). Compulsory purchase is a seductive idea, but it has only ever worked in special cases like the new towns. Despite ingenious design, Labour\u2019s three postwar nationwide compulsory land purchase programmes failed miserably . Landowners resisted feroci",
+   "url": "https://www.theguardian.com/society/2026/dec/13/new-foundations-to-fix-englands-housing-crisis",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-13T17:56:35+00:00",
+   "canon": "https://theguardian.com/society/2026/dec/13/new-foundations-to-fix-englands-housing-crisis",
+   "id": "dd483d1b59f7",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Corleone cracks down on \u2018macabre\u2019 selfie tourism at graves of mafia bosses",
+   "summary": "Mayor of Sicilian town, birthplace of notorious mob bosses, says tourists taking selfies face fines of up to \u20ac500 Tourists who take selfies at the graves of mafia bosses in Corleone\u2019s cemetery will face fines of up to \u20ac500 (\u00a3420), the mayor of the Sicilian town has announced. Italian media reported last week that hundreds of selfies and live streams of tourists posing at the graves of some of Cosa Nostra\u2019s most notorious bosses, including Tot\u00f2 Riina and Bernardo Provenzano, had been circulating on social media. Continue reading...",
+   "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T11:26:05+00:00",
+   "canon": "https://theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
+   "id": "f1ea9f653c3f",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Trump\u2019s Baaja law will fast-track controversial gas pipeline projects",
+   "summary": "Climate advocates say the Bipartisan American Affordability and Jobs Act will make it easier to build US pipelines and potentially resurrect Keystone XL A new permitting law is about to fast-track construction of fossil fuel pipelines in the US, alarming environmental groups. The law could help projects that inspired intense public opposition, including the Mountain Valley pipeline expansion in West Virginia, the Constitution pipeline in New York, and may even allow resurrecting Keystone XL along a different route. Continue reading...",
+   "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T11:00:19+00:00",
+   "canon": "https://theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+   "id": "e7a9e1521590",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+   "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-14T14:35:08+00:00",
+   "canon": "https://cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+   "id": "711b8cbd7d99",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-14T14:31:33+00:00",
+   "canon": "https://cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "id": "1247f0af0eea",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Nvidia could be at \u2018higher risk\u2019 as neoclouds struggle with financing, an analyst says",
+   "summary": "An analyst cut his estimates for the chip maker\u2019s future revenue as its neocloud partners face challenges with financing.",
+   "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T15:39:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+   "id": "381631831f44",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
+   "summary": "Tech has made it easy to apply to hundreds of jobs. But it\u2019s a mistake to approach the process as a numbers game, recent hires say. Here\u2019s what they did instead.",
+   "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T15:00:00+00:00",
+   "canon": "https://marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+   "id": "5ec52bf70242",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Inside Marc Benioff\u2019s race to save Salesforce from existential software doom",
+   "summary": "\u2018We are bigger and better\u2019: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
+   "url": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T14:55:00+00:00",
+   "canon": "https://marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+   "id": "64d139955f4b",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+   "summary": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
+   "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T15:46:07+00:00",
+   "canon": "https://ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+   "id": "4f15a1da4507",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Trump to address world leaders at G20 in Miami",
+   "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president\u2019s golf resort",
+   "url": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T15:34:53+00:00",
+   "canon": "https://ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+   "id": "04c7fe629a0a",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "North Sea oil is now in the hands of the B-team",
+   "summary": "After BP\u2019s deal with Serica, the second line-up has a chance to outperform the big guns",
+   "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T14:45:07+00:00",
+   "canon": "https://ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+   "id": "4d5995f8f7c0",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Burnham must avoid the consensus trap on social care",
+   "summary": "The proposed new National Care Service must be set up this parliament",
+   "url": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T14:36:21+00:00",
+   "canon": "https://ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1",
+   "id": "df210cfe26fb",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Can the US and Europe make each other great again?",
+   "summary": "Both have struggled to reach a consensus about how to deal with Chinese mercantilism",
+   "url": "https://www.ft.com/content/4818fbc8-e0ec-445f-92be-2c1d0670723a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T14:00:05+00:00",
+   "canon": "https://ft.com/content/4818fbc8-e0ec-445f-92be-2c1d0670723a?syn-25a6b1a6=1",
+   "id": "64c70136b209",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "Billionaires face a backlash in America. Will that influence judges?",
+   "summary": "Delaware lawsuit against founders of software group Cloudflare will provide test of whether legal views are changing",
+   "url": "https://www.ft.com/content/117d5451-1586-4e11-8fb5-99f31d94989d?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T13:17:18+00:00",
+   "canon": "https://ft.com/content/117d5451-1586-4e11-8fb5-99f31d94989d?syn-25a6b1a6=1",
+   "id": "099883741c70",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "UK watchdog blocks \u00a32bn broadband merger",
+   "summary": "CMA says proposed combination of Netomnia and Nexfibre would substantially weaken competition",
+   "url": "https://www.ft.com/content/f91f92bd-ec29-43ab-aeb1-a3c0bf9e701f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T07:57:57+00:00",
+   "canon": "https://ft.com/content/f91f92bd-ec29-43ab-aeb1-a3c0bf9e701f?syn-25a6b1a6=1",
+   "id": "e61088a9c262",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
+  },
+  {
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-14T15:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "id": "a77c1e4a7b93",
+   "first_seen": "2026-12-14T15:57:16.495450+00:00"
   }
  ],
- "updated": "2026-12-14T13:56:25.492678+00:00"
+ "updated": "2026-12-14T15:57:16.495450+00:00"
 }
