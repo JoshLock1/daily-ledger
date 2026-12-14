@@ -1,72 +1,6 @@
 {
  "items": [
   {
-   "title": "\u2018Almost impossible to escape\u2019: how Amazon won millions of customers \u2013 then ensnared them",
-   "summary": "\u2018Earth\u2019s most customer-centric company\u2019 faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon . Thanks to the online shopping giant, his home goods business had transformed from a garage experiment into a multimillion-dollar venture selling mattress toppers and pads out of a warehouse in his hometown of Evansville, Indiana . Continue reading...",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T12:00:53+00:00",
-   "canon": "https://theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-   "id": "d0ec6cb04032",
-   "first_seen": "2026-11-30T12:48:57.819506+00:00"
-  },
-  {
-   "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
-   "summary": "Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday\u2019s jobs report lands ahead of the Fed\u2019s December decision. Plus, why holiday shoppers shouldn\u2019t count on a 10% credit-card interest rate.",
-   "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T12:26:00+00:00",
-   "canon": "https://marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
-   "id": "c501c345e32d",
-   "first_seen": "2026-11-30T12:48:57.819506+00:00"
-  },
-  {
-   "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
-   "summary": "The founding partner and chief executive of the Situational Awareness AI hedge fund predicts superhuman AI researchers by end 2027 and full-on superintelligence by 2028. Investors are in danger of underestimating the growth in AI, rather than its opposite.",
-   "url": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-11-30T12:09:00+00:00",
-   "canon": "https://marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
-   "id": "27553400fbf0",
-   "first_seen": "2026-11-30T12:48:57.819506+00:00"
-  },
-  {
-   "title": "UK arm of Iran\u2019s Bank Sepah collapses after being hit by sanctions",
-   "summary": "Tehran-owned lender serves Iranian armed forces as well as the wider public",
-   "url": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T12:14:14+00:00",
-   "canon": "https://ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
-   "id": "2aee2db8f725",
-   "first_seen": "2026-11-30T12:48:57.819506+00:00"
-  },
-  {
-   "title": "Jim Ratcliffe\u2019s Ineos criticises exclusion from \u00a32bn army Land Rover deal",
-   "summary": "Billionaire\u2019s car company was late to submit one of the three test vehicles requested by the Ministry of Defence Business live \u2013 latest updates The car company owned by the chemicals billionaire Jim Ratcliffe has criticised a decision to shut it out of a \u00a32bn government contract to build 4x4s for the armed forces as \u201cshortsighted\u201d, after it missed the deadline to submit a test vehicle. Ineos Automotive has been barred from making the replacements for the ageing fleet of Land Rovers currently used by the army, the Royal Navy and the Royal Air Force. Carmakers including Jaguar Land Rover (JLR) a",
-   "url": "https://www.theguardian.com/business/2026/nov/30/jim-ratcliffe-ineos-criticises-land-rover-deal",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-11-30T13:12:38+00:00",
-   "canon": "https://theguardian.com/business/2026/nov/30/jim-ratcliffe-ineos-criticises-land-rover-deal",
-   "id": "1f5af07cb2dd",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
-   "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-   "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-11-30T13:39:19+00:00",
-   "canon": "https://cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-   "id": "a0439dfed3fa",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
    "title": "This biotech\u2019s stock rocketed 68% after lung-cancer drug outperforms Merck\u2019s Keytruda",
    "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
    "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
@@ -75,94 +9,6 @@
    "published": "2026-11-30T13:59:00+00:00",
    "canon": "https://marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
    "id": "55d4510ca5f4",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "Carbon footprints go beyond food labels \u2013 cutting emissions needs to involve entire supply chains",
-   "summary": "Knowing where emissions occur and having the means to reduce them within complex supply chains are separate achievements.",
-   "url": "https://theconversation.com/carbon-footprints-go-beyond-food-labels-cutting-emissions-needs-to-involve-entire-supply-chains-296875",
-   "source": "The Conversation Economy",
-   "tier": "analysis",
-   "published": "2026-11-30T13:34:43+00:00",
-   "canon": "https://theconversation.com/carbon-footprints-go-beyond-food-labels-cutting-emissions-needs-to-involve-entire-supply-chains-296875",
-   "id": "cf94d8bf5d95",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "Iran\u2019s currency falls to record low",
-   "summary": "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels",
-   "url": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T13:19:59+00:00",
-   "canon": "https://ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96",
-   "id": "9451c6325961",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "India\u2019s economy surges despite Iran war",
-   "summary": "World\u2019s fastest-growing major economy grew 7.9% year on year in three months to September",
-   "url": "https://www.ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T12:48:58+00:00",
-   "canon": "https://ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714?syn-25a6b1a6=1",
-   "id": "a7a38388fbbd",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "The Fed should kill calendar-based forecasting, not forward guidance",
-   "summary": "Ending the central bank\u2019s seasonal affective disorder",
-   "url": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T12:43:38+00:00",
-   "canon": "https://ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
-   "id": "1767a241b144",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "UK commits extra \u00a32.2bn on troubled Ajax programme after damning report",
-   "summary": "Review identifies failures in quality control, safety oversight and military\u2019s willingness to listen to its own personnel",
-   "url": "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T12:42:39+00:00",
-   "canon": "https://ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
-   "id": "fd0712a6744c",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "All in all, it\u2019s just Trump patching his wall",
-   "summary": "The latest round of US tariffs does not mark a return to all-out trade war",
-   "url": "https://www.ft.com/content/ca85eef3-1978-456d-9fb9-489e16216fc0?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T12:31:04+00:00",
-   "canon": "https://ft.com/content/ca85eef3-1978-456d-9fb9-489e16216fc0?syn-25a6b1a6=1",
-   "id": "fbc8e10d4cb8",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "Europe\u2019s far right will not revive fascism",
-   "summary": "Vox, the AfD and the RN won\u2019t take the continent back to the 1930s \u2014 but they pose other economic and social dangers",
-   "url": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T12:30:23+00:00",
-   "canon": "https://ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
-   "id": "eabf1f9a08d6",
-   "first_seen": "2026-11-30T14:10:47.398184+00:00"
-  },
-  {
-   "title": "Why is anyone running in Jakarta\u2019s toxic air?",
-   "summary": "Fires that raged across Indonesia have created an environmental and public health crisis",
-   "url": "https://www.ft.com/content/4cbda306-d44b-4954-915f-e1bd10cee145?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T12:14:44+00:00",
-   "canon": "https://ft.com/content/4cbda306-d44b-4954-915f-e1bd10cee145?syn-25a6b1a6=1",
-   "id": "786bdb500c64",
    "first_seen": "2026-11-30T14:10:47.398184+00:00"
   },
   {
@@ -317,17 +163,6 @@
    "published": "2026-11-30T14:06:07+00:00",
    "canon": "https://ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
    "id": "70920216b063",
-   "first_seen": "2026-11-30T16:08:41.006316+00:00"
-  },
-  {
-   "title": "Iran\u2019s currency falls to record low",
-   "summary": "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels",
-   "url": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-11-30T13:19:59+00:00",
-   "canon": "https://ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
-   "id": "bec302b5e57b",
    "first_seen": "2026-11-30T16:08:41.006316+00:00"
   },
   {
@@ -17896,7 +17731,216 @@
    "canon": "https://ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6?syn-25a6b1a6=1",
    "id": "8aaca4d450c1",
    "first_seen": "2026-12-14T11:57:41.684689+00:00"
+  },
+  {
+   "title": "AJ Bell latest firm hit by suspected cyber attack",
+   "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+   "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-14T13:31:30+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+   "id": "166ab66ef8c0",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Woman wins a shop rent-free for a year",
+   "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. But in towns and cities up and down the land, people are coming together to do something about it and try to breathe new life into the communities they love.",
+   "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-14T12:59:11+00:00",
+   "canon": "https://bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+   "id": "f677ed143d9f",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Half of UK\u2019s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+   "summary": "Study shows under-pressure chains reducing prices and turning to novel offers such as \u2018Breakfast with Santa\u2019 Almost half of the UK\u2019s biggest restaurants and pub businesses have slashed or frozen Christmas menu prices in an effort to win back customers after festive footfall is forecast to drop to its lowest level since 2023, industry research shows. The study showed 49% of the top 100 restaurant chains and pub groups have either cut (27%) or frozen (22%) the cost of three-course meals in the run-up to Christmas, according to research by the food service industry analysts Meaningful Vision. Con",
+   "url": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T13:31:00+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+   "id": "92a847942fa6",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+   "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live \u2013 latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. More than 40,000 users reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T11:20:45+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+   "id": "25e31ca364d6",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Manchester City lawyer Lord Pannick confident of winning appeal as hearing begins",
+   "summary": "Appeal hearing starts, verdict expected next month Maresca not \u2018wasting energy\u2019 worrying about outcome Manchester City\u2019s leading lawyer, Lord Pannick, said he was confident the club would win their appeal against the verdict that they breached Premier League financial rules as he arrived for the hearing on Monday. City were found guilty of more than 100 charges by an independent commission and their appeal is being held at the International Dispute Resolution Centre in central London. Pannick was asked whether he was confident over the outcome and replied: \u201cI\u2019m always confident.\u201d Continue read",
+   "url": "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T13:11:53+00:00",
+   "canon": "https://theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
+   "id": "03ed9d4ccb8b",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Andy Burnham rules out possibility of Netflix \u2018top-up\u2019 tax to fund BBC",
+   "summary": "PM says he is committed to principle of a licence fee paid by users, and \u2018prepared to be unpopular\u2019, but that rumours of extra levy are false Andy Burnham has said he is committed to the \u201cprinciple\u201d of a licence fee paid by users and ruled out the possibility of a Netflix \u201ctop-up\u201d tax, saying it was a scare story which was being used by enemies of the BBC. Burnham told reporters en route to the G20 in Miami that he was \u201cprepared to be unpopular\u201d over BBC funding but denied the row was turning into his government\u2019s version of the winter fuel cut row that had plagued his predecessor, Keir Starme",
+   "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-13T22:00:15+00:00",
+   "canon": "https://theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+   "id": "332e493142aa",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Can Andy Burnham\u2019s 10-year plan fix the cost of living crisis? \u2013 podcast",
+   "summary": "This week Andy Burnham is setting out his 10-year plan, which he hopes can put the country back on track and \u2018end 40 years of neoliberalism\u2019. But what does that really mean and is it the right thing to do? Kiran Stacey speaks to the economist and journalist Liam Halligan and the political strategist Claire Ainsley, director of the Progressive Policy Institute Watch episodes of Politics Weekly on our YouTube channel here . Send questions for Pippa and Kiran to politicsweeklyuk@theguardian.com Continue reading...",
+   "url": "https://www.theguardian.com/politics/audio/2026/dec/14/andy-burnham-10-year-plan-cost-of-living-podcast",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-14T13:04:35+00:00",
+   "canon": "https://theguardian.com/politics/audio/2026/dec/14/andy-burnham-10-year-plan-cost-of-living-podcast",
+   "id": "2d38b05ec364",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "The \u2018stunning\u2019 failure of a stroke-prevention drug is rippling across several biopharma stocks",
+   "summary": "Shares of Bristol-Myers Squibb and Johnson & Johnson tumbled in premarket trade.",
+   "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T13:42:00+00:00",
+   "canon": "https://marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+   "id": "2a8ce449ac7f",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
+   "summary": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T13:11:00+00:00",
+   "canon": "https://marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+   "id": "cad10a4ea0bf",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+   "summary": "Plus, Micron could take Nvidia\u2019s profit-growth crown, and Wall Street wonders whether Netflix\u2019s World Cup bet will pay off.",
+   "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T12:15:00+00:00",
+   "canon": "https://marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+   "id": "f84d7f44c435",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
+   "summary": "The Wall Street banks that underwrote Anthropic\u2019s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.",
+   "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-14T12:07:00+00:00",
+   "canon": "https://marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+   "id": "8418b546d050",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "AI-powered hacking tools behind recent surge in attacks",
+   "summary": "Senior executives warn wave of incidents beginning in November is \u2018just the prelude\u2019",
+   "url": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T13:15:53+00:00",
+   "canon": "https://ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+   "id": "d8a41f0cadab",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+   "summary": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
+   "url": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T13:00:05+00:00",
+   "canon": "https://ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+   "id": "50283d33c954",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "How Eisenkot can turn the page on Israel\u2019s Netanyahu era",
+   "summary": "Progress on peace with the Palestinians cannot be put into the \u2018too difficult\u2019 basket",
+   "url": "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T12:59:41+00:00",
+   "canon": "https://ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
+   "id": "4fb4af8ede4e",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "In praise of pointless diplomacy",
+   "summary": "\u2018Nothing burger\u2019 summits can help to build trust \u2014 and four US-China leader-level meetings in a year is unprecedented",
+   "url": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T12:52:15+00:00",
+   "canon": "https://ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
+   "id": "acdd8aebd03b",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "The trade disasters of 2026 that just didn\u2019t happen",
+   "summary": "The constitutional crises, global food calamities and US-Canada trade wars notable by their absence this year",
+   "url": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T12:31:06+00:00",
+   "canon": "https://ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
+   "id": "84fea28441b8",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "One Day \u2014 David Nicholls\u2019 will-they-won\u2019t-they duo get the musical treatment",
+   "summary": "The bestselling novel has already been adapted into a film and a Netflix series \u2014 now it\u2019s a heartwarming production at London\u2019s Garrick Theatre",
+   "url": "https://www.ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T12:23:23+00:00",
+   "canon": "https://ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319?syn-25a6b1a6=1",
+   "id": "ebc39ed4abda",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "The world\u2019s best bar is now in Hong Kong",
+   "summary": "According to voters of the international \u201850 Best\u2019 list, there is nowhere as good as Bar Leone",
+   "url": "https://www.ft.com/content/ad6944ab-31c7-444e-8236-b2ae1d65eddc?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T11:58:22+00:00",
+   "canon": "https://ft.com/content/ad6944ab-31c7-444e-8236-b2ae1d65eddc?syn-25a6b1a6=1",
+   "id": "99d7cfe818df",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
+  },
+  {
+   "title": "EU calls for \u2018terrorism\u2019 probe into Serbia arms factory blast",
+   "summary": "Destruction of Prva Iskra explosives facility south-west of Belgrade leaves Europe with diminished supplies for defence industry",
+   "url": "https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-14T11:54:28+00:00",
+   "canon": "https://ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
+   "id": "c3dff7d58fa0",
+   "first_seen": "2026-12-14T13:56:25.492678+00:00"
   }
  ],
- "updated": "2026-12-14T11:57:41.684689+00:00"
+ "updated": "2026-12-14T13:56:25.492678+00:00"
 }
