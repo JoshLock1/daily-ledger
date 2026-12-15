@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-01T09:19:50+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "id": "0e15ec6b93fe",
-   "first_seen": "2026-12-01T09:43:11.469877+00:00"
-  },
-  {
-   "title": "Thames Water's lenders submit last ditch rescue plan",
-   "summary": "The lenders offer to write off 40% of Thames Water's \u00a317bn debt, inject new funds and set aside \u00a31.5bn to pay for future fines.",
-   "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-01T09:37:26+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-   "id": "a33dbfc53447",
-   "first_seen": "2026-12-01T09:43:11.469877+00:00"
-  },
-  {
-   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-   "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-   "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-01T09:17:47+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-   "id": "8504e9d91e65",
-   "first_seen": "2026-12-01T09:43:11.469877+00:00"
-  },
-  {
-   "title": "Struggling builder Crest Nicholson gets two more months to strike debt deal",
-   "summary": "Firm\u2019s shares rise after it says it is in \u2018constructive\u2019 talks with banks including Barclays, HSBC, Lloyds and NatWest UK annual house price growth flatlines in weakest performance in nearly three years Business live \u2013 latest updates Beleaguered housebuilder Crest Nicholson has agreed breathing space on a key debt deadline, as analysts questioned whether its struggle to secure a new financing package will see it \u201cthrive or merely survive\u201d. The company, which has been trying to renegotiate its banking covenants with lenders since April, has secured a third extension to a waiver on one of its de",
-   "url": "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-01T10:39:02+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
-   "id": "af99b49d5c62",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
    "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
    "summary": "World Economic Forum board likely to back appointment of outgoing European Central Bank president, says report Christine Lagarde is poised to be appointed as the new chair of the World Economic Forum, which hosts the high profile annual meetings at the Swiss mountain resort of Davos. The 70-year-old French stateswoman and outgoing president of the European Central Bank (ECB) has long been tipped as the next head of the Switzerland-based organisation. Continue reading...",
    "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
@@ -53,17 +9,6 @@
    "published": "2026-12-01T11:01:57+00:00",
    "canon": "https://theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
    "id": "be8d6827a3d2",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "UK defence spending exceeded cold war peak as it rose to \u00a370.5bn in 2025, thinktank says",
-   "summary": "Figure above \u00a360.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding UK defence spending has already exceeded its cold war peak after Labour slashed aid to expand military funding, according to a report. The defence budget increased to \u00a370.5bn last year, well above the \u00a360.6bn it reached in 1984, according to analysis that adjusted historical spending to 2025 to account for inflation. Continue reading...",
-   "url": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-01T09:42:05+00:00",
-   "canon": "https://theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-   "id": "1252190b2da5",
    "first_seen": "2026-12-01T12:16:34.042510+00:00"
   },
   {
@@ -111,39 +56,6 @@
    "first_seen": "2026-12-01T12:16:34.042510+00:00"
   },
   {
-   "title": "Stocks are caught in a \u2018Fed put\u2019 trap. Why the S&P 500\u2019s rally may stall at 7,500.",
-   "summary": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem",
-   "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T10:50:00+00:00",
-   "canon": "https://marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-   "id": "b246cbe14923",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "\u2018We lawyered up\u2019: My sister emptied my parents\u2019 $1.8 million estate. Here\u2019s how she did it.",
-   "summary": "\u201cShe had unmonitored access to their entire estate but denied taking anything.\u201d",
-   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T10:15:00+00:00",
-   "canon": "https://marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "id": "94955353d705",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
-   "summary": "Actor Hugh Jackman has sold the New York City apartment he once shared with his ex-wife, Deborra-Lee Furness\u2014months after they put the property back on the market with a trimmed price tag.",
-   "url": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T10:03:00+00:00",
-   "canon": "https://marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-   "id": "7792edaa473a",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
    "title": "Ford to end German car production after 100-year history",
    "summary": "US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
    "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
@@ -185,61 +97,6 @@
    "published": "2026-12-01T11:00:01+00:00",
    "canon": "https://ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
    "id": "cef145395f08",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Jewish settlers attack West Bank churches",
-   "summary": "Arson attacks follow dramatic surge in settler violence under Benjamin Netanyahu\u2019s far-right government",
-   "url": "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T10:49:45+00:00",
-   "canon": "https://ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1",
-   "id": "1d31f0c0a051",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "France threatens to oppose \u2018Made in Europe\u2019 deal over inclusion of Japan and South Korea",
-   "summary": "French industry minister says \u2018Made in Europe makes no sense if it\u2019s Made in the World\u2019",
-   "url": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T10:43:49+00:00",
-   "canon": "https://ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
-   "id": "b31c15f707f5",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Eurozone inflation eases to 3.7% in November",
-   "summary": "Consumer price growth remains far above the ECB\u2019s 2% target",
-   "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T10:43:20+00:00",
-   "canon": "https://ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-   "id": "72177d3b7a79",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Lagarde set to be named World Economic Forum chair",
-   "summary": "European Central Bank president\u2019s appointment ends period of leadership uncertainty at body behind elite conference",
-   "url": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T10:35:30+00:00",
-   "canon": "https://ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
-   "id": "7e10369d0c6b",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Healey\u2019s letter to households is symptom of larger malaise",
-   "summary": "Focus on cost of living leads government to prioritise short-term measures at expense of longer-term reform",
-   "url": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T09:30:10+00:00",
-   "canon": "https://ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc?syn-25a6b1a6=1",
-   "id": "eb01014cda93",
    "first_seen": "2026-12-01T12:16:34.042510+00:00"
   },
   {
@@ -17885,7 +17742,106 @@
    "canon": "https://ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
    "id": "ec1664057247",
    "first_seen": "2026-12-15T09:03:09.019956+00:00"
+  },
+  {
+   "title": "China restricts exports of humanoid robots \u2014 and underlying tech",
+   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-02T13:11:42+00:00",
+   "canon": "https://cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "id": "cf2835182999",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook",
+   "summary": "The year hasn\u2019t even ended and the first of the big Wall Street investment banks\u2019 S&P 500 target prices for 2027 are starting to buckle already.",
+   "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T10:16:00+00:00",
+   "canon": "https://marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+   "id": "6e5cd1872a9e",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "summary": "\u201cMy career was in finance, so I am savvier than many about money.\u201d",
+   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T10:15:00+00:00",
+   "canon": "https://marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "id": "c06ff6262ab5",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "European Central Bank\u2019s last rate rise under Lagarde",
+   "summary": "The FT\u2019s guide on what to look out for on December 17",
+   "url": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T09:46:50+00:00",
+   "canon": "https://ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
+   "id": "e99d20f7a0de",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "Burnham promises chip investment as part of AI plan",
+   "summary": "PM pledges to use technology across public services and the economy to increase productivity and improve medical care and education",
+   "url": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T09:44:45+00:00",
+   "canon": "https://ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
+   "id": "e33d674774e7",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "UK regulator ditches \u00a39.1bn car finance compensation scheme",
+   "summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+   "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T09:30:12+00:00",
+   "canon": "https://ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+   "id": "af8cdc4008df",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "Reform\u2019s very bad year",
+   "summary": "Nigel Farage is seen as more sleazy and extreme now than in January, which is a gift to Kemi Badenoch",
+   "url": "https://www.ft.com/content/2719ff8e-631a-4804-90eb-3d317019585e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T09:30:07+00:00",
+   "canon": "https://ft.com/content/2719ff8e-631a-4804-90eb-3d317019585e?syn-25a6b1a6=1",
+   "id": "231cdccc330a",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "Berlin police start evicting historic squat after battle with UK landlord",
+   "summary": "Rigaer Stra\u00dfe 94 became a symbol of leftwing resistance to private real estate developers",
+   "url": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T09:20:08+00:00",
+   "canon": "https://ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
+   "id": "c4b5b2c23ff9",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "Mixed UK labour market does not require an imminent rate rise",
+   "summary": "There was little in the data to suggest the Bank of England needs to act hastily",
+   "url": "https://www.ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T09:15:52+00:00",
+   "canon": "https://ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
+   "id": "bfd91a9e5dd2",
+   "first_seen": "2026-12-15T10:50:45.924994+00:00"
   }
  ],
- "updated": "2026-12-15T09:03:09.019956+00:00"
+ "updated": "2026-12-15T10:50:45.924994+00:00"
 }
