@@ -1,105 +1,6 @@
 {
  "items": [
   {
-   "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
-   "summary": "World Economic Forum board likely to back appointment of outgoing European Central Bank president, says report Christine Lagarde is poised to be appointed as the new chair of the World Economic Forum, which hosts the high profile annual meetings at the Swiss mountain resort of Davos. The 70-year-old French stateswoman and outgoing president of the European Central Bank (ECB) has long been tipped as the next head of the Switzerland-based organisation. Continue reading...",
-   "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-01T11:01:57+00:00",
-   "canon": "https://theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
-   "id": "be8d6827a3d2",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-01T11:23:18+00:00",
-   "canon": "https://cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "id": "2daaf50aae04",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
-   "summary": "On the heels of a rough November, investors might be hoping for a better month to round off the year.",
-   "url": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T12:15:00+00:00",
-   "canon": "https://marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
-   "id": "6e796a206fef",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
-   "summary": "BCA\u2019s Arthur Budaghyan has been bearish for a while, but now sees a rising number of risks such as potential overinvestment in AI capex that\u2019s starting to show up in credit markets.",
-   "url": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T11:39:00+00:00",
-   "canon": "https://marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
-   "id": "4c7928ccf442",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "One bank\u2019s \u2018outrageous\u2019 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
-   "summary": "Saxo Bank included J.D. Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
-   "url": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T11:11:00+00:00",
-   "canon": "https://marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
-   "id": "8e950807fe80",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Ford to end German car production after 100-year history",
-   "summary": "US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
-   "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T11:58:29+00:00",
-   "canon": "https://ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
-   "id": "84f5e9420baf",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Africa\u2019s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
-   "summary": "Float draws millions of ordinary Nigerians after advertising blitz",
-   "url": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T11:49:02+00:00",
-   "canon": "https://ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
-   "id": "afac7c9e32af",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "Why was 2016 the best year for restaurants?",
-   "summary": "Revisiting the greatest hits of the past decade\u2019s dining boom",
-   "url": "https://www.ft.com/content/e77c8795-d9da-4941-bf60-cea7ffdf39f8",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T11:00:01+00:00",
-   "canon": "https://ft.com/content/e77c8795-d9da-4941-bf60-cea7ffdf39f8",
-   "id": "970122f21f69",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
-   "title": "US population set to fall after Trump\u2019s immigration crackdown",
-   "summary": "The number of people in the country has declined only once before since census records began in 1790",
-   "url": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T11:00:01+00:00",
-   "canon": "https://ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
-   "id": "cef145395f08",
-   "first_seen": "2026-12-01T12:16:34.042510+00:00"
-  },
-  {
    "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
    "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
@@ -152,17 +53,6 @@
    "published": "2026-12-01T12:52:57+00:00",
    "canon": "https://theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
    "id": "644fc616b4fc",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "California\u2019s consumer czar Rohit Chopra is coming for the chatbots",
-   "summary": "Former CFPB chief discusses his new role as the state\u2019s top consumer regulator, oversight of AI and why consumers feel powerless against corporations Rohit Chopra knows a thing or two about fighting for consumers. As the former head of the Consumer Financial Protection Bureau (CFPB), leading the agency before it was gutted by the Trump administration, he gained a reputation as a staunch regulator of big bankers and other lenders. Now, Chopra has once again become one of the most powerful consumer regulators in the country. As the head of California\u2019s new Business and Consumer Services Agency ,",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-01T11:00:51+00:00",
-   "canon": "https://theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
-   "id": "2249e41e1569",
    "first_seen": "2026-12-01T15:16:12.319914+00:00"
   },
   {
@@ -405,83 +295,6 @@
    "published": "2026-12-01T12:36:08+00:00",
    "canon": "https://ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
    "id": "0172d16e1ca7",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "North Korea\u2019s Kim Jong Un holds talks with Xi Jinping in China",
-   "summary": "Analysts say dictator\u2019s first state visit to giant neighbour aims to deepen countries\u2019 economic and geopolitical partnership",
-   "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T12:30:44+00:00",
-   "canon": "https://ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1",
-   "id": "5d7b1d705182",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "The real challenge for Hern\u00e1ndez de Cos at ECB",
-   "summary": "Eurozone\u2019s new central bank president has opportunity to transform euro",
-   "url": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T12:30:02+00:00",
-   "canon": "https://ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
-   "id": "9981c43d3ff4",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "The ghosts that haunted postwar Japan",
-   "summary": "Two New York exhibitions trace how the country\u2019s photographers confronted defeat and military occupation in the aftermath of the second world war",
-   "url": "https://www.ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T12:30:02+00:00",
-   "canon": "https://ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
-   "id": "c404bbf9fe28",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "Dip in inflation unlikely to deter ECB\u2019s December rate rise",
-   "summary": "Falling energy prices contributed heavily to 0.6% month-on-month decline in overall HICP",
-   "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T12:22:40+00:00",
-   "canon": "https://ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
-   "id": "23518a6526cc",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "Indonesian sovereign wealth fund\u2019s investment boss steps down suddenly",
-   "summary": "Move adds to uncertainty over a fund that has quickly become a fixture of the largest economy in south-east Asia",
-   "url": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T12:07:43+00:00",
-   "canon": "https://ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
-   "id": "229cb3edda50",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "In charts: How Vox\u2019s anti-immigrant message appealed across Spain",
-   "summary": "The far-right party\u2019s anti-immigration message won support across nearly 90% of Spanish municipalities",
-   "url": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T12:00:50+00:00",
-   "canon": "https://ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
-   "id": "e04c40b9d800",
-   "first_seen": "2026-12-01T15:16:12.319914+00:00"
-  },
-  {
-   "title": "Colombia\u2019s oil and gas revival faces stiff competition",
-   "summary": "Attracting companies may prove difficult in a region where Venezuela, Guyana and Brazil are increasing production",
-   "url": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T12:00:02+00:00",
-   "canon": "https://ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
-   "id": "6663667b38f6",
    "first_seen": "2026-12-01T15:16:12.319914+00:00"
   },
   {
@@ -17841,7 +17654,216 @@
    "canon": "https://ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
    "id": "bfd91a9e5dd2",
    "first_seen": "2026-12-15T10:50:45.924994+00:00"
+  },
+  {
+   "title": "First major redesign of euro banknotes revealed",
+   "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+   "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-15T02:21:05+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+   "id": "6bea1e7e6124",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Car finance compensation scheme axed - how does it affect you?",
+   "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+   "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-15T12:12:32+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+   "id": "e879215c22c8",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
+   "summary": "Move comes amid renewed scrutiny of companies running outsourced NHS services, including US tech firm Palantir A US-listed consulting firm running the NHS\u2019s online patient referral system has repeatedly missed its performance targets, triggering a government demand for a recovery plan and leaving a key upgrade in limbo. Accenture, an outsourcer which holds an up to \u00a3124m contract to run the service for NHS England, was rated \u201cinadequate\u201d by officials earlier this year, the government\u2019s lowest grade. Continue reading...",
+   "url": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-15T12:12:27+00:00",
+   "canon": "https://theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
+   "id": "26c99ca2b4c1",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Stocks are in correction. A recession signal is close.",
+   "summary": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more.",
+   "url": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T12:31:00+00:00",
+   "canon": "https://marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
+   "id": "673fa67e2b31",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the \u2018store of value\u2019 debate is shifting.",
+   "summary": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026.",
+   "url": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T12:30:00+00:00",
+   "canon": "https://marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories",
+   "id": "56bf39b2a3f5",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips \u2014 testing the AI boom",
+   "summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
+   "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T12:18:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+   "id": "0951f711874b",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "summary": "The drug company expects lower-than-expected sales next year as it grapples with top-selling therapies losing patent protection.",
+   "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T12:02:00+00:00",
+   "canon": "https://marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "id": "80d36c5bb35b",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Despite the stock-market selloff, fund managers are still bullish. And that\u2019s why Bank of America is still bearish.",
+   "summary": "Some 85% of fund managers think the Fed\u2019s done tightening by the end of the first half. If the Fed isn\u2019t, this could spell trouble.",
+   "url": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T11:53:00+00:00",
+   "canon": "https://marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+   "id": "e40b7c788a01",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Europe just cleared Tesla\u2019s assisted-driving software \u2014 with a few notable catches",
+   "summary": "Tesla\u2019s stock saw a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the continent.",
+   "url": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T11:17:00+00:00",
+   "canon": "https://marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+   "id": "12dee73522e8",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Tesla gets EU approval for \u2018hands-off\u2019 driving technology",
+   "summary": "Carmaker will roll out assisted driving software after countries representing two-thirds of EU population vote in favour",
+   "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T12:34:00+00:00",
+   "canon": "https://ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
+   "id": "e0bf65da412f",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Fed independence triumphs over Trump",
+   "summary": "US president\u2019s aggressive moves amounted to nothing and he is out of ammunition",
+   "url": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T12:30:08+00:00",
+   "canon": "https://ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
+   "id": "4f7ab111325b",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Whoever masters AI phobia will succeed Trump",
+   "summary": "No one in US politics has yet found a vocabulary to channel the public\u2019s anxieties about the technology",
+   "url": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T12:03:27+00:00",
+   "canon": "https://ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
+   "id": "2f595c76b106",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "IMF to approve fresh funding for Ukraine",
+   "summary": "Fund secures enough pledges from Kyiv\u2019s international partners to proceed with new $1.6bn of loans",
+   "url": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T11:49:03+00:00",
+   "canon": "https://ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
+   "id": "01ed5cbe7724",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "India\u2019s top court asks government for Air India crash report",
+   "summary": "Lawyers representing pilot\u2019s father ask Supreme Court to review findings to prevent leaks",
+   "url": "https://www.ft.com/content/87b6050f-ad26-45c4-859d-98ab80e9c55d?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T11:13:01+00:00",
+   "canon": "https://ft.com/content/87b6050f-ad26-45c4-859d-98ab80e9c55d?syn-25a6b1a6=1",
+   "id": "6ce713760947",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "BlackRock-backed US utility seeks 18% rate rise after price freeze expires",
+   "summary": "Minnesota Power filed request day after expiry of moratorium imposed as a condition of its $6.2bn takeover",
+   "url": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T11:00:07+00:00",
+   "canon": "https://ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
+   "id": "f689a5c81a7e",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "US probes food and agricultural producers over surging prices",
+   "summary": "Republicans are under pressure to make groceries cheaper, but few believe the actions will have an impact",
+   "url": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T11:00:07+00:00",
+   "canon": "https://ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
+   "id": "03cd05b2a07a",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Winning streak for US banks fades as threats to lenders\u2019 profits mount",
+   "summary": "KBW Bank Index slides 22% since August peak as fears rise over higher interest rates and cyber risks",
+   "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T11:00:07+00:00",
+   "canon": "https://ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
+   "id": "95575089b099",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Burnham denies weakening British support for Ukraine",
+   "summary": "UK prime minister confirms commitment to Kyiv after Boris Johnson\u2019s claim of \u2018catastrophic\u2019 shift in policy",
+   "url": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T10:37:24+00:00",
+   "canon": "https://ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
+   "id": "f9ebc383cf1c",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
+  },
+  {
+   "title": "Bowman, Introductory Remarks",
+   "summary": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "source": "Federal Reserve Speeches",
+   "tier": "primary",
+   "published": "2026-12-15T12:00:00+00:00",
+   "canon": "https://federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "id": "e38afa0c05eb",
+   "first_seen": "2026-12-15T12:34:50.955880+00:00"
   }
  ],
- "updated": "2026-12-15T10:50:45.924994+00:00"
+ "updated": "2026-12-15T12:34:50.955880+00:00"
 }
