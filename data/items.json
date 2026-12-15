@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "title": "Marvell\u2019s stock falls as pending Lumentum deal clouds over upbeat earnings",
-   "summary": "Marvell\u2019s stock falls as pending Lumentum deal clouds over upbeat earnings.",
-   "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T21:47:00+00:00",
-   "canon": "https://marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-   "id": "8b86f61f1d6e",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
-   "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
-   "summary": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
-   "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T21:20:00+00:00",
-   "canon": "https://marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
-   "id": "36e8a67adce8",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
-   "title": "A permitting-reform bill for energy projects is poised to become law \u2014 and generate higher costs for AI data centers",
-   "summary": "Here\u2019s why the closely watched legislation matters to investors.",
-   "url": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T21:13:00+00:00",
-   "canon": "https://marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
-   "id": "d887325595e3",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
-   "title": "China\u2019s communists have too much faith in the stock market",
-   "summary": "They see share prices as a test of their \u201cperformance legitimacy\u201d",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-12-01T20:29:23+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-   "id": "1844f3e4e289",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
-   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-12-01T21:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "id": "2e31e5c2fb22",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
    "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
@@ -100,17 +45,6 @@
    "first_seen": "2026-12-01T23:47:15.886635+00:00"
   },
   {
-   "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-   "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
-   "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T21:58:00+00:00",
-   "canon": "https://marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-   "id": "72b08ac0d9d6",
-   "first_seen": "2026-12-01T23:47:15.886635+00:00"
-  },
-  {
    "title": "BoE needs a broader range of experience on rate-setting panel, say economists",
    "summary": "Calls are made to overhaul the Monetary Policy Committee in submissions to parliamentary inquiry",
    "url": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1",
@@ -141,28 +75,6 @@
    "published": "2026-12-01T22:48:51+00:00",
    "canon": "https://ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1",
    "id": "cb35f123ff73",
-   "first_seen": "2026-12-01T23:47:15.886635+00:00"
-  },
-  {
-   "title": "Hizbollah supporters block Beirut\u2019s streets in protest over cabinet ruling",
-   "summary": "Lebanese government refers case over truck containing explosives to special court amid attempts to disarm militant group",
-   "url": "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T22:06:31+00:00",
-   "canon": "https://ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
-   "id": "cc8823db560d",
-   "first_seen": "2026-12-01T23:47:15.886635+00:00"
-  },
-  {
-   "title": "FirstFT: Jensen Huang says he did not give sensitive information to alleged Chinese spy",
-   "summary": "Also in today\u2019s newsletter: Kim Jong Un visits China and Narendra Modi wins vote to expand India\u2019s parliament",
-   "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T21:53:04+00:00",
-   "canon": "https://ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
-   "id": "61c36adf71a5",
    "first_seen": "2026-12-01T23:47:15.886635+00:00"
   },
   {
@@ -17544,7 +17456,139 @@
    "canon": "https://economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
    "id": "1896bd05f077",
    "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "The Guardian view on Andy Burnham\u2019s 10-year plan: taking back control of the cost of living | Editorial",
+   "summary": "Since the pandemic, water and energy bills have risen nearly twice as fast as wages. Isabella Weber explains why governments needn\u2019t be powerless Ahead of this week\u2019s publication of Andy Burnham\u2019s 10-year plan, the BBC asked him which sectors needed to be publicly controlled. Energy, water, housing, care, buses and rail, he replied. That was revealing. Since the eve of the pandemic, average wages have risen by 39%. But bus and coach fares have risen by more than half, as have residential care charges, while water and energy bills have gone up by about 70%. What do these services have in common",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-15T18:30:09+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+   "id": "a1ea01a759c2",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Trump\u2019s side hustles turn G20 into deal-making bazaar focused on US interests",
+   "summary": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that China\u2019s dominance of world manufacturing was a contribution to multilateralism, Donald Trump had an array of profitable side hustles going at the G20 summit at his Florida estates all designed to benefit the US. It is a far cry from when such summits discussed development, debt or the climate crisis. Indeed this was not really a summit about joint communiques, ",
+   "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-15T17:03:47+00:00",
+   "canon": "https://theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+   "id": "d09d4d76bfb7",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
+   "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+   "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T21:44:00+00:00",
+   "canon": "https://marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+   "id": "1150cbadd511",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+   "summary": "\u201cThe bottom line is we are in a downtrend,\u201d says Interactive Brokers\u2019 Steve Sosnick.",
+   "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T21:04:00+00:00",
+   "canon": "https://marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
+   "id": "dffb831bf8fe",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "What\u2019s a smart way to ask for more severance pay? I\u2019m scared they\u2019ll retract the offer and just fire me.",
+   "summary": "\u201cI opted out of going through a formal PIP process, and that choice is saving everyone so much time and effort.\u201d",
+   "url": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T20:40:00+00:00",
+   "canon": "https://marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
+   "id": "cfb3dd2ac667",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Micron\u2019s earnings will put a new memory-chip debate on display as downturn fears creep in",
+   "summary": "Morgan Stanley is staying upbeat on Micron\u2019s stock, though Wall Street\u2019s attitude has soured.",
+   "url": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T20:37:00+00:00",
+   "canon": "https://marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories",
+   "id": "57ddc5a363b5",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Nasdaq-100 forms \u2018death cross\u2019 in worrying sign for tech stocks",
+   "summary": "The Nasdaq-100 has tallied its first \u201cdeath cross\u201d since the April 2025 tariff tantrum, as the stock market\u2019s selloff intensifies.",
+   "url": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T20:23:00+00:00",
+   "canon": "https://marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+   "id": "f89de151b225",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
+   "summary": "Also in today\u2019s newsletter: US bank stocks slide and the UN readies a caretaker secretary-general",
+   "url": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T21:50:14+00:00",
+   "canon": "https://ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+   "id": "b1b296ee94a6",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Scottish government rejects Burnham\u2019s draft plan to fund BBC",
+   "summary": "SNP administration says it would oppose the proposal to finance the broadcaster through a levy on council tax bills",
+   "url": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T20:18:51+00:00",
+   "canon": "https://ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
+   "id": "df2261acb5df",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Nigeria conducting \u2018witch-hunt\u2019 against ex-petroleum minister, UK court told",
+   "summary": "Barrister for former official says Abuja ultimately wants to charge him over an alleged coup attempt in 2025",
+   "url": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T19:47:49+00:00",
+   "canon": "https://ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
+   "id": "7d756b5ded1c",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "Trump\u2019s Triumphal Arch is a matter of life or death, administration says",
+   "summary": "Justice department argues that 250ft-high project is a \u2018military and national security emergency\u2019",
+   "url": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T19:45:11+00:00",
+   "canon": "https://ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
+   "id": "9abea52d7a7a",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
+  },
+  {
+   "title": "UK proposal to reduce EV target risks clash with Scotland, Wales and N Ireland",
+   "summary": "British government is expected to cut the mandate for electric car sales from 80% to 53% by 2030",
+   "url": "https://www.ft.com/content/e55a7887-0280-4ea6-bdd3-0df68a28480b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T19:17:02+00:00",
+   "canon": "https://ft.com/content/e55a7887-0280-4ea6-bdd3-0df68a28480b?syn-25a6b1a6=1",
+   "id": "b088c4ad9b22",
+   "first_seen": "2026-12-15T22:18:47.078279+00:00"
   }
  ],
- "updated": "2026-12-15T20:21:15.103401+00:00"
+ "updated": "2026-12-15T22:18:47.078279+00:00"
 }
