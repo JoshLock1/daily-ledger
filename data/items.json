@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-01T19:57:38+00:00",
-   "canon": "https://cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "id": "1cb2b360e00f",
-   "first_seen": "2026-12-01T20:00:32.574190+00:00"
-  },
-  {
-   "title": "Launch of \u2018GTA 6\u2019 was so big it kept people from going to the gym",
-   "summary": "Shares of Take-Two Interactive, the parent company of \u2018Grand Theft Auto VI\u2019 maker Rockstar Games, just put up their best month since 2011.",
-   "url": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T19:13:00+00:00",
-   "canon": "https://marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
-   "id": "671ec00584c0",
-   "first_seen": "2026-12-01T20:00:32.574190+00:00"
-  },
-  {
-   "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
-   "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
-   "url": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T19:28:34+00:00",
-   "canon": "https://ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
-   "id": "9291f419eff8",
-   "first_seen": "2026-12-01T20:00:32.574190+00:00"
-  },
-  {
-   "title": "US borrowing costs rise to highest level in two weeks",
-   "summary": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points",
-   "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T18:41:37+00:00",
-   "canon": "https://ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
-   "id": "522152fdc7dd",
-   "first_seen": "2026-12-01T20:00:32.574190+00:00"
-  },
-  {
-   "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
-   "summary": "Tech firms have a responsibility to protect humanity, yet their financial commitments push them to accelerate the very process that they warn could endanger it When the bosses of the two frontier AI firms, OpenAI and Anthropic, simultaneously warn that humans risk losing control of their technologies as they edge closer to \u201csuperintelligence\u201d, it is time to listen. Part of the reason why can be found in research papers released this week by Anthropic. The company said an unreleased model of its chatbot Claude had found a novel theoretical method to crack complex problems used for the encryptio",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-01T18:32:33+00:00",
-   "canon": "https://theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
-   "id": "cfb9644291c9",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
    "title": "Marvell\u2019s stock falls as pending Lumentum deal clouds over upbeat earnings",
    "summary": "Marvell\u2019s stock falls as pending Lumentum deal clouds over upbeat earnings.",
    "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
@@ -89,28 +34,6 @@
    "first_seen": "2026-12-01T21:58:03.755091+00:00"
   },
   {
-   "title": "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
-   "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
-   "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-01T20:11:00+00:00",
-   "canon": "https://marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-   "id": "bc392a33777e",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
-   "title": "BlackRock turns bullish on US stocks following tech sell-off",
-   "summary": "World\u2019s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
-   "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-01T19:50:34+00:00",
-   "canon": "https://ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-   "id": "c306349607c5",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
    "title": "China\u2019s communists have too much faith in the stock market",
    "summary": "They see share prices as a test of their \u201cperformance legitimacy\u201d",
    "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
@@ -119,17 +42,6 @@
    "published": "2026-12-01T20:29:23+00:00",
    "canon": "https://economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
    "id": "1844f3e4e289",
-   "first_seen": "2026-12-01T21:58:03.755091+00:00"
-  },
-  {
-   "title": "Youngsters are AI-proofing their future careers",
-   "summary": "Even before the technology disrupts the jobs market, they are changing what they learn",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-12-01T19:47:54+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
-   "id": "aecd38edfa22",
    "first_seen": "2026-12-01T21:58:03.755091+00:00"
   },
   {
@@ -427,17 +339,6 @@
    "published": "2026-12-02T06:00:24+00:00",
    "canon": "https://theguardian.com/commentisfree/2026/dec/02/millions-africa-dying-hiv-not-enough-profit-treating-it",
    "id": "3f561306592c",
-   "first_seen": "2026-12-02T09:37:29.304832+00:00"
-  },
-  {
-   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-   "summary": "Rare outage that delayed and canceled thousands of US flights happened after failed installation of fiber optic line The communications outage that saw flights cancelled across the US last month was caused by the bad installation of a new router on a fiber optic line, the head of the Federal Aviation Administration has told Congress. Administrator Bryan Bedford revealed that the installation of a single device in a remote location in El Dorado, Arkansas, created a cascading flood of messages that overwhelmed the FAA network. Continue reading...",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-01T18:36:16+00:00",
-   "canon": "https://theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
-   "id": "a85c4be18caa",
    "first_seen": "2026-12-02T09:37:29.304832+00:00"
   },
   {
@@ -17522,7 +17423,128 @@
    "canon": "https://ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
    "id": "d7df4a3133d9",
    "first_seen": "2026-12-15T18:22:04.697544+00:00"
+  },
+  {
+   "title": "Credit union closes as members' savings returned",
+   "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-15T20:12:06+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+   "id": "7cb4de1df626",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+   "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-15T19:25:23+00:00",
+   "canon": "https://cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "id": "8e037083ea3f",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-15T19:39:56+00:00",
+   "canon": "https://cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "id": "ee64d4cd9809",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "A blood test that screens for several cancers could soon be covered by Medicare",
+   "summary": "The Galleri test just received approval from the Food and Drug Administration.",
+   "url": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-15T20:06:00+00:00",
+   "canon": "https://marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
+   "id": "67f9b4239921",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "LA Lakers\u2019 cable-TV brawl mixes sport with high drama",
+   "summary": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal",
+   "url": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T18:39:10+00:00",
+   "canon": "https://ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+   "id": "c66ae2d498cf",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "Giorgia Meloni\u2019s government dilutes unpopular \u2018exit tax\u2019",
+   "summary": "Levy will only apply to people moving from Italy to jurisdictions on the EU\u2019s tax blacklist such as Russia",
+   "url": "https://www.ft.com/content/74e50af6-c43e-48f6-be0c-379688fde6ea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T18:35:54+00:00",
+   "canon": "https://ft.com/content/74e50af6-c43e-48f6-be0c-379688fde6ea?syn-25a6b1a6=1",
+   "id": "8637e20d9ab1",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "Argentine \u2018WWIII refuge\u2019 owners buy one of country\u2019s largest estates",
+   "summary": "Acquisition creates an area the size of Mallorca for a group of investors as debate grows over rural land use",
+   "url": "https://www.ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T18:25:12+00:00",
+   "canon": "https://ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123?syn-25a6b1a6=1",
+   "id": "29a3d578731a",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "How Africa could grow faster",
+   "summary": "The continent has weathered shocks to expand at 4.6 per cent this year, but must do better",
+   "url": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T18:17:39+00:00",
+   "canon": "https://ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
+   "id": "de24ce05bfb3",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "If the AI boom is going to unravel, now would be a good time",
+   "summary": "Given the trillions of dollars yet to be spent, an early reckoning is the lesser evil",
+   "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T18:05:11+00:00",
+   "canon": "https://ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+   "id": "f651e5b6d22f",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "G20: Trump says he will discuss AI \u2018guardrails\u2019 with China\u2019s Xi",
+   "summary": "US president signals readiness to impose \u2018some regulation\u2019 on artificial intelligence industry in remarks at G20 summit",
+   "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-15T13:19:15+00:00",
+   "canon": "https://ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
+   "id": "d33bcdb18ac0",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
+  },
+  {
+   "title": "Europe\u2019s banks measure up to America\u2019s better than you might think",
+   "summary": "Their Wall St envy is misplaced",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-15T19:20:17+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+   "id": "1896bd05f077",
+   "first_seen": "2026-12-15T20:21:15.103401+00:00"
   }
  ],
- "updated": "2026-12-15T18:22:04.697544+00:00"
+ "updated": "2026-12-15T20:21:15.103401+00:00"
 }
