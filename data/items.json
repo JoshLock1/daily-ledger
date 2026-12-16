@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
-   "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-   "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-02T21:53:00+00:00",
-   "canon": "https://marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-   "id": "56989b2f38f0",
-   "first_seen": "2026-12-02T21:59:06.186211+00:00"
-  },
-  {
-   "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
-   "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-   "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-02T21:49:00+00:00",
-   "canon": "https://marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-   "id": "08d2f3fb2d46",
-   "first_seen": "2026-12-02T21:59:06.186211+00:00"
-  },
-  {
    "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
    "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
@@ -34,17 +12,6 @@
    "first_seen": "2026-12-02T23:58:02.351414+00:00"
   },
   {
-   "title": "Government confirm 'historic' \u00a31.7bn rail fleet deal",
-   "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-   "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-02T22:00:36+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-   "id": "f950fd9f2582",
-   "first_seen": "2026-12-02T23:58:02.351414+00:00"
-  },
-  {
    "title": "'I'm on a low income. This economy's like a bin fire'",
    "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
    "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
@@ -53,17 +20,6 @@
    "published": "2026-12-02T22:48:25+00:00",
    "canon": "https://bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
    "id": "1f71f3762bd7",
-   "first_seen": "2026-12-02T23:58:02.351414+00:00"
-  },
-  {
-   "title": "Warren Buffett wanted the richest Americans to pay more in taxes. \u2018He changed the conversation, but he didn\u2019t change the tax code.\u2019",
-   "summary": "Buffett\u2019s name is still attached to a proposal to increase taxes on millionaires. It hasn\u2019t happened yet.",
-   "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-02T22:21:00+00:00",
-   "canon": "https://marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-   "id": "701d20f36821",
    "first_seen": "2026-12-02T23:58:02.351414+00:00"
   },
   {
@@ -86,28 +42,6 @@
    "published": "2026-12-02T23:05:45+00:00",
    "canon": "https://ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
    "id": "331c31721a14",
-   "first_seen": "2026-12-02T23:58:02.351414+00:00"
-  },
-  {
-   "title": "Trump administration blames contractor L3Harris for huge air traffic outage",
-   "summary": "Transportation secretary excoriated by lawmakers for failing to properly manage modernisation work while seeking extra funding",
-   "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T22:19:50+00:00",
-   "canon": "https://ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-   "id": "9a0bcc859864",
-   "first_seen": "2026-12-02T23:58:02.351414+00:00"
-  },
-  {
-   "title": "FirstFT: Warren Buffett\u2019s legacy in Asia",
-   "summary": "Also in today\u2019s newsletter: China hits back at US \u2018risk\u2019 warning and Trump\u2019s diesel deal with Putin collapses",
-   "url": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T22:02:35+00:00",
-   "canon": "https://ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
-   "id": "bc79dbfbebca",
    "first_seen": "2026-12-02T23:58:02.351414+00:00"
   },
   {
@@ -17478,7 +17412,73 @@
    "canon": "https://marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
    "id": "d5885f2084f4",
    "first_seen": "2026-12-16T21:41:17.595867+00:00"
+  },
+  {
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-16T22:33:13+00:00",
+   "canon": "https://bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "id": "d99c3a9f27e7",
+   "first_seen": "2026-12-16T22:38:32.356449+00:00"
+  },
+  {
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-16T21:15:58+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "id": "04691d3c7622",
+   "first_seen": "2026-12-16T22:38:32.356449+00:00"
+  },
+  {
+   "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
+   "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-16T21:54:00+00:00",
+   "canon": "https://marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+   "id": "5e74924856a0",
+   "first_seen": "2026-12-16T22:38:32.356449+00:00"
+  },
+  {
+   "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+   "summary": "The S&P 500 is down around 5% so far this month",
+   "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-16T21:41:00+00:00",
+   "canon": "https://marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+   "id": "fba9fed042de",
+   "first_seen": "2026-12-16T22:38:32.356449+00:00"
+  },
+  {
+   "title": "Argentina cancels 2027 primary elections in boost to Milei",
+   "summary": "Congress suspends contest as free-market leader seeks to avoid market turmoil ahead of October\u2019s presidential vote",
+   "url": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T21:55:51+00:00",
+   "canon": "https://ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
+   "id": "a29d2bbab032",
+   "first_seen": "2026-12-16T22:38:32.356449+00:00"
+  },
+  {
+   "title": "FirstFT: Alleged conman positioned himself as broker between US and Iran",
+   "summary": "Also in today\u2019s newsletter: Nvidia nears $17bn chip sale to Anthropic and US rebuffs Ukraine in fractious G20 summit",
+   "url": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T21:21:37+00:00",
+   "canon": "https://ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
+   "id": "cadf6d295873",
+   "first_seen": "2026-12-16T22:38:32.356449+00:00"
   }
  ],
- "updated": "2026-12-16T21:41:17.595867+00:00"
+ "updated": "2026-12-16T22:38:32.356449+00:00"
 }
