@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-   "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-02T10:56:34+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "id": "186fa728dbcb",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
    "title": "To win the pizza wars, Domino\u2019s might need more chicken, analyst says",
    "summary": "Domino\u2019s is trying to reach more solo diners, which has involved venturing beyond traditional pies.",
    "url": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
@@ -31,83 +20,6 @@
    "published": "2026-12-02T11:57:00+00:00",
    "canon": "https://marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
    "id": "e4243751f5d8",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
-   "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-   "summary": "Strategists at HSBC argue that valuations have hit 2022 lows while cloud revenues are set to soar.",
-   "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-02T11:31:00+00:00",
-   "canon": "https://marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-   "id": "cbc827b480dc",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
-   "title": "Sticky inflation, an El Ni\u00f1o food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-   "summary": "One research firm says markets are complacent about the extent of monetary tightening, inflation and the potential for a growth shock in 2027.",
-   "url": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-02T11:05:00+00:00",
-   "canon": "https://marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
-   "id": "0464963c9cee",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
-   "title": "Tim Teter: Nvidia\u2019s Washington \u2018fixer\u2019 under fire on Capitol Hill",
-   "summary": "Chip group\u2019s general counsel faces questions over Jensen Huang\u2019s affairs and suspected chip smuggling by Nvidia customers",
-   "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T11:17:40+00:00",
-   "canon": "https://ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
-   "id": "86e04263f26f",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
-   "title": "In Paris, leftwing economists feel they are winning the battle",
-   "summary": "The first Summit Against International Oligarchy was an upbeat affair with calls for media protection, wealth taxes and deprivatised AI ownership",
-   "url": "https://www.ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T11:14:00+00:00",
-   "canon": "https://ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833",
-   "id": "2c3731c99f35",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
-   "title": "Warren Buffett, America\u2019s legendary investor, dies at 96",
-   "summary": "Death of \u2018Oracle of Omaha\u2019 marks end of an era for Berkshire Hathaway",
-   "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T11:11:38+00:00",
-   "canon": "https://ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-   "id": "3c388c70d24b",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
-   "title": "Buffett proved you don\u2019t need to be a genius to get rich",
-   "summary": "While Silicon Valley promises trillion-dollar moonshots, the Berkshire Hathaway boss taught investors how to accumulate rather than speculate",
-   "url": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T11:02:43+00:00",
-   "canon": "https://ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
-   "id": "b53221570580",
-   "first_seen": "2026-12-02T12:14:12.278912+00:00"
-  },
-  {
-   "title": "Putin\u2019s war with Ukraine pushes Russia into expensive borrowing",
-   "summary": "Moscow will spend more on servicing its debt next year than on healthcare and education combined",
-   "url": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T11:00:57+00:00",
-   "canon": "https://ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
-   "id": "88019d3aa57a",
    "first_seen": "2026-12-02T12:14:12.278912+00:00"
   },
   {
@@ -17489,7 +17401,40 @@
    "canon": "https://bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
    "id": "004341f2fc62",
    "first_seen": "2026-12-16T10:52:46.969141+00:00"
+  },
+  {
+   "title": "Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn",
+   "summary": "Lemme, which reality TV star co-founded in 2022, bought by German rival The Quality Group The reality TV star Kourtney Kardashian Barker has sold her Lemme vitamin and supplement brand for a reported $1bn (\u00a3780m). The brand, which is known for its brightly coloured, squishy gummies , was bought by its German rival The Quality Group (TQG) for an undisclosed price, although the deal was valued at about $1bn by the US trade publication Women\u2019s Wear Daily. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T11:31:58+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+   "id": "ebf0bd822cdb",
+   "first_seen": "2026-12-16T11:48:41.290185+00:00"
+  },
+  {
+   "title": "New-gas powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
+   "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters\u2019 growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T11:01:36+00:00",
+   "canon": "https://theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "id": "f1493e6138c5",
+   "first_seen": "2026-12-16T11:48:41.290185+00:00"
+  },
+  {
+   "title": "Ten-year plan will propose spending cuts, says Burnham",
+   "summary": "Prime minister promises blueprint due out on Thursday will not be \u2018fluffy\u2019",
+   "url": "https://www.ft.com/content/8f7c6853-e74d-4477-9e65-6ca472567bea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T11:03:43+00:00",
+   "canon": "https://ft.com/content/8f7c6853-e74d-4477-9e65-6ca472567bea?syn-25a6b1a6=1",
+   "id": "490fd16701d1",
+   "first_seen": "2026-12-16T11:48:41.290185+00:00"
   }
  ],
- "updated": "2026-12-16T10:52:46.969141+00:00"
+ "updated": "2026-12-16T11:48:41.290185+00:00"
 }
