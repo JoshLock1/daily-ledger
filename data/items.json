@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "Anthropic announced its AI had cracked encryption. Here\u2019s why not to panic",
-   "summary": "One of the company\u2019s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company\u2019s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay the release of its latest model by at least six weeks to address safety issues. The cryptography breakthrough has contributed to growing public fears that a foundational pillar of modern digital life is cracking, i",
-   "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-02T15:00:34+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-   "id": "2c5a2f6a1f48",
-   "first_seen": "2026-12-02T15:21:02.915822+00:00"
-  },
-  {
-   "title": "Don\u2019t bet your house and prioritise saving: Warren Buffett\u2019s best money tips",
-   "summary": "The US billionaire, who has died aged 96, left behind a wealth of advice on how to make and look after your money Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom The world\u2019s most famous investor, Warren Buffett, has died aged 96. His biggest bets included backing now household names, from Apple and American Express to Coca-Cola, producing huge returns. As well as a pile of wealth, he left a wealth of advice on how to make and look after your money. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-02T15:06:55+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
-   "id": "ff965d8dbd07",
-   "first_seen": "2026-12-02T15:21:02.915822+00:00"
-  },
-  {
-   "title": "Berkshire Hathaway\u2019s stock falls \u2014 why Buffett thought it would actually rise after his passing",
-   "summary": "Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company.",
-   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-02T15:06:00+00:00",
-   "canon": "https://marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-   "id": "b50bf2f32370",
-   "first_seen": "2026-12-02T15:21:02.915822+00:00"
-  },
-  {
-   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-12-02T15:00:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "id": "93dedeb43b0e",
-   "first_seen": "2026-12-02T15:21:02.915822+00:00"
-  },
-  {
    "title": "Decision on Rosebank oil field likely to be pushed into next year",
    "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
@@ -64,17 +20,6 @@
    "published": "2026-12-02T17:33:54+00:00",
    "canon": "https://theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
    "id": "c66e43e99166",
-   "first_seen": "2026-12-02T17:56:24.723556+00:00"
-  },
-  {
-   "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
-   "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of government warnings to stock up on food and water in case of a disaster, officials are now urging the public to think about how they would access their money if an incident took their bank out of action. Continue reading...",
-   "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-02T15:27:49+00:00",
-   "canon": "https://theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
-   "id": "12433f37e350",
    "first_seen": "2026-12-02T17:56:24.723556+00:00"
   },
   {
@@ -174,17 +119,6 @@
    "published": "2026-12-02T16:26:45+00:00",
    "canon": "https://ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26?syn-25a6b1a6=1",
    "id": "19e6598eefd0",
-   "first_seen": "2026-12-02T17:56:24.723556+00:00"
-  },
-  {
-   "title": "Ministry of Defence says it did not overpay for falsely marketed explosives",
-   "summary": "Top civil servant writes to MPs following FT investigation into procurement for Ukraine",
-   "url": "https://www.ft.com/content/3e454289-e7b8-4d50-bb81-9ef526a6cfca?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T15:42:54+00:00",
-   "canon": "https://ft.com/content/3e454289-e7b8-4d50-bb81-9ef526a6cfca?syn-25a6b1a6=1",
-   "id": "b2bd29638bc8",
    "first_seen": "2026-12-02T17:56:24.723556+00:00"
   },
   {
@@ -17370,17 +17304,6 @@
    "first_seen": "2026-12-16T14:52:44.368996+00:00"
   },
   {
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-02T15:25:52+00:00",
-   "canon": "https://cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "id": "33573e2f43d8",
-   "first_seen": "2026-12-16T14:52:44.368996+00:00"
-  },
-  {
    "title": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
    "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
    "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
@@ -17412,7 +17335,128 @@
    "canon": "https://bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
    "id": "10e6da2b7ab0",
    "first_seen": "2026-12-16T14:52:44.368996+00:00"
+  },
+  {
+   "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+   "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Business live \u2013 latest updates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured by the consumer prices index (CPI) was in line with October\u2019s reading , and was below the expectations of City economists, who had forecast a rise to 3.7%. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T08:27:48+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+   "id": "708e9b0bef3d",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Great Britain\u2019s crisis-hit grid operator to scrap bonuses for bosses",
+   "summary": "Neso chair says top executives will not get payouts for this year after damning investigation into control room claims The executives in charge of keeping Great Britain\u2019s lights on will not receive annual bonuses for this year as the government\u2019s energy grid operator descends deeper into crisis. Bosses at the National Energy System Operator will forgo potential payments worth almost half a million pounds in total after an external investigation into whistleblower allegations that electricity grids had become unmanageable. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T15:25:05+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses",
+   "id": "e6e760aeaaad",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
+   "summary": "Staff members are claimed to have categorised parcels incorrectly so drivers would be paid less for their delivery Senior staff at the courier firm Evri have been accused of ripping off hundreds of delivery drivers to boost the company\u2019s revenues, as a fraud investigation was launched and two staff arrested. Two male staff members are claimed to have deliberately categorised parcels incorrectly, meaning drivers would have been paid less than they should have to deliver them. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T15:05:14+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+   "id": "18ea369d47c8",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+   "summary": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
+   "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-16T15:41:00+00:00",
+   "canon": "https://marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+   "id": "8053296eda99",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+   "summary": "Did the U.S. economy just suffer a big hiccup in the final month of 2026? A pair of new surveys of top business executives found a glum mood at the end of the year.",
+   "url": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-16T15:28:00+00:00",
+   "canon": "https://marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+   "id": "026cd3d54698",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here\u2019s what it means for the beaten-down metal.",
+   "summary": "One of the world\u2019s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
+   "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-16T14:59:00+00:00",
+   "canon": "https://marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+   "id": "ccfcebeb6be6",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Alleged conman inserted himself into US-Iran talks",
+   "summary": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
+   "url": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T14:58:55+00:00",
+   "canon": "https://ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
+   "id": "d67d426af767",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "AI build-out \u2018more than twice as expensive as the telecoms bubble\u2019",
+   "summary": "Intense!",
+   "url": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T14:38:50+00:00",
+   "canon": "https://ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+   "id": "ff868b511b4e",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "BBC told to move HQ out of London as part of new funding deal",
+   "summary": "Universal \u00a3150 licence fee unveiled as part of big shake-up for UK\u2019s national broadcaster",
+   "url": "https://www.ft.com/content/bf291329-7b4b-4006-a3e6-db7f63e80e5e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T14:29:13+00:00",
+   "canon": "https://ft.com/content/bf291329-7b4b-4006-a3e6-db7f63e80e5e?syn-25a6b1a6=1",
+   "id": "9e97154447af",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Why strongmen are so weak abroad",
+   "summary": "Domestic power has not translated into the external kind for Donald Trump and others",
+   "url": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T13:24:24+00:00",
+   "canon": "https://ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
+   "id": "01fb37be219b",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
+  },
+  {
+   "title": "Tackling the global energy affordability challenge",
+   "summary": "War in the Middle East and the ongoing Russian invasion of Ukraine have disrupted energy supply chains and driven prices for industrial energy users to the highest levels since the shortages of the post-Covid rebound",
+   "url": "https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T13:16:44+00:00",
+   "canon": "https://ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342",
+   "id": "99f8a76aec49",
+   "first_seen": "2026-12-16T15:44:13.611335+00:00"
   }
  ],
- "updated": "2026-12-16T14:52:44.368996+00:00"
+ "updated": "2026-12-16T15:44:13.611335+00:00"
 }
