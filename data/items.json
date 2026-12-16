@@ -12,17 +12,6 @@
    "first_seen": "2026-12-02T09:37:29.304832+00:00"
   },
   {
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-02T08:28:24+00:00",
-   "canon": "https://cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "id": "af2a444b1f0c",
-   "first_seen": "2026-12-02T09:37:29.304832+00:00"
-  },
-  {
    "title": "ECB publishes new digital euro progress report",
    "summary": "",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
@@ -31,17 +20,6 @@
    "published": "2026-12-02T09:00:00+00:00",
    "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
    "id": "654dab05e029",
-   "first_seen": "2026-12-02T09:37:29.304832+00:00"
-  },
-  {
-   "title": "Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-12-02T08:40:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "id": "ac8ea5c48a57",
    "first_seen": "2026-12-02T09:37:29.304832+00:00"
   },
   {
@@ -17478,7 +17456,51 @@
    "canon": "https://ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
    "id": "a004dbd062fd",
    "first_seen": "2026-12-16T07:58:49.799560+00:00"
+  },
+  {
+   "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+   "summary": "Culture secretary says risk to lives and economy \u2018too serious to ignore\u2019 amid fears broadband provider could collapse Business live \u2013 latest updates Lisa Nandy has cleared BT\u2019s takeover of TalkTalk despite concerns raised by the competition watchdog, after warnings the collapse of the broadband provider could put lives at risk and collapse national infrastructure. The culture secretary was told as many as 33,000 people who relied on medical alarms to call for help in an emergency would be cut off if TalkTalk went into liquidation. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T08:31:18+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+   "id": "8bfc59031baf",
+   "first_seen": "2026-12-16T08:58:08.646331+00:00"
+  },
+  {
+   "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+   "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T06:02:47+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+   "id": "3e4273e842b3",
+   "first_seen": "2026-12-16T08:58:08.646331+00:00"
+  },
+  {
+   "title": "UK\u2019s first robotic stone carving factory aims to revive dwindling craft",
+   "summary": "Founder says making decorative stone an option again in construction is \u2018how beautiful cities get built\u2019 Britain is entering a new stone age with the opening next year of the UK\u2019s first robot-powered stone factory to carve decorative stone at industrial speed and scale. Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T08:00:33+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+   "id": "04368fc8dc4b",
+   "first_seen": "2026-12-16T08:58:08.646331+00:00"
+  },
+  {
+   "title": "November inflation data adds to case for a BoE December hold",
+   "summary": "Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation",
+   "url": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-16T07:59:50+00:00",
+   "canon": "https://ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
+   "id": "292d9cc5dd67",
+   "first_seen": "2026-12-16T08:58:08.646331+00:00"
   }
  ],
- "updated": "2026-12-16T07:58:49.799560+00:00"
+ "updated": "2026-12-16T08:58:08.646331+00:00"
 }
