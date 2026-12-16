@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-   "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
-   "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-02T21:35:09+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-   "id": "de8e144af073",
-   "first_seen": "2026-12-02T21:59:06.186211+00:00"
-  },
-  {
    "title": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
    "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
    "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
@@ -31,39 +20,6 @@
    "published": "2026-12-02T21:49:00+00:00",
    "canon": "https://marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
    "id": "08d2f3fb2d46",
-   "first_seen": "2026-12-02T21:59:06.186211+00:00"
-  },
-  {
-   "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-02T21:30:00+00:00",
-   "canon": "https://marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "id": "b93c210b514d",
-   "first_seen": "2026-12-02T21:59:06.186211+00:00"
-  },
-  {
-   "title": "Flock to cut 28% of workforce as AI \u2018surveillance state\u2019 backlash takes toll",
-   "summary": "Start-up says past year has been \u2018challenging\u2019 as US lawmakers take steps to limit use of its camera technology",
-   "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T21:15:23+00:00",
-   "canon": "https://ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-   "id": "84619c68614a",
-   "first_seen": "2026-12-02T21:59:06.186211+00:00"
-  },
-  {
-   "title": "Burnham plans 150 cost-of-living \u2018micro policies\u2019",
-   "summary": "UK prime minister has stressed his commitment to \u2018everyday fixes\u2019 that alleviate household economic pressures",
-   "url": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T21:00:01+00:00",
-   "canon": "https://ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
-   "id": "bb50bd7f05dc",
    "first_seen": "2026-12-02T21:59:06.186211+00:00"
   },
   {
@@ -152,17 +108,6 @@
    "published": "2026-12-02T22:02:35+00:00",
    "canon": "https://ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
    "id": "bc79dbfbebca",
-   "first_seen": "2026-12-02T23:58:02.351414+00:00"
-  },
-  {
-   "title": "BlackRock to launch \u2018superfund\u2019 to vie for British pensions",
-   "summary": "New consolidator would compete with North American rivals Apollo and Brookfield",
-   "url": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-02T21:29:25+00:00",
-   "canon": "https://ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
-   "id": "40fb80c7e485",
    "first_seen": "2026-12-02T23:58:02.351414+00:00"
   },
   {
@@ -317,17 +262,6 @@
    "published": "2026-12-03T05:00:41+00:00",
    "canon": "https://theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
    "id": "5f6776a9c294",
-   "first_seen": "2026-12-03T09:47:39.572985+00:00"
-  },
-  {
-   "title": "'Better safer than sorry': Bernie Sanders declares AI a \u2018national emergency\u2019 \u2013 video",
-   "summary": "Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology\u2019s rapid development Continue reading...",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-02T21:12:38+00:00",
-   "canon": "https://theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
-   "id": "9838783334d9",
    "first_seen": "2026-12-03T09:47:39.572985+00:00"
   },
   {
@@ -17489,7 +17423,62 @@
    "canon": "https://ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
    "id": "573d6dba8940",
    "first_seen": "2026-12-16T20:44:30.089058+00:00"
+  },
+  {
+   "title": "Burnham\u2019s 10-year plan must reverse Britain\u2019s betrayal of its young \u2013 or it\u2019s worthless | Aditya Chakrabortty",
+   "summary": "The generation supposed to deliver a new Britain did what Tony Blair and his heirs urged, and today they are in crisis. We need a reckoning and a solution After more than a decade of Tory misrule, a new Labour man sits inside No 10. He speaks fluent human, is a dab hand at the latest forms of political media and wields a whacking three-figure majority in parliament. He loves football and pop music and needs no encouragement to pick out a few chords on a guitar. Oh, and he has a long-term plan to transform Britain. Who\u2019s that guy? No, not Andy Burnham today, but Tony Blair in 1997. Blair was th",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T18:27:21+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
+   "id": "a63378f963a0",
+   "first_seen": "2026-12-16T21:41:17.595867+00:00"
+  },
+  {
+   "title": "The Guardian view on Trump\u2019s G20: a pseudo-event instead of the solutions we need | Editorial",
+   "summary": "The US president used the summit in Miami to promote bilateral deals and revel in the spotlight rather than to address urgent challenges When leaders of the countries accounting for about 80% of the world\u2019s GDP and 60% of its population meet , there should be plenty to talk about. Such as the rising tide of war, with the highest number of state-based conflicts since 1945. Or the climate crisis \u2013 with 2027 expected to be the hottest year on record, and the failure of last month\u2019s Cop31 summit . Or the astounding and alarming leaps in AI capability, as the bosses of OpenAI and Anthropic warn tha",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T18:35:03+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+   "id": "79f46e806b22",
+   "first_seen": "2026-12-16T21:41:17.595867+00:00"
+  },
+  {
+   "title": "They were laid off in the AI boom. But they\u2019re still betting on tech",
+   "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she\u2019d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears \u2013 she and thousands of her co-workers were out of a job. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-16T17:00:49+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+   "id": "e48ae77bc471",
+   "first_seen": "2026-12-16T21:41:17.595867+00:00"
+  },
+  {
+   "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
+   "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
+   "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-16T21:06:02+00:00",
+   "canon": "https://cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "id": "0689f976da02",
+   "first_seen": "2026-12-16T21:41:17.595867+00:00"
+  },
+  {
+   "title": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+   "summary": "Apple\u2019s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+   "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-16T21:13:00+00:00",
+   "canon": "https://marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "id": "d5885f2084f4",
+   "first_seen": "2026-12-16T21:41:17.595867+00:00"
   }
  ],
- "updated": "2026-12-16T20:44:30.089058+00:00"
+ "updated": "2026-12-16T21:41:17.595867+00:00"
 }
