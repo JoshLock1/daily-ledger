@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T21:35:35+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "id": "d2f71ea38afa",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-03T21:28:10+00:00",
-   "canon": "https://cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "id": "69ec80cc8417",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "summary": "Trump said the pair discussed the economy and the labor market.",
-   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-03T21:13:49+00:00",
-   "canon": "https://cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "id": "f932a50ab1f2",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
    "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
@@ -43,61 +10,6 @@
    "canon": "https://cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
    "id": "d374f2907838",
    "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Belief in \u2018buying the dip\u2019 is near an all-time high. Why that\u2019s a warning sign for stocks.",
-   "summary": "Investor overconfidence may signal the top of a bull market",
-   "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T21:29:00+00:00",
-   "canon": "https://marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
-   "id": "9aedb242cafc",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Congress is fired up about Nvidia. Jensen Huang\u2019s Washington problems are just beginning.",
-   "summary": "Several senators who questioned Nvidia CEO Jensen Huang Thursday have called for more questioning and subpoenas.",
-   "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T21:26:00+00:00",
-   "canon": "https://marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
-   "id": "1574795d1c51",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Huang hammered by senators over AI chip smuggling and national security",
-   "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
-   "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T21:25:23+00:00",
-   "canon": "https://ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
-   "id": "2fa50dea67ff",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
-   "summary": "Manufacturer Eli Lilly says low prices in Japan are contributing to the flow of medicines to overseas markets",
-   "url": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T21:00:10+00:00",
-   "canon": "https://ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
-   "id": "99d0459dd696",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "The six biggest moments from Jensen Huang\u2019s grilling in Congress",
-   "summary": "The Nvidia CEO endured brutal questioning from Republicans and Democrats during a three-hour public hearing US politics blog \u2013 follow live Jensen Huang faced tough questioning during a three-hour public hearing on Thursday, as members of the Senate banking committee pressed the chip mogul on the details of his affair with an alleged Chinese spy. The Nvidia CEO was also prodded over his company\u2019s knowledge of its clients\u2019 alleged chip smuggling to China and over the Trump administration\u2019s efforts to reinstate Huang after his initial resignation. In a rare display of bipartisanship, Republican a",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T21:28:46+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
-   "id": "1dd6bcbdb5c0",
-   "first_seen": "2026-12-03T23:49:23.889132+00:00"
   },
   {
    "title": "Tesla\u2019s annual meeting covers everything under the sun \u2014 except what investors care about most",
@@ -141,17 +53,6 @@
    "published": "2026-12-03T22:26:00+00:00",
    "canon": "https://marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
    "id": "4e3c5398e073",
-   "first_seen": "2026-12-03T23:49:23.889132+00:00"
-  },
-  {
-   "title": "And the Oscar goes to: YouTube. For a lot less than Disney used to pay",
-   "summary": "Platform to pay $83mn a year to show the Academy Awards, a steep drop from the $149mn Disney will pay for its last showing",
-   "url": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T21:38:21+00:00",
-   "canon": "https://ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
-   "id": "2c4d3ef5b185",
    "first_seen": "2026-12-03T23:49:23.889132+00:00"
   },
   {
@@ -251,17 +152,6 @@
    "published": "2026-12-04T05:00:36+00:00",
    "canon": "https://theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
    "id": "a7eb80d187bd",
-   "first_seen": "2026-12-04T08:35:00.472843+00:00"
-  },
-  {
-   "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
-   "summary": "\u2018Uncomfortable\u2019 with Fifa paying president\u2019s $4m US bill Email reveals disquiet of Fifa\u2019s then No 3, Kevin Lamour Fifa\u2019s third-in-command expressed serious concerns about Gianni Infantino\u2019s tax arrangements before last summer\u2019s World Cup, saying a proposal that the governing body pay the president\u2019s $4m (\u00a33.1m) US bill in full made him feel \u201cuncomfortable\u201d and was \u201cat odds with the spirit\u201d of its policy for other staff. In an email from 22 May Fifa\u2019s then chief operating officer, Kevin Lamour, who was sacked last summer after criticising the aborted World Cup sell-off scheme, warned that Infan",
-   "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T21:07:48+00:00",
-   "canon": "https://theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
-   "id": "5c306b231b51",
    "first_seen": "2026-12-04T08:35:00.472843+00:00"
   },
   {
@@ -17621,7 +17511,29 @@
    "canon": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "id": "1c193128a486",
    "first_seen": "2026-12-17T20:41:36.125049+00:00"
+  },
+  {
+   "title": "How Friday\u2019s record $9 trillion \u2018triple witching\u2019 could clear a path for a monster year-end rally",
+   "summary": "Options dealers are primed to help push stocks higher.",
+   "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-17T20:43:00+00:00",
+   "canon": "https://marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+   "id": "3c74cd5a16e0",
+   "first_seen": "2026-12-17T21:40:50.335716+00:00"
+  },
+  {
+   "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+   "summary": "Company admits criminal conduct over failures to prevent transactions financing offences including child exploitation",
+   "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T21:08:37+00:00",
+   "canon": "https://ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+   "id": "523e4e8e097a",
+   "first_seen": "2026-12-17T21:40:50.335716+00:00"
   }
  ],
- "updated": "2026-12-17T20:41:36.125049+00:00"
+ "updated": "2026-12-17T21:40:50.335716+00:00"
 }
