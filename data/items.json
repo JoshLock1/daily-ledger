@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "China seeks to regulate relationships between humans and robots",
-   "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T18:53:03+00:00",
-   "canon": "https://bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "id": "4d10ab0fff2d",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
-   "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-   "summary": "A guide to how your tax bill will affected by the latest Scottish government budget.",
-   "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T19:07:34+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
-   "id": "dc6667f431d3",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
-   "title": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
-   "summary": "Ministers may blame the last government, but they too bear some responsibility and the short-term headache is theirs The resignation of Fintan Slye \u2013 the \u00a3770,000-a-year boss of the state-owned body responsible for keeping the lights on \u2013 has felt inevitable for a while. October\u2019s woolly finding by the law firm Eversheds of \u201ccultural and governance\u201d issues at the National Energy System Operator was survivable in itself. The deeper problem is the growing sense that the outside world is not getting the full picture of how close to the edge Britain\u2019s under-invested and badly designed power system",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T19:19:47+00:00",
-   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
-   "id": "56bb8b914beb",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
-   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-   "summary": "It\u2019s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry\u2019s growth.",
-   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-12-03T19:08:31+00:00",
-   "canon": "https://cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "id": "3b8969127302",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
    "title": "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
    "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
    "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
@@ -67,17 +23,6 @@
    "first_seen": "2026-12-03T19:59:36.459661+00:00"
   },
   {
-   "title": "How to invest your retirement account like Warren Buffett",
-   "summary": "These three principles don\u2019t have much to do with stock picking or market timing.",
-   "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T18:54:00+00:00",
-   "canon": "https://marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-   "id": "9f93f01f2133",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -86,17 +31,6 @@
    "published": "2026-12-03T21:35:35+00:00",
    "canon": "https://bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
    "id": "d2f71ea38afa",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Nvidia CEO's contentious Senate hearing in three minutes \u2013 video",
-   "summary": "Senators on both sides of the aisle grilled Jensen Huang during a hearing on Thursday. Democratic and Republican lawmakers questioned the Nvidia CEO on his recent reported affairs and national security issues surrounding his company's AI chips appearing in China Continue reading...",
-   "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T19:32:26+00:00",
-   "canon": "https://theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
-   "id": "063f05894a56",
    "first_seen": "2026-12-03T21:57:32.034333+00:00"
   },
   {
@@ -218,28 +152,6 @@
    "published": "2026-12-03T20:07:32+00:00",
    "canon": "https://ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
    "id": "22015fac492b",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Record 2C of warming in November rings alarm on Earth\u2019s stability, say scientists",
-   "summary": "Pacific Ocean warming cycle fuels extreme events",
-   "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T19:37:19+00:00",
-   "canon": "https://ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
-   "id": "2f7fb000ccc4",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Syrian navy chief and military officers killed in Saudi Arabia",
-   "summary": "Incident comes weeks after Damascus began military co-operation with Riyadh as it fights back against Houthi rebels",
-   "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T18:57:27+00:00",
-   "canon": "https://ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
-   "id": "14362601fd59",
    "first_seen": "2026-12-03T21:57:32.034333+00:00"
   },
   {
@@ -17720,7 +17632,29 @@
    "canon": "https://ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
    "id": "66577ae3ce48",
    "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-17T19:29:17+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "id": "f3cf39cfdcd7",
+   "first_seen": "2026-12-17T19:42:37.921074+00:00"
+  },
+  {
+   "title": "Cybersecurity stocks could see another huge year in 2027 \u2014 and these three are favored picks",
+   "summary": "Companies will have to beef up their defenses against cybersecurity attacks, favoring big names in the space.",
+   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-17T19:15:00+00:00",
+   "canon": "https://marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+   "id": "baf669cb0f54",
+   "first_seen": "2026-12-17T19:42:37.921074+00:00"
   }
  ],
- "updated": "2026-12-17T18:46:29.424138+00:00"
+ "updated": "2026-12-17T19:42:37.921074+00:00"
 }
