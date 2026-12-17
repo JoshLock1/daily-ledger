@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-   "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-   "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T10:18:30+00:00",
-   "canon": "https://bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-   "id": "887aee648283",
-   "first_seen": "2026-12-03T12:25:12.811898+00:00"
-  },
-  {
    "title": "Arm CEO \u2018negotiates hundreds of millions in pay\u2019 after rejecting Nvidia approach",
    "summary": "Rene Haas affirmed \u2018long-term commitment\u2019 to chip designer hours before Jensen Huang\u2019s reinstatement Business live \u2013 latest updates The boss of Arm has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia. The Arm chief executive, Rene Haas, would become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
    "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
@@ -64,28 +53,6 @@
    "published": "2026-12-03T12:11:00+00:00",
    "canon": "https://marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
    "id": "89ebb6bdbb40",
-   "first_seen": "2026-12-03T12:25:12.811898+00:00"
-  },
-  {
-   "title": "Why Salesforce\u2019s stock is falling hard in the wake of earnings",
-   "summary": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
-   "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T10:38:00+00:00",
-   "canon": "https://marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-   "id": "3e6e0b2acf5a",
-   "first_seen": "2026-12-03T12:25:12.811898+00:00"
-  },
-  {
-   "title": "\u2018The Hunting Wives\u2019 star Malin Akerman on the private disco in her new Connecticut home",
-   "summary": "Malin Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
-   "url": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T10:01:00+00:00",
-   "canon": "https://marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
-   "id": "1c4c57ed72a7",
    "first_seen": "2026-12-03T12:25:12.811898+00:00"
   },
   {
@@ -155,28 +122,6 @@
    "first_seen": "2026-12-03T12:25:12.811898+00:00"
   },
   {
-   "title": "Israeli opposition party at odds over plan to oust Netanyahu",
-   "summary": "Naftali Bennett\u2019s B\u2019Yachad splits over proposed co-operation with Arab lawmakers as Gadi Eisenkot pushes to form new government",
-   "url": "https://www.ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T10:41:47+00:00",
-   "canon": "https://ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6?syn-25a6b1a6=1",
-   "id": "6a66cd99dffa",
-   "first_seen": "2026-12-03T12:25:12.811898+00:00"
-  },
-  {
-   "title": "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
-   "summary": "Incoming central bank president will face multiple challenges from the start",
-   "url": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T09:58:52+00:00",
-   "canon": "https://ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
-   "id": "c3eb34833ce9",
-   "first_seen": "2026-12-03T12:25:12.811898+00:00"
-  },
-  {
    "title": "Is AI to blame for the graduate recession?",
    "summary": "Trouble may have started with Zoom, not ChatGPT",
    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
@@ -185,28 +130,6 @@
    "published": "2026-12-03T12:15:43+00:00",
    "canon": "https://economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
    "id": "1dccc2233ac8",
-   "first_seen": "2026-12-03T12:25:12.811898+00:00"
-  },
-  {
-   "title": "Is OPEC about to implode?",
-   "summary": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-12-03T10:23:19+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-   "id": "7e5e63b61fb7",
-   "first_seen": "2026-12-03T12:25:12.811898+00:00"
-  },
-  {
-   "title": "Diversifying supply chains is hard\u2014just ask Europe",
-   "summary": "The EU is trying to reduce its economic dependencies on China",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-12-03T10:19:15+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-   "id": "93459d5bee1f",
    "first_seen": "2026-12-03T12:25:12.811898+00:00"
   },
   {
@@ -1230,17 +1153,6 @@
    "published": "2026-12-03T16:35:58+00:00",
    "canon": "https://theguardian.com/environment/2026/dec/03/how-shower-heat-recovery-belfast-switzerland",
    "id": "f7fcd87705c1",
-   "first_seen": "2026-12-04T08:35:00.472843+00:00"
-  },
-  {
-   "title": "Why Norway\u2019s retailers are picking up the tab for coastal cleanups in one of the most remote places in the world",
-   "summary": "The job of removing tonnes of plastic waste is being paid for by plastic bag sales. But does the scheme work? The crew of the PolarXplorer, an ice-class expedition vessel, are unloading cargo gathered from the far shores of Norway\u2019s most remote and inaccessible islands, in the high Arctic. Workers in hard hats guide a crane hoisting bulging white bags full of plastic waste from the hold and into Longyearbyen harbour in Svalbard archipelago. In the far distance, glaciers slope into the grey sea. The task of removing tonnes of plastic waste, some of it elbow-deep, from the shores of one of Europ",
-   "url": "https://www.theguardian.com/environment/2026/dec/03/why-norways-retailers-are-picking-up-the-tab-for-coastal-cleanups-in-one-of-the-most-remote-places-in-the-world",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T10:00:47+00:00",
-   "canon": "https://theguardian.com/environment/2026/dec/03/why-norways-retailers-are-picking-up-the-tab-for-coastal-cleanups-in-one-of-the-most-remote-places-in-the-world",
-   "id": "9ae7403f33ba",
    "first_seen": "2026-12-04T08:35:00.472843+00:00"
   },
   {
@@ -17632,7 +17544,84 @@
    "canon": "https://cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "id": "3bc946d38b1b",
    "first_seen": "2026-12-17T09:50:25.586971+00:00"
+  },
+  {
+   "title": "\u2018I can afford it\u2019: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+   "summary": "\u201cMy wife thinks I would be foolish to give him the money.\u201d",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-17T10:15:00+00:00",
+   "canon": "https://marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "id": "527eee63dd3c",
+   "first_seen": "2026-12-17T10:45:26.684826+00:00"
+  },
+  {
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+   "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-17T09:51:00+00:00",
+   "canon": "https://marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "id": "87234c26c479",
+   "first_seen": "2026-12-17T10:45:26.684826+00:00"
+  },
+  {
+   "title": "China signals extension of US trade war truce",
+   "summary": "Donald Trump had said d\u00e9tente would be extended past January 10 deadline ahead of G20 summit",
+   "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T10:04:44+00:00",
+   "canon": "https://ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+   "id": "913a9f6054de",
+   "first_seen": "2026-12-17T10:45:26.684826+00:00"
+  },
+  {
+   "title": "Democrats probe Trump DoJ\u2019s \u2018failure\u2019 to investigate Jensen Huang case",
+   "summary": "Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials",
+   "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T09:45:06+00:00",
+   "canon": "https://ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+   "id": "6d860b958cc5",
+   "first_seen": "2026-12-17T10:45:26.684826+00:00"
+  },
+  {
+   "title": "Philippine vice-president Sara Duterte convicted in impeachment trial",
+   "summary": "Landmark ruling set to bar frontrunner for next presidency from public office",
+   "url": "https://www.ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T09:32:30+00:00",
+   "canon": "https://ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd?syn-25a6b1a6=1",
+   "id": "5860566b151e",
+   "first_seen": "2026-12-17T10:45:26.684826+00:00"
+  },
+  {
+   "title": "BBC funding row is a product of Starmer\u2019s wasted years",
+   "summary": "Andy Burnham will pay for Labour\u2019s failure to make hard decisions in first two years of parliament",
+   "url": "https://www.ft.com/content/6255b8df-ff80-474a-94d7-c616bc00bc0b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T09:30:06+00:00",
+   "canon": "https://ft.com/content/6255b8df-ff80-474a-94d7-c616bc00bc0b?syn-25a6b1a6=1",
+   "id": "23015832e60c",
+   "first_seen": "2026-12-17T10:45:26.684826+00:00"
+  },
+  {
+   "title": "Indians are borrowing against their family gold",
+   "summary": "Literally",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+   "source": "The Economist Finance (headlines only)",
+   "tier": "analysis",
+   "published": "2026-12-17T09:35:00+00:00",
+   "canon": "https://economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+   "id": "c10083ba1e93",
+   "first_seen": "2026-12-17T10:45:26.684826+00:00"
   }
  ],
- "updated": "2026-12-17T09:50:25.586971+00:00"
+ "updated": "2026-12-17T10:45:26.684826+00:00"
 }
