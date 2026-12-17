@@ -1,72 +1,6 @@
 {
  "items": [
   {
-   "title": "Licence fee decision will be made with cost of living in mind, PM says",
-   "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
-   "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T17:51:43+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
-   "id": "086bcdcce674",
-   "first_seen": "2026-12-03T18:02:39.344191+00:00"
-  },
-  {
-   "title": "Leeds tram system could cost up to \u00a35.1bn, double previous estimates",
-   "summary": "Independent review warns \u2018risk of nugatory spend is high\u2019 as West Yorkshire mayor defends mass transit plan The Leeds tram could cost up to \u00a35.1bn, double previous estimates, according to figures laid out in a full business case drawn up by the West Yorkshire combined authority. The proposal, to be submitted to the Treasury if approved by the authority\u2019s board next week, will show that the tram would probably cost about \u00a31bn more than using buses for the planned West Yorkshire mass transit scheme. Continue reading...",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T17:38:54+00:00",
-   "canon": "https://theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
-   "id": "547a184186fa",
-   "first_seen": "2026-12-03T18:02:39.344191+00:00"
-  },
-  {
-   "title": "Anthropic shares reach a new high as cybersecurity fears spike",
-   "summary": "Anthropic has called cybersecurity \u201cone of our most important near-term opportunities.\u201d",
-   "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T18:01:00+00:00",
-   "canon": "https://marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-   "id": "449bf8297b8a",
-   "first_seen": "2026-12-03T18:02:39.344191+00:00"
-  },
-  {
-   "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-   "summary": "An urgent warning from the NSA and tech giants could trigger a massive cybersecurity spending boom",
-   "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T17:52:00+00:00",
-   "canon": "https://marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
-   "id": "dfbf9b915991",
-   "first_seen": "2026-12-03T18:02:39.344191+00:00"
-  },
-  {
-   "title": "Stocks are bouncing \u2014 but bonds are still stressed out about the AI trade",
-   "summary": "\u201cCredit needs to stay calm,\u201d says one strategist. \u201cOtherwise, the Fed becomes the Grinch as it relates to markets.\u201d",
-   "url": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T17:48:00+00:00",
-   "canon": "https://marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
-   "id": "7bd52d626418",
-   "first_seen": "2026-12-03T18:02:39.344191+00:00"
-  },
-  {
-   "title": "Jared Kushner sues book publisher over alleged billions in Gulf payments",
-   "summary": "Donald Trump\u2019s son-in-law seeking damages over what he calls \u2018preposterous\u2019 bribery claims",
-   "url": "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T17:46:50+00:00",
-   "canon": "https://ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
-   "id": "ecbf9cada799",
-   "first_seen": "2026-12-03T18:02:39.344191+00:00"
-  },
-  {
    "title": "China seeks to regulate relationships between humans and robots",
    "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
    "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
@@ -97,17 +31,6 @@
    "published": "2026-12-03T19:19:47+00:00",
    "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
    "id": "56bb8b914beb",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
-   "title": "Has AI cracked encryption? - The Latest",
-   "summary": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose to encryption. So is our data safe and will it stay that way? Michael Safi asks global technology r",
-   "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T18:33:23+00:00",
-   "canon": "https://theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
-   "id": "ac7029539d4c",
    "first_seen": "2026-12-03T19:59:36.459661+00:00"
   },
   {
@@ -152,28 +75,6 @@
    "published": "2026-12-03T18:54:00+00:00",
    "canon": "https://marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
    "id": "9f93f01f2133",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
-   "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
-   "summary": "Regulators have urged lenders to move faster on encryption technology before it is undermined by rapid advances in AI",
-   "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T18:08:36+00:00",
-   "canon": "https://ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
-   "id": "b125a128e2c4",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
-   "title": "Russia escalates rhetoric over Kaliningrad",
-   "summary": "Moscow angry over western moves to further restrict its borders with Europe",
-   "url": "https://www.ft.com/content/3b1d5269-2ed6-452b-9945-f52a70ff1828?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T17:50:25+00:00",
-   "canon": "https://ft.com/content/3b1d5269-2ed6-452b-9945-f52a70ff1828?syn-25a6b1a6=1",
-   "id": "eca9e6a69a1f",
    "first_seen": "2026-12-03T19:59:36.459661+00:00"
   },
   {
@@ -339,28 +240,6 @@
    "published": "2026-12-03T18:57:27+00:00",
    "canon": "https://ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
    "id": "14362601fd59",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Scotland promises \u2018world\u2019s highest tax on private jets\u2019",
-   "summary": "The levy will reach almost \u00a36,000 per passenger for flights on the largest planes",
-   "url": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T18:27:01+00:00",
-   "canon": "https://ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
-   "id": "680882293b04",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Kim Jong Un\u2019s cynical but skilful game",
-   "summary": "The nuclear-armed dictator is given the red-carpet treatment in China",
-   "url": "https://www.ft.com/content/1226e004-32a7-4a05-ad14-1c5134eb124c?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T18:23:18+00:00",
-   "canon": "https://ft.com/content/1226e004-32a7-4a05-ad14-1c5134eb124c?syn-25a6b1a6=1",
-   "id": "012106bd3549",
    "first_seen": "2026-12-03T21:57:32.034333+00:00"
   },
   {
@@ -17753,7 +17632,95 @@
    "canon": "https://ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
    "id": "27038af2c4b9",
    "first_seen": "2026-12-17T17:38:28.887810+00:00"
+  },
+  {
+   "title": "Christmas joy for Poundland workers after jobs are saved",
+   "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
+   "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-17T18:35:47+00:00",
+   "canon": "https://bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+   "id": "f085125c1989",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+   "summary": "Andy Burnham\u2019s 10-year plan proposes big changes to how the UK electricity market works in what looks like a scaling back of clean energy ambitions Hope for Britain? Here\u2019s one bit that qualifies from the 10-year plan. The penny has dropped (finally) in government that clean energy is not a free lunch in itself, whatever the former energy secretary Ed Miliband used to tweet . To improve the UK\u2019s energy market, ministers will need to have an iron grip on costs , build the infrastructure in the right order, ensure ageing gas plants don\u2019t become the accidental beneficiaries of energy transition a",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-17T18:29:37+00:00",
+   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+   "id": "81f82670da86",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
+   "summary": "While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited UK politics live \u2013 latest updates Continue reading...",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-17T17:39:14+00:00",
+   "canon": "https://theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+   "id": "c9b82906e4f4",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "Peers lash out at Burnham\u2019s plans to abolish House of Lords",
+   "summary": "King Charles publicly signals concerns about proposal for new \u2018senate of the nations and regions\u2019 in PM\u2019s 10-year plan",
+   "url": "https://www.ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T18:31:47+00:00",
+   "canon": "https://ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7?syn-25a6b1a6=1",
+   "id": "ae3d9324d9d5",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "Burnham\u2019s ambitions for UK state face test of fiscal reality",
+   "summary": "Blueprint promises \u2018public control\u2019 in a range of areas but economists point to squeezed public finances",
+   "url": "https://www.ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T18:23:02+00:00",
+   "canon": "https://ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea?syn-25a6b1a6=1",
+   "id": "7300576fb130",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+   "summary": "US attorney-general casts doubt on commerce secretary\u2019s claim that the suspected spy Alice Huang will soon be indicted",
+   "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T18:19:59+00:00",
+   "canon": "https://ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+   "id": "696ddfe2b089",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "Why Trump\u2019s Board of Peace will fail in Gaza",
+   "summary": "Until Israel is held accountable, reconstruction efforts in the strip cannot succeed",
+   "url": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T17:54:50+00:00",
+   "canon": "https://ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
+   "id": "8fa9fef12516",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
+  },
+  {
+   "title": "Don\u2019t expect the Lords to go quietly",
+   "summary": "Burnham\u2019s plan for a new UK \u2018senate of the nations and regions\u2019 will prove easier said than done",
+   "url": "https://www.ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T17:44:43+00:00",
+   "canon": "https://ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
+   "id": "66577ae3ce48",
+   "first_seen": "2026-12-17T18:46:29.424138+00:00"
   }
  ],
- "updated": "2026-12-17T17:38:28.887810+00:00"
+ "updated": "2026-12-17T18:46:29.424138+00:00"
 }
