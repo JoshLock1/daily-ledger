@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
-   "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T19:57:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-   "id": "c856e53ad017",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
-   "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
-   "summary": "The Nvidia CEO\u2019s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
-   "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T19:44:00+00:00",
-   "canon": "https://marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-   "id": "7d9196e51468",
-   "first_seen": "2026-12-03T19:59:36.459661+00:00"
-  },
-  {
    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -89,28 +67,6 @@
    "first_seen": "2026-12-03T21:57:32.034333+00:00"
   },
   {
-   "title": "How Warren Buffett\u2019s stock-selection strategy can live forever",
-   "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway\u2019s long-term return",
-   "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T20:36:00+00:00",
-   "canon": "https://marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
-   "id": "cd8cb28e4a35",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Should you worry about AI cracking the encryption on your bank account? Here\u2019s what to know.",
-   "summary": "Tech giants are sounding the alarm on cybersecurity. Here\u2019s what consumers should do \u2014 and not do.",
-   "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-03T20:32:00+00:00",
-   "canon": "https://marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-   "id": "cea7e77dd90c",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
    "title": "Huang hammered by senators over AI chip smuggling and national security",
    "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
    "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
@@ -130,28 +86,6 @@
    "published": "2026-12-03T21:00:10+00:00",
    "canon": "https://ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
    "id": "99d0459dd696",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
-   "summary": "Sarah Rogers\u2019 meeting with nationalist politicians has caused unease in the region",
-   "url": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T20:28:19+00:00",
-   "canon": "https://ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
-   "id": "27eee7f91d7f",
-   "first_seen": "2026-12-03T21:57:32.034333+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-   "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-   "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-03T20:07:32+00:00",
-   "canon": "https://ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-   "id": "22015fac492b",
    "first_seen": "2026-12-03T21:57:32.034333+00:00"
   },
   {
@@ -17654,7 +17588,40 @@
    "canon": "https://marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
    "id": "baf669cb0f54",
    "first_seen": "2026-12-17T19:42:37.921074+00:00"
+  },
+  {
+   "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+   "summary": "The next batch of software earnings come with a \u201creal risk of disappointment\u201d \u2014 but Microsoft could be a standout in the gloomy sector, according to analysts.",
+   "url": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-17T19:42:00+00:00",
+   "canon": "https://marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+   "id": "e60bf013b322",
+   "first_seen": "2026-12-17T20:41:36.125049+00:00"
+  },
+  {
+   "title": "Two top Perella Weinberg rainmakers set to depart for rival Evercore",
+   "summary": "Wall Street boutique is struggling to retain talent after the collapse of merger talks with Piper Sandler earlier this year",
+   "url": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-17T20:39:24+00:00",
+   "canon": "https://ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+   "id": "f7b3de07dc28",
+   "first_seen": "2026-12-17T20:41:36.125049+00:00"
+  },
+  {
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "source": "Federal Reserve Press Releases",
+   "tier": "primary",
+   "published": "2026-12-17T20:30:00+00:00",
+   "canon": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "id": "1c193128a486",
+   "first_seen": "2026-12-17T20:41:36.125049+00:00"
   }
  ],
- "updated": "2026-12-17T19:42:37.921074+00:00"
+ "updated": "2026-12-17T20:41:36.125049+00:00"
 }
