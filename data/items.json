@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-   "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T14:53:09+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-   "id": "523b930ad856",
-   "first_seen": "2026-12-03T15:32:31.362423+00:00"
-  },
-  {
-   "title": "Free Christmas Day lunch for those facing hardship",
-   "summary": "Little Marrakesh is arranging a free takeaway meal on Christmas Day.",
-   "url": "https://www.bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T15:07:38+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss",
-   "id": "99b9a6f5a7cc",
-   "first_seen": "2026-12-03T15:32:31.362423+00:00"
-  },
-  {
-   "title": "The Briefing Room",
-   "summary": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
-   "url": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-03T15:17:00+00:00",
-   "canon": "https://bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
-   "id": "a42f47136c4e",
-   "first_seen": "2026-12-03T15:32:31.362423+00:00"
-  },
-  {
-   "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-   "summary": "European Commission says Facebook and Instagram owner has left users exposed to \u2018risk of severe financial losses\u2019 EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to \u201ca risk of severe financial losses\u201d. The European Commission said Meta was in breach of the EU\u2019s Digital Services Act (DSA) over alleged failings to protect users from scammers. Continue reading...",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T14:51:54+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-   "id": "c0116a5607ad",
-   "first_seen": "2026-12-03T15:32:31.362423+00:00"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy \u2013 live",
-   "summary": "Republican senator says hearing will try to determine \u2018who knew what and when\u2019 while Democrat says \u2018these lies are not accidental\u2019 amid concerns Nvidia CEO\u2019s affair created a national security risk for the US Sign up for the Breaking News US email The Senate banking committee where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO has begun. Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls. Continue reading...",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T15:24:05+00:00",
-   "canon": "https://theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "id": "c0e11f3148a3",
-   "first_seen": "2026-12-03T15:32:31.362423+00:00"
-  },
-  {
    "title": "Licence fee decision will be made with cost of living in mind, PM says",
    "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
    "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
@@ -108,17 +53,6 @@
    "published": "2026-12-03T17:38:54+00:00",
    "canon": "https://theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
    "id": "547a184186fa",
-   "first_seen": "2026-12-03T18:02:39.344191+00:00"
-  },
-  {
-   "title": "Is the UK government prepared for an AI attack? \u2013 podcast",
-   "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the UK government behind the curve on AI threats, and what can it do? You can read about senior Labour MP\u2019s concerns about AI safety here Tell us what you think of Guardian podcasts with our survey here S",
-   "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-03T15:39:50+00:00",
-   "canon": "https://theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
-   "id": "65b66ed54653",
    "first_seen": "2026-12-03T18:02:39.344191+00:00"
   },
   {
@@ -17808,7 +17742,62 @@
    "canon": "https://ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
    "id": "54c3785e94d8",
    "first_seen": "2026-12-17T14:50:54.965369+00:00"
+  },
+  {
+   "title": "Failing water companies to become public-owned or not-for-profit, says Burnham",
+   "summary": "PM says sector in England and Wales will shift to \u2018mixed market\u2019 and decisions taken \u2018on a case-by-case basis\u2019 Burnham promises to \u2018build a more hopeful Britain\u2019 by investing in young people UK politics live \u2013 latest updates Andy Burnham has said the government will bring failing water companies into public or not-for-profit ownership in a proposed shake-up of the water industry in England and Wales \u2013 but ruled out widespread nationalisation of the sector. The prime minister said he wanted to end the \u201cfailed ideological experiment\u201d of privatisation for the entire English and Welsh water indust",
+   "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-17T15:32:21+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+   "id": "cffc6a373fb4",
+   "first_seen": "2026-12-17T15:41:49.318559+00:00"
+  },
+  {
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-17T14:30:01+00:00",
+   "canon": "https://cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "id": "d802089339cb",
+   "first_seen": "2026-12-17T15:41:49.318559+00:00"
+  },
+  {
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "summary": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-17T14:32:08+00:00",
+   "canon": "https://cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "id": "95df389199b7",
+   "first_seen": "2026-12-17T15:41:49.318559+00:00"
+  },
+  {
+   "title": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
+   "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-17T15:35:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "id": "c42759e560c2",
+   "first_seen": "2026-12-17T15:41:49.318559+00:00"
+  },
+  {
+   "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+   "summary": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "source": "Bank of England News",
+   "tier": "primary",
+   "published": "2026-12-17T15:00:00+00:00",
+   "canon": "https://bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "id": "6aad440cf5c4",
+   "first_seen": "2026-12-17T15:41:49.318559+00:00"
   }
  ],
- "updated": "2026-12-17T14:50:54.965369+00:00"
+ "updated": "2026-12-17T15:41:49.318559+00:00"
 }
