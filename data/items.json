@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "New film I See Buildings Fall Like Lightning explores realities of life in your 20s",
-   "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-   "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-04T11:44:26+00:00",
-   "canon": "https://bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-   "id": "86dc057137a8",
-   "first_seen": "2026-12-04T12:07:56.545573+00:00"
-  },
-  {
-   "title": "Explosion at Russia\u2019s secretive nuclear weapons centre kills five",
-   "summary": "Authorities say propellant detonated at Soviet-era atomic research facility, but no fissile materials were affected",
-   "url": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T12:05:01+00:00",
-   "canon": "https://ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
-   "id": "ee7de12ca990",
-   "first_seen": "2026-12-04T12:07:56.545573+00:00"
-  },
-  {
-   "title": "How I defeated Lord Vol-demort in November",
-   "summary": "For equities, it was one of the most volatile months in half a decade",
-   "url": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T12:00:03+00:00",
-   "canon": "https://ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
-   "id": "e522b45ef26c",
-   "first_seen": "2026-12-04T12:07:56.545573+00:00"
-  },
-  {
-   "title": "Nathana\u00ebl Benjamin reappointed to the Financial Policy Committee",
-   "summary": "Nathana\u00ebl Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-   "source": "Bank of England News",
-   "tier": "primary",
-   "published": "2026-12-04T12:00:00+00:00",
-   "canon": "https://bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-   "id": "f468edfe0a1b",
-   "first_seen": "2026-12-04T12:07:56.545573+00:00"
-  },
-  {
    "title": "US unexpectedly sheds 6,000 jobs in November",
    "summary": "Economists had expected the economy to add 90,000 in the month.",
    "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
@@ -53,28 +9,6 @@
    "published": "2026-12-04T14:22:07+00:00",
    "canon": "https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
    "id": "2ce1c08b52d6",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
-   "title": "Designer Sir Paul Smith pledges estate to foundation",
-   "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
-   "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-04T12:37:44+00:00",
-   "canon": "https://bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
-   "id": "c77ea2eda3ed",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
-   "title": "Jensen Huang Senate hearing exposes Republicans\u2019 growing rift with Trump",
-   "summary": "Lawmakers appear to be breaking with Trump\u2019s reign after dozens of Republican candidates lost midterm races Republican lawmakers fiercely grilled Jensen Huang, the Nvidia CEO , during Senate testimony this week, exposing a growing appetite within the party to break with Donald Trump after their midterm defeat. For more than roughly three hours , top Republicans allied with the US president pressed Huang on his affair with a suspected Chinese spy, his behavior as Nvidia\u2019s executive and his knowledge of chip smuggling. At times, they accused Huang of being uncommunicative and feigning naivety. C",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-04T12:08:21+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
-   "id": "818f203b31f8",
    "first_seen": "2026-12-04T14:23:41.146531+00:00"
   },
   {
@@ -144,50 +78,6 @@
    "first_seen": "2026-12-04T14:23:41.146531+00:00"
   },
   {
-   "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-   "summary": "Get ready for the jobs report as another blow may have landed on the AI trade.",
-   "url": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T12:34:00+00:00",
-   "canon": "https://marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
-   "id": "81527209fa2f",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
-   "title": "Micron\u2019s stock tends to look cheapest right before a bust. Is this time different?",
-   "summary": "A simple math exercise shows just how resilient Micron shares would be if the boom in memory-chip prices subsided.",
-   "url": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T12:29:00+00:00",
-   "canon": "https://marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
-   "id": "e96a24419529",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
-   "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances",
-   "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
-   "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T12:28:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-   "id": "70068ead9928",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
-   "title": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
-   "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
-   "url": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T12:11:00+00:00",
-   "canon": "https://marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
-   "id": "4e1f29e3d995",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
    "title": "US economy unexpectedly loses 6,000 jobs in November",
    "summary": "Report comes ahead of Federal Reserve meeting next week",
    "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
@@ -218,28 +108,6 @@
    "published": "2026-12-04T12:53:43+00:00",
    "canon": "https://ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd?syn-25a6b1a6=1",
    "id": "dcfb00386667",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
-   "title": "China steps up to avoid UN climate science body running out of funding",
-   "summary": "\u2018We won a battle but we have not won the war,\u2019 diplomat warns over IPCC fight",
-   "url": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T12:38:49+00:00",
-   "canon": "https://ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
-   "id": "795bc69c412a",
-   "first_seen": "2026-12-04T14:23:41.146531+00:00"
-  },
-  {
-   "title": "What\u2019s the matter with Britain? Martin Wolf talks to economist John Van Reenen",
-   "summary": "The LSE professor and government adviser on managing innovation \u2014 and why the UK could be well placed to benefit from AI",
-   "url": "https://www.ft.com/content/f59c350a-6b03-4671-9da7-ee7f78bb7874?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T12:30:02+00:00",
-   "canon": "https://ft.com/content/f59c350a-6b03-4671-9da7-ee7f78bb7874?syn-25a6b1a6=1",
-   "id": "6593f72bce62",
    "first_seen": "2026-12-04T14:23:41.146531+00:00"
   },
   {
@@ -526,17 +394,6 @@
    "published": "2026-12-04T18:16:11+00:00",
    "canon": "https://theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
    "id": "397305c4b07c",
-   "first_seen": "2026-12-04T19:11:55.518144+00:00"
-  },
-  {
-   "title": "Sold out in six minutes: Endo, the London restaurant that is harder to book than Glastonbury",
-   "summary": "Scramble for tables at sushi chef Endo Kazutoshi\u2019s new 10-seat venue is justified, critics say One is the most famous music festival in the world, and the other is a tiny restaurant in Chelsea, west London, where you might expect to dine on scallop nigiri and tuna hand rolls. But getting a table at Endo is now more difficult than securing Glastonbury tickets. The new restaurant by the feted sushi chef Endo Kazutoshi booked all its tables for the rest of the year in just six minutes when they went on sale in October. Kazutoshi said the restaurant\u2019s booking system showed that 18,000 people were ",
-   "url": "https://www.theguardian.com/food/2026/dec/04/london-restaurant-endo-sushi-bookings",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-04T12:24:08+00:00",
-   "canon": "https://theguardian.com/food/2026/dec/04/london-restaurant-endo-sushi-bookings",
-   "id": "f62e8c241d0c",
    "first_seen": "2026-12-04T19:11:55.518144+00:00"
   },
   {
@@ -17544,7 +17401,95 @@
    "canon": "https://ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665?syn-25a6b1a6=1",
    "id": "0501ff5c5f82",
    "first_seen": "2026-12-18T11:41:50.714826+00:00"
+  },
+  {
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-18T12:20:42+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "id": "e1d96b4f3f23",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
+  },
+  {
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-18T00:42:47+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "id": "473e6e329bc1",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
+  },
+  {
+   "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch\u2019s former head of technical analysis sees a 12% drop ahead.",
+   "summary": "Mary Ann Bartels explains why the rally hasn\u2019t changed her mind and why she\u2019s worried about more Fed rate hikes. Plus, why Nike is asking investors for more time \u2014 and what a historic migration shift could mean for Social Security.",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T12:13:00+00:00",
+   "canon": "https://marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+   "id": "9f8476c6148a",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
+  },
+  {
+   "title": "This week\u2019s sharp stock-market rally was right on schedule. Here\u2019s why it might not last, according to these strategists.",
+   "summary": "Equities became very oversold, says Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
+   "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T12:00:00+00:00",
+   "canon": "https://marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+   "id": "a527744ae04e",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
+  },
+  {
+   "title": "AI profits are \u2018on steroids\u2019 and it\u2019s going to be bad news if there\u2019s a decline in spending, says famed short seller",
+   "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
+   "url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T11:40:00+00:00",
+   "canon": "https://marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+   "id": "f023ddb09704",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
+  },
+  {
+   "title": "US tech stocks set to weaken after one-day surge",
+   "summary": "Markets extend uncertain run as investors grapple with outlook for AI",
+   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T12:50:46+00:00",
+   "canon": "https://ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+   "id": "c4fbb22986fa",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
+  },
+  {
+   "title": "UK government drops clean energy target",
+   "summary": "Pledge for 95% of electricity in Britain to come from low-carbon sources by 2030 was introduced by Ed Miliband",
+   "url": "https://www.ft.com/content/35337ffd-5194-454c-b5f1-bfc4f22f4538?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T12:17:01+00:00",
+   "canon": "https://ft.com/content/35337ffd-5194-454c-b5f1-bfc4f22f4538?syn-25a6b1a6=1",
+   "id": "d7d4e2c82438",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
+  },
+  {
+   "title": "Can mavericks rescue the high street with housing?",
+   "summary": "Across the UK, entrepreneurs on a mission to save their thoroughfares are converting forlorn, boarded-up buildings into homes \u2014 aiming to restore not just town centres, but community pride",
+   "url": "https://www.ft.com/content/4b8632cf-8d5b-412a-a044-8820b9600039?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T12:00:11+00:00",
+   "canon": "https://ft.com/content/4b8632cf-8d5b-412a-a044-8820b9600039?syn-25a6b1a6=1",
+   "id": "5d7c993fc2e5",
+   "first_seen": "2026-12-18T12:53:39.242247+00:00"
   }
  ],
- "updated": "2026-12-18T11:41:50.714826+00:00"
+ "updated": "2026-12-18T12:53:39.242247+00:00"
 }
