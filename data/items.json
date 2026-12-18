@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Nvidia finds \u2018material weakness\u2019 in controls over financial reporting",
-   "summary": "Chip group says it is \u2018unable to file\u2019 quarterly report as board\u2019s probe into chief executive Jensen Huang widens",
-   "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T22:28:41+00:00",
-   "canon": "https://ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-   "id": "a37917740b1b",
-   "first_seen": "2026-12-04T22:57:20.791841+00:00"
-  },
-  {
    "title": "Thousands of toys on offer from \u00a31 at charity sale",
    "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
    "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
@@ -17247,7 +17236,40 @@
    "canon": "https://ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
    "id": "10fff667e1e8",
    "first_seen": "2026-12-18T21:39:02.574187+00:00"
+  },
+  {
+   "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+   "summary": "\u201cDemand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,\u201d an analyst says.",
+   "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T22:01:00+00:00",
+   "canon": "https://marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "id": "606b4bf55165",
+   "first_seen": "2026-12-18T22:37:11.372257+00:00"
+  },
+  {
+   "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
+   "summary": "Nvidia\u2019s stock performance ranks second-to-last in a major chip index for the year.",
+   "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T21:47:00+00:00",
+   "canon": "https://marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "id": "1eeb4434c294",
+   "first_seen": "2026-12-18T22:37:11.372257+00:00"
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
+   "summary": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
+   "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T21:29:35+00:00",
+   "canon": "https://ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
+   "id": "6631a07f61f8",
+   "first_seen": "2026-12-18T22:37:11.372257+00:00"
   }
  ],
- "updated": "2026-12-18T21:39:02.574187+00:00"
+ "updated": "2026-12-18T22:37:11.372257+00:00"
 }
