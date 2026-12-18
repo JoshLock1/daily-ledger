@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "title": "Chancellor confirms \u00a31.2bn miners' pension cash move",
-   "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-04T20:51:29+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-   "id": "7e231266e448",
-   "first_seen": "2026-12-04T21:55:07.878599+00:00"
-  },
-  {
-   "title": "The winners and losers of November\u2019s job market, in 3 charts",
-   "summary": "The Bureau of Labor Statistics\u2019 jobs report released Friday estimates 6,000 job losses",
-   "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T21:21:00+00:00",
-   "canon": "https://marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
-   "id": "4f0d6c182e32",
-   "first_seen": "2026-12-04T21:55:07.878599+00:00"
-  },
-  {
-   "title": "US Supreme Court allows firing squad execution of former soldier",
-   "summary": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
-   "url": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T20:47:13+00:00",
-   "canon": "https://ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
-   "id": "b94642a81d3f",
-   "first_seen": "2026-12-04T21:55:07.878599+00:00"
-  },
-  {
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-12-04T21:30:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "id": "327c2133d1d7",
-   "first_seen": "2026-12-04T21:55:07.878599+00:00"
-  },
-  {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-04T21:13:36+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "id": "0327a8b5d591",
-   "first_seen": "2026-12-04T22:57:20.791841+00:00"
-  },
-  {
    "title": "Nvidia finds \u2018material weakness\u2019 in controls over financial reporting",
    "summary": "Chip group says it is \u2018unable to file\u2019 quarterly report as board\u2019s probe into chief executive Jensen Huang widens",
    "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
@@ -17247,7 +17192,62 @@
    "canon": "https://ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
    "id": "237a10cbfe62",
    "first_seen": "2026-12-18T20:38:47.813949+00:00"
+  },
+  {
+   "title": "Gas bills to rise by \u00a3237 a year from January",
+   "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-18T21:26:25+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+   "id": "9b7472e06336",
+   "first_seen": "2026-12-18T21:39:02.574187+00:00"
+  },
+  {
+   "title": "Marijuana stocks plunge after judge recommends against rescheduling for recreational weed",
+   "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge\u2019s recommendation.",
+   "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T21:37:00+00:00",
+   "canon": "https://marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "id": "6133373a0545",
+   "first_seen": "2026-12-18T21:39:02.574187+00:00"
+  },
+  {
+   "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
+   "summary": "You\u2019ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T20:47:00+00:00",
+   "canon": "https://marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "id": "f7b7f6f630ae",
+   "first_seen": "2026-12-18T21:39:02.574187+00:00"
+  },
+  {
+   "title": "How the cyber hackers stole Australian Christmas",
+   "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+   "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T21:00:09+00:00",
+   "canon": "https://ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+   "id": "e7460dd0f189",
+   "first_seen": "2026-12-18T21:39:02.574187+00:00"
+  },
+  {
+   "title": "Kevin Warsh\u2019s battle against inflation spells \u2018tough love\u2019 for Wall Street",
+   "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+   "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T20:44:52+00:00",
+   "canon": "https://ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+   "id": "10fff667e1e8",
+   "first_seen": "2026-12-18T21:39:02.574187+00:00"
   }
  ],
- "updated": "2026-12-18T20:38:47.813949+00:00"
+ "updated": "2026-12-18T21:39:02.574187+00:00"
 }
