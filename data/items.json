@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "AI isn\u2019t coming for your job. It\u2019s creating new ones instead.",
-   "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it\u2019s destroying.",
-   "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T20:22:00+00:00",
-   "canon": "https://marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
-   "id": "c36a687ff2bb",
-   "first_seen": "2026-12-04T20:54:54.820667+00:00"
-  },
-  {
-   "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-   "summary": "Fresh questions about OpenAI\u2019s growth trajectory are hanging over Oracle\u2019s stock and credit markets.",
-   "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T20:16:00+00:00",
-   "canon": "https://marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-   "id": "749c4e2a94df",
-   "first_seen": "2026-12-04T20:54:54.820667+00:00"
-  },
-  {
-   "title": "Housing costs aren\u2019t just a Gen Z problem \u2014 their parents also pay a price when young adults buy homes",
-   "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-   "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T20:15:00+00:00",
-   "canon": "https://marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-   "id": "341ac9f009e3",
-   "first_seen": "2026-12-04T20:54:54.820667+00:00"
-  },
-  {
-   "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-   "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-   "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T20:00:08+00:00",
-   "canon": "https://ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-   "id": "452b9c488ff7",
-   "first_seen": "2026-12-04T20:54:54.820667+00:00"
-  },
-  {
    "title": "Chancellor confirms \u00a31.2bn miners' pension cash move",
    "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
    "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
@@ -75,17 +31,6 @@
    "published": "2026-12-04T20:47:13+00:00",
    "canon": "https://ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
    "id": "b94642a81d3f",
-   "first_seen": "2026-12-04T21:55:07.878599+00:00"
-  },
-  {
-   "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
-   "summary": "Brazilian president\u2019s policy shift escalates fight with Argentina over the South American customs bloc\u2019s future",
-   "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T20:16:00+00:00",
-   "canon": "https://ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
-   "id": "9bdb97578731",
    "first_seen": "2026-12-04T21:55:07.878599+00:00"
   },
   {
@@ -17269,7 +17214,40 @@
    "canon": "https://ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
    "id": "b57dffde88e4",
    "first_seen": "2026-12-18T19:45:46.445610+00:00"
+  },
+  {
+   "title": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
+   "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I\u2019m resigning from Google DeepMind. We must slow AI development \u2013 now A leading researcher in Google\u2019s elite artificial intelligence division has resigned with a warning that the industry could trigger an \u201cAI Chernobyl\u201d. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T19:37:05+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "id": "3bcd4dd3635c",
+   "first_seen": "2026-12-18T20:38:47.813949+00:00"
+  },
+  {
+   "title": "I\u2019m resigning from Google DeepMind. We must slow AI development \u2013 now | Neel Nanda",
+   "summary": "I spent years trying to ensure we would notice before AIs go rogue. I\u2019m quitting to focus on buying the world time Lead Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown I just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the \u201cminds\u201d \u2013 understand the reasoning \u2013 of AIs. A central hope of plans to make AI safe is that we could use interpretability to notice before AIs go rogue. Unfortunately, AI development is going too fast. I don\u2019t expect interpretability to be ready in time",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T19:38:03+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+   "id": "f1d89d42bf4a",
+   "first_seen": "2026-12-18T20:38:47.813949+00:00"
+  },
+  {
+   "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+   "summary": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
+   "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T20:10:32+00:00",
+   "canon": "https://ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+   "id": "237a10cbfe62",
+   "first_seen": "2026-12-18T20:38:47.813949+00:00"
   }
  ],
- "updated": "2026-12-18T19:45:46.445610+00:00"
+ "updated": "2026-12-18T20:38:47.813949+00:00"
 }
