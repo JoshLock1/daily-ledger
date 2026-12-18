@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "Stocks hit as OpenAI \u2018missing revenue targets\u2019, and encryption fears hurt bitcoin \u2013 business live",
-   "summary": "Rolling coverage of the latest economic and financial news Bitcoin dips to lowest level in two years after encryption warnings stoke fear Shares in troubled UK housebuilder Vistry have dropped 3% at the start of trading, towards a record low, following reports that the world\u2019s three biggest trade credit insurers have withdrawn coverage for its suppliers. The Financial Times are reporting that Allianz Trade , Coface and Atradius have told insurance brokers that they will wind down existing policies on Vistry as concerns grow over the housebuilder\u2019s financial health. Suppliers purchase credit in",
-   "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-04T08:19:48+00:00",
-   "canon": "https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-   "id": "522522069453",
-   "first_seen": "2026-12-04T08:35:00.472843+00:00"
-  },
-  {
-   "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
-   "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T08:11:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-   "id": "b8ad163cad26",
-   "first_seen": "2026-12-04T08:35:00.472843+00:00"
-  },
-  {
-   "title": "Wall Street set to open lower after new AI fears spook investors",
-   "summary": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
-   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T08:18:53+00:00",
-   "canon": "https://ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "id": "f6920b76b84a",
-   "first_seen": "2026-12-04T08:35:00.472843+00:00"
-  },
-  {
-   "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-12-04T08:15:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "id": "f7b4d79aa807",
-   "first_seen": "2026-12-04T08:35:00.472843+00:00"
-  },
-  {
    "title": "UK growth forecast upgraded for next year by OECD",
    "summary": "The research organisation says there will be continued challenges with higher energy costs and interest rates next year.",
    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
@@ -17588,7 +17544,62 @@
    "canon": "https://ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
    "id": "f23e3cea6d3e",
    "first_seen": "2026-12-18T08:03:32.078393+00:00"
+  },
+  {
+   "title": "Grand Theft Auto VI release boosts UK retail sales",
+   "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-18T08:45:54+00:00",
+   "canon": "https://bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "id": "a359085e3535",
+   "first_seen": "2026-12-18T08:54:54.008649+00:00"
+  },
+  {
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-18T07:48:21+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "id": "061fa6f01d73",
+   "first_seen": "2026-12-18T08:54:54.008649+00:00"
+  },
+  {
+   "title": "Japan approves sweeping defence overhaul to combat rising threats",
+   "summary": "Prime Minister Sanae Takaichi has already sought large increase in security spending",
+   "url": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T08:25:55+00:00",
+   "canon": "https://ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
+   "id": "6cacb0c5ef3b",
+   "first_seen": "2026-12-18T08:54:54.008649+00:00"
+  },
+  {
+   "title": "\u2018Grand Theft Auto VI\u2019 release helps drive unexpected rise in British retail sales",
+   "summary": "ONS says 0.3% increase in November driven in part by strong video game sales",
+   "url": "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T07:49:42+00:00",
+   "canon": "https://ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+   "id": "a8bc7c2e50dd",
+   "first_seen": "2026-12-18T08:54:54.008649+00:00"
+  },
+  {
+   "title": "India\u2019s Motel 6 owner Oyo goes public on third attempt",
+   "summary": "Shares in parent company Prism surge in Mumbai after it raised $360mn in long-delayed listing",
+   "url": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T07:17:16+00:00",
+   "canon": "https://ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
+   "id": "a2496fc704cb",
+   "first_seen": "2026-12-18T08:54:54.008649+00:00"
   }
  ],
- "updated": "2026-12-18T08:03:32.078393+00:00"
+ "updated": "2026-12-18T08:54:54.008649+00:00"
 }
