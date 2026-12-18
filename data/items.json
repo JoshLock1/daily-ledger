@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "What has gone wrong at UK social housing specialist Vistry Group?",
-   "summary": "Housebuilder blames worsening housing market \u2013 but analysts say shift in focus in 2023 may have sowed seeds of financial woes The Cotswolds is best known for its villages of quaint, old cottages built from the local honey-coloured stone, but about five miles from Stroud, fields have given way to a large new development of red-brick modern houses. The new community of Great Oldbury, which is located in swathe of green close to the M5 motorway, is now home to 1,350 households, with a further 600 properties planned. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-04T16:00:00+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group",
-   "id": "02d2dea43a31",
-   "first_seen": "2026-12-04T16:06:25.302431+00:00"
-  },
-  {
    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
@@ -64,28 +53,6 @@
    "published": "2026-12-04T17:01:00+00:00",
    "canon": "https://marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
    "id": "5513513a85ff",
-   "first_seen": "2026-12-04T18:02:04.666638+00:00"
-  },
-  {
-   "title": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
-   "summary": "The recent selloff in the stock market \u201cdoes some of the Fed\u2019s tightening for it,\u201d one portfolio manager said. \u201cA soft payroll number does not.\u201d",
-   "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T16:16:00+00:00",
-   "canon": "https://marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-   "id": "824262ea8490",
-   "first_seen": "2026-12-04T18:02:04.666638+00:00"
-  },
-  {
-   "title": "\u2018We have $4,000 a month in interest we don\u2019t even touch\u2019: I\u2019m 66 and financially secure. Why is it so hard to spend money?",
-   "summary": "\u201cWe live on a pension and Social Security, which is more than enough.\u201d",
-   "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T16:15:00+00:00",
-   "canon": "https://marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "id": "8696f551d80c",
    "first_seen": "2026-12-04T18:02:04.666638+00:00"
   },
   {
@@ -17381,17 +17348,6 @@
    "first_seen": "2026-12-18T14:49:14.470741+00:00"
   },
   {
-   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-   "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-04T15:52:20+00:00",
-   "canon": "https://cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "id": "42f7e1f5a625",
-   "first_seen": "2026-12-18T15:40:24.291499+00:00"
-  },
-  {
    "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
    "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
@@ -17412,7 +17368,73 @@
    "canon": "https://marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
    "id": "1476ad2b6aae",
    "first_seen": "2026-12-18T15:40:24.291499+00:00"
+  },
+  {
+   "title": "Bee Network fares frozen for whole of 2027",
+   "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-18T15:54:49+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
+   "id": "c7a4dccf48a3",
+   "first_seen": "2026-12-18T16:40:28.384608+00:00"
+  },
+  {
+   "title": "Christmas \u2018panic weekend\u2019 shopping expected to hit record \u00a33.6bn in UK",
+   "summary": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices Business live \u2013 latest updates Traffic on UK roads expected to peak on Friday as Christmas getaway begins Britons are expected to splash out a record \u00a33.6bn over the final \u201cpanic weekend\u201d before Christmas, as fashion retailers slash prices to reel in last-minute shoppers. The amount spent in UK stores is forecast to be 4% higher than the final festive shopping weekend of 2025, with nearly 37 million shoppers hitting the high street, according to research. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T16:07:13+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+   "id": "9f4f1b13a91b",
+   "first_seen": "2026-12-18T16:40:28.384608+00:00"
+  },
+  {
+   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they\u2019re working out how to make money doing it.",
+   "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-18T16:38:00+00:00",
+   "canon": "https://marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "id": "5b30e8ff2cc0",
+   "first_seen": "2026-12-18T16:40:28.384608+00:00"
+  },
+  {
+   "title": "The twisted victory of globalisation",
+   "summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+   "url": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T16:00:09+00:00",
+   "canon": "https://ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+   "id": "79068df01100",
+   "first_seen": "2026-12-18T16:40:28.384608+00:00"
+  },
+  {
+   "title": "Burnham has a plan \u2014 but can he pay for it?",
+   "summary": "The PM\u2019s opponents are right to frame it as 10 years of tax rises",
+   "url": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T15:58:50+00:00",
+   "canon": "https://ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1?syn-25a6b1a6=1",
+   "id": "ce6245cb7df4",
+   "first_seen": "2026-12-18T16:40:28.384608+00:00"
+  },
+  {
+   "title": "Bowman, Opening Remarks",
+   "summary": "Speech At the Policy Roundtable: A Discussion with Federal and State Financial Regulators and Industry Leaders, Little Rock, Arkansas",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "source": "Federal Reserve Speeches",
+   "tier": "primary",
+   "published": "2026-12-18T16:00:00+00:00",
+   "canon": "https://federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "id": "90ce212df24a",
+   "first_seen": "2026-12-18T16:40:28.384608+00:00"
   }
  ],
- "updated": "2026-12-18T15:40:24.291499+00:00"
+ "updated": "2026-12-18T16:40:28.384608+00:00"
 }
