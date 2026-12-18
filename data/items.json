@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-12-04T18:58:12+00:00",
-   "canon": "https://cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "id": "d54397e18830",
-   "first_seen": "2026-12-04T19:11:55.518144+00:00"
-  },
-  {
-   "title": "State pension and child maintenance sites back online after cyber-attack",
-   "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-04T19:29:18+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-   "id": "f3426f20023f",
-   "first_seen": "2026-12-04T20:54:54.820667+00:00"
-  },
-  {
    "title": "AI isn\u2019t coming for your job. It\u2019s creating new ones instead.",
    "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it\u2019s destroying.",
    "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
@@ -53,17 +31,6 @@
    "published": "2026-12-04T20:15:00+00:00",
    "canon": "https://marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
    "id": "341ac9f009e3",
-   "first_seen": "2026-12-04T20:54:54.820667+00:00"
-  },
-  {
-   "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-   "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
-   "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T19:35:00+00:00",
-   "canon": "https://marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-   "id": "4d04564647ae",
    "first_seen": "2026-12-04T20:54:54.820667+00:00"
   },
   {
@@ -207,17 +174,6 @@
    "published": "2026-12-04T23:38:44+00:00",
    "canon": "https://theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
    "id": "2bd31e96571d",
-   "first_seen": "2026-12-05T08:21:23.450784+00:00"
-  },
-  {
-   "title": "Burnham delays water industry bill after demanding route to public ownership",
-   "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after Andy Burnham demanded a more radical rewrite to pave the way for public ownership. The environment secretary, Angela Eagle, has been redrafting key parts of the legislation, which will reshape regulation in England and Wales and make it easier for the state to take control of failing companies such as Thames Water. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-04T19:37:56+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-   "id": "257fa0b86b6f",
    "first_seen": "2026-12-05T08:21:23.450784+00:00"
   },
   {
@@ -17291,7 +17247,29 @@
    "canon": "https://ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3",
    "id": "8a1ce4f98c18",
    "first_seen": "2026-12-18T18:49:39.346056+00:00"
+  },
+  {
+   "title": "Ukraine\u2019s ambassador to UK resigns from high-profile post",
+   "summary": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander",
+   "url": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T19:36:08+00:00",
+   "canon": "https://ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+   "id": "603866cffd77",
+   "first_seen": "2026-12-18T19:45:46.445610+00:00"
+  },
+  {
+   "title": "Robinhood users trading with Grok AI can opt out of human controls",
+   "summary": "Retail-focused brokerages are competing to make AI available to traders",
+   "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T18:34:38+00:00",
+   "canon": "https://ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+   "id": "b57dffde88e4",
+   "first_seen": "2026-12-18T19:45:46.445610+00:00"
   }
  ],
- "updated": "2026-12-18T18:49:39.346056+00:00"
+ "updated": "2026-12-18T19:45:46.445610+00:00"
 }
