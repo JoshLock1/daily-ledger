@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "UK growth forecast upgraded for next year by OECD",
-   "summary": "The research organisation says there will be continued challenges with higher energy costs and interest rates next year.",
-   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-04T10:02:13+00:00",
-   "canon": "https://bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-   "id": "8327381486ca",
-   "first_seen": "2026-12-04T10:13:55.055830+00:00"
-  },
-  {
-   "title": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
-   "summary": "These celebrities have spoken candidly about the health-related circumstances that inspired them to make a big move to a new home.",
-   "url": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-04T09:58:00+00:00",
-   "canon": "https://marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
-   "id": "877cb306a0ed",
-   "first_seen": "2026-12-04T10:13:55.055830+00:00"
-  },
-  {
    "title": "New film I See Buildings Fall Like Lightning explores realities of life in your 20s",
    "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
    "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
@@ -31,17 +9,6 @@
    "published": "2026-12-04T11:44:26+00:00",
    "canon": "https://bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
    "id": "86dc057137a8",
-   "first_seen": "2026-12-04T12:07:56.545573+00:00"
-  },
-  {
-   "title": "World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-   "summary": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development has warned. Against a febrile backdrop in markets, the Paris-based group of leading industrialised nations said the world economy had defied predictions for a slowdown this year despite the energy price shock from the Iran war. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-04T10:00:42+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-   "id": "96f48aa5139b",
    "first_seen": "2026-12-04T12:07:56.545573+00:00"
   },
   {
@@ -174,28 +141,6 @@
    "published": "2026-12-04T10:55:47+00:00",
    "canon": "https://ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
    "id": "d152f1f8653f",
-   "first_seen": "2026-12-04T12:07:56.545573+00:00"
-  },
-  {
-   "title": "AI-led attacks pose \u2018significant\u2019 threat to economies, OECD warns",
-   "summary": "Paris-based forecaster says artificial intelligence can cause \u2018real-world harm\u2019 even as it is driving global economic growth",
-   "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T10:00:04+00:00",
-   "canon": "https://ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
-   "id": "1c92a09b48b5",
-   "first_seen": "2026-12-04T12:07:56.545573+00:00"
-  },
-  {
-   "title": "UK\u2019s growth upgraded most of any G7 country",
-   "summary": "OECD now expects GDP to expand 1.6% this year despite Iran war",
-   "url": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-04T10:00:04+00:00",
-   "canon": "https://ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
-   "id": "c2e093ab38dd",
    "first_seen": "2026-12-04T12:07:56.545573+00:00"
   },
   {
@@ -17610,7 +17555,95 @@
    "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
    "id": "18f496ca5c3c",
    "first_seen": "2026-12-18T09:49:23.864084+00:00"
+  },
+  {
+   "title": "UK car production slumps to lowest November level since 1952",
+   "summary": "Output fell to 52,176 vehicles and was partly due to parts shortage forcing temporary shutdown of Mini factory Business live \u2013 latest updates British car manufacturing has slumped to its lowest level for November since 1952, dented by the temporary closure of BMW\u2019s Mini factory in Oxfordshire because of parts shortages. The Society of Motor Manufacturers and Traders (SMMT) said total UK vehicle production of cars and commercial vehicles fell 16.1% year on year in November to 55,369, ending three consecutive months of growth. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T10:25:41+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+   "id": "fb26e5670497",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
+  },
+  {
+   "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+   "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Business live \u2013 latest updates Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in food sales from the government\u2019s Be Ready campaign. The Office for National Statistics (ONS) said the volume of goods sold in Great Britain increased 0.3% month on month in November, defying economists\u2019 expectations of a 0.2% fall. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T09:41:21+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+   "id": "5772301c4aa7",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
+  },
+  {
+   "title": "Germany is emerging from a multiyear slump, says Bundesbank",
+   "summary": "Europe\u2019s largest economy set to grow by 1% for four years in a row, says new forecast",
+   "url": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T10:00:07+00:00",
+   "canon": "https://ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1",
+   "id": "fac18874a297",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
+  },
+  {
+   "title": "Burnham defends plan to scrap House of Lords",
+   "summary": "Prime minister says new senate would be \u2018halfway house\u2019 before a fully elected upper chamber",
+   "url": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T09:59:51+00:00",
+   "canon": "https://ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
+   "id": "74adee33f92d",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
+  },
+  {
+   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+   "summary": "Policy rates at 1.5% mark a 31-year high following Friday\u2019s move",
+   "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T09:38:35+00:00",
+   "canon": "https://ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+   "id": "387f510b7c9f",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
+  },
+  {
+   "title": "Burnham\u2019s 10-year plan presumes the state knows best",
+   "summary": "PM\u2019s proposals look more like they were designed to take Labour into the next general election than to be implemented in the next two years",
+   "url": "https://www.ft.com/content/c6983414-0644-4fad-87ef-e5644279a7f6?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T09:30:08+00:00",
+   "canon": "https://ft.com/content/c6983414-0644-4fad-87ef-e5644279a7f6?syn-25a6b1a6=1",
+   "id": "d4536c70bc8a",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
+  },
+  {
+   "title": "Apocalypse now \u2014 inside the hidden churches of Peru",
+   "summary": "Matthieu Salvaing captures the baroque radiance of these Andean masterpieces",
+   "url": "https://www.ft.com/content/af4d0802-860b-4def-9b1a-ef2b85e5b3eb",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-18T09:30:08+00:00",
+   "canon": "https://ft.com/content/af4d0802-860b-4def-9b1a-ef2b85e5b3eb",
+   "id": "346bca8b2615",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
+  },
+  {
+   "title": "PRA, FCA and Lloyd\u2019s implement coordinated approach to appointments for the Lloyd\u2019s market",
+   "summary": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd\u2019s (Lloyd\u2019s) have agreed to take forward a new approach for senior management function appointments at Lloyd\u2019s managing agents, following the successful completion of a pilot.",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "source": "Bank of England News",
+   "tier": "primary",
+   "published": "2026-12-18T10:00:00+00:00",
+   "canon": "https://bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "id": "475212fe5a9a",
+   "first_seen": "2026-12-18T10:45:46.235842+00:00"
   }
  ],
- "updated": "2026-12-18T09:49:23.864084+00:00"
+ "updated": "2026-12-18T10:45:46.235842+00:00"
 }
