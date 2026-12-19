@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Community cafe tackles food poverty and isolation",
-   "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
-   "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-05T12:20:06+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
-   "id": "441bcd78976f",
-   "first_seen": "2026-12-05T13:04:07.472190+00:00"
-  },
-  {
-   "title": "\u2018I used to put my kids in the car\u2019: the problems faced by female delivery drivers",
-   "summary": "Childcare and access to toilets are among the issues cited by women working in the sector in the UK \u201cPlease can I use your toilet?\u201d Catherine Meechan asks a member of staff at a restaurant where she was collecting a bag of food. \u201cNo,\u201d is the sharp answer. \u201cI could understand it if the place had been full of customers, or if there was a whole queue of delivery drivers waiting to use the toilet,\u201d she says. \u201cBut it was completely empty.\u201d Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-05T12:00:26+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
-   "id": "bfdb49aed9e2",
-   "first_seen": "2026-12-05T13:04:07.472190+00:00"
-  },
-  {
-   "title": "\u2018It\u2019s just an empty tax\u2019: small retailers reel from Trump tariffs as holiday season heats up",
-   "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports. Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsin, said the 18 months since the first tariffs were enacted in April 2025 had been \u201ca huge struggle\u201d. Continue reading...",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-05T12:00:26+00:00",
-   "canon": "https://theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-   "id": "c3c66e3cb848",
-   "first_seen": "2026-12-05T13:04:07.472190+00:00"
-  },
-  {
    "title": "These big stocks have enticing dividend yields \u2014 but are those payouts safe?",
    "summary": "A look at companies\u2019 cash flow can provide comfort \u2014 or raise red flags for possible dividend cuts.",
    "url": "https://www.marketwatch.com/story/these-big-stocks-have-enticing-dividend-yields-but-are-those-payouts-safe-a5be4526?mod=mw_rss_topstories",
@@ -53,17 +20,6 @@
    "published": "2026-12-05T13:00:00+00:00",
    "canon": "https://marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176?mod=mw_rss_topstories",
    "id": "aae6c518cfd0",
-   "first_seen": "2026-12-05T13:04:07.472190+00:00"
-  },
-  {
-   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-   "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
-   "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-05T12:30:00+00:00",
-   "canon": "https://marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-   "id": "6dfdecb93407",
    "first_seen": "2026-12-05T13:04:07.472190+00:00"
   },
   {
@@ -97,28 +53,6 @@
    "published": "2026-12-05T13:30:00+00:00",
    "canon": "https://marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
    "id": "848fc2e5862e",
-   "first_seen": "2026-12-05T14:14:59.864852+00:00"
-  },
-  {
-   "title": "At least 5 killed in separatist attack on Pakistan copper mine",
-   "summary": "Foreign hostages held following assault on Reko Diq project part-owned by Canada\u2019s Barrick",
-   "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-05T12:42:45+00:00",
-   "canon": "https://ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
-   "id": "efd8494e6bf9",
-   "first_seen": "2026-12-05T14:14:59.864852+00:00"
-  },
-  {
-   "title": "\u2018Warren Buffett\u2019s town\u2019: Omaha grieves for its local hero",
-   "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-   "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-05T12:00:09+00:00",
-   "canon": "https://ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-   "id": "b5beff392335",
    "first_seen": "2026-12-05T14:14:59.864852+00:00"
   },
   {
@@ -1340,17 +1274,6 @@
    "published": "2026-12-06T21:30:00+00:00",
    "canon": "https://bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&at_campaign=rss",
    "id": "d39ffeb11295",
-   "first_seen": "2026-12-07T10:22:38.116177+00:00"
-  },
-  {
-   "title": "Money Box",
-   "summary": "Help for more water customers as consumers get more powers.",
-   "url": "https://www.bbc.co.uk/sounds/play/m003584k?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-05T12:30:00+00:00",
-   "canon": "https://bbc.co.uk/sounds/play/m003584k?at_medium=RSS&at_campaign=rss",
-   "id": "c9e2b2a76f95",
    "first_seen": "2026-12-07T10:22:38.116177+00:00"
   },
   {
@@ -17214,7 +17137,51 @@
    "canon": "https://ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
    "id": "0ece635c9a2b",
    "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+   "summary": "Governments around the world are advising citizens to put together an emergency kit. Here\u2019s what you need to know Governments around the world have been advising their citizens to put together a kit to help them survive an emergency. This week New Zealand\u2019s national emergency management agency suggested people stock up on three days\u2019 worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack. Continue reading...",
+   "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-19T12:00:38+00:00",
+   "canon": "https://theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+   "id": "406083827e3e",
+   "first_seen": "2026-12-19T12:47:40.072343+00:00"
+  },
+  {
+   "title": "AI is supposed to replace millions of workers. I still can\u2019t get my printer to work | Gene Marks",
+   "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn\u2019t the first time. She is protesting against the \u201ccorporations that displace human delivery workers in order to enrich their own bottom line\u201d. She\u2019s not wrong. Some corporations are replacing people with technology. And, if you believe the predictions, the future looks kind of terrifying for the typical worker. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-19T12:00:38+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+   "id": "cda12d501bd9",
+   "first_seen": "2026-12-19T12:47:40.072343+00:00"
+  },
+  {
+   "title": "Huge sinkhole opens up under Fourth Avenue in Brooklyn, New York \u2013 video",
+   "summary": "A broken water main caused a large sinkhole at an intersection in Brooklyn, New York, forcing the evacuation of four buildings and leaving about 30 people displaced. The hole opened after a water main broke at about 3am, damaging the road and affecting a nearby building Continue reading...",
+   "url": "https://www.theguardian.com/world/video/2026/dec/19/sinkhole-fourth-avenue-brooklyn-new-york-video",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-19T11:26:47+00:00",
+   "canon": "https://theguardian.com/world/video/2026/dec/19/sinkhole-fourth-avenue-brooklyn-new-york-video",
+   "id": "b7877a775b94",
+   "first_seen": "2026-12-19T12:47:40.072343+00:00"
+  },
+  {
+   "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+   "summary": "These overlooked companies may emerge as winners from Washington\u2019s political shakeup",
+   "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-19T12:30:00+00:00",
+   "canon": "https://marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+   "id": "24b0c0220dbb",
+   "first_seen": "2026-12-19T12:47:40.072343+00:00"
   }
  ],
- "updated": "2026-12-19T11:36:18.445740+00:00"
+ "updated": "2026-12-19T12:47:40.072343+00:00"
 }
