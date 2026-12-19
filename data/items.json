@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "China\u2019s electric vehicle price war is coming to Britain, Geely boss says",
-   "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country\u2019s brutal electric vehicle price war, according to the UK boss of one brand. Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with \u201cmore price competition\u201d. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-05T11:00:24+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-   "id": "1fca51a3f431",
-   "first_seen": "2026-12-05T11:55:10.633890+00:00"
-  },
-  {
-   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-   "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told. Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the ship or a battering from winter storms could cause an oil spill off the Jurassic Coast, England\u2019s only Unesco natural world heritage site. Continue reading...",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-05T11:00:24+00:00",
-   "canon": "https://theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-   "id": "76182b0ca47b",
-   "first_seen": "2026-12-05T11:55:10.633890+00:00"
-  },
-  {
-   "title": "US gun sales surge after Democratic sweep of midterm elections",
-   "summary": "Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions",
-   "url": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-05T11:00:08+00:00",
-   "canon": "https://ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f",
-   "id": "534e1ce348cb",
-   "first_seen": "2026-12-05T11:55:10.633890+00:00"
-  },
-  {
    "title": "Community cafe tackles food poverty and isolation",
    "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
    "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
@@ -251,17 +218,6 @@
    "published": "2026-12-06T00:57:49+00:00",
    "canon": "https://bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
    "id": "f19db264a1bd",
-   "first_seen": "2026-12-06T08:19:24.688077+00:00"
-  },
-  {
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-05T10:59:40+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "id": "970acfcf0f89",
    "first_seen": "2026-12-06T08:19:24.688077+00:00"
   },
   {
@@ -17170,7 +17126,95 @@
    "canon": "https://ft.com/content/5905c640-2359-11e0-8389-00144feab49a",
    "id": "d300e1f9cb43",
    "first_seen": "2026-12-19T09:39:30.372853+00:00"
+  },
+  {
+   "title": "\u2018Get on with\u2019 delivering \u00a35bn Leeds tram, Rachel Reeves tells ministers",
+   "summary": "Exclusive: Former chancellor says there is \u2018no alternative\u2019 as transport minister ponders whether project represents value for money Rachel Reeves has urged ministers to \u201cget on with\u201d delivering the \u00a35bn Leeds tram, and expressed frustration at a Whitehall review that criticised its handling by local leaders. The former chancellor said there was \u201cno alternative\u201d to a tram network for the West Yorkshire city, as ministers weigh up whether the project represents value for money. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T17:15:12+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+   "id": "f37deff11fcc",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "And the award for passing the buck goes to \u2026 Howard Lutnick\u2019s Nvidia testimony",
+   "summary": "The US commerce secretary\u2019s pugnacious performance at a Senate panel may have pleased Trump but left critics cold Howard Lutnick did enough to stay in favour with the one man who matters. The commerce secretary defended himself \u201cvery well\u201d, Donald Trump told journalist Maria Bartiromo during a business forum, adding: \u201cI can\u2019t imagine he\u2019ll need a pardon.\u201d But his testimony on Thursday to the Senate banking committee about the Nvidia scandal was otherwise an exercise in How to Lose Friends and Alienate People. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T21:54:43+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+   "id": "9d64e527dbcd",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "\u2018We\u2019re having way too much fun\u2019: the couple behind hit LaplandUK on why they won\u2019t sell it",
+   "summary": "Having drawn 400,000 UK visitors a year by opening in Manchester, they are aiming their sleigh further afield \u201cI always say that Father Christmas does not do marketing, so you\u2019ll never see an advert for LaplandUK,\u201d says Alison Battle, who founded the immersive festive attraction along with her husband, Mike, in 2007. \u201cYou won\u2019t see it advertised at the train station because children believe it\u2019s a real place, they\u2019ve been invited by Father Christmas, they don\u2019t want to see \u2018buy your tickets for Lapland\u2019.\u201d Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-19T10:00:34+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
+   "id": "21e0c5c5bbec",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "Vinted investigates fraudulent ad that directed app users to scam website",
+   "summary": "Users complain of having personal information harvested through link that appeared to be authorised by the platform Vinted has launched an investigation after a fraudulent advert appeared on its app, directing users to a website designed to harvest their personal information. The online marketplace said it had blocked the advertiser, associated accounts and matching advert designs across its platforms, and was working with its UK advertising provider to establish how the advert appeared. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T16:00:11+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
+   "id": "cdf959d8d1a3",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+   "summary": "The cuts will hit curation, conservation and education, as well as exhibitions and publications The Solomon R Guggenheim Museum in New York is laying off 36 people, or 14% of its staff, just days after opening a $1bn outpost in Abu Dhabi. The job cuts come after prior rounds of layoffs in the institution, including in 2025 when the museum cut 20 jobs, or about 7% of its staff. Continue reading...",
+   "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T21:35:27+00:00",
+   "canon": "https://theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+   "id": "eb0a40883df9",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "\u2018We found an amazing Bond\u2019: a sequel to 007 First Light is in development",
+   "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game studio, IO Interactive, released a huge hit game this year in the form of 007 First Light . Lauded as the best Bond game since GoldenEye 007 in the 1990s, First Light has sold five million copies so far. At LA\u2019s Game Awards in December, it was announced that Doja Cat is starring in an upcoming new mission, alongside Patrick Gibson as the game\u2019s younger, rougher-around-the-edges Bond. Today, it\u2019s also",
+   "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T14:00:10+00:00",
+   "canon": "https://theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+   "id": "33f381378c97",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
+   "summary": "Guardian reporter finds agency staff working shattering hours at facility run by Shein and TikTok Shop supplier UK workers in Chinese-owned warehouses deprived of pay and asked to work for free Tell us: have you seen pay irregularities in the UK agency worker sector? We know it is going to be another gruelling shift. At 7am on a cool October day, I am standing in a group of about 20 workers inside a large warehouse a mile behind Leicestershire\u2019s East Midlands airport \u2013 just 12 hours after many left feeling so drained. \u201cSick leave is not appreciated,\u201d one of the Chinese supervisors at the facil",
+   "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-18T14:10:08+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+   "id": "c44da0039a2d",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
+  },
+  {
+   "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+   "summary": "Lawmakers are deadlocked over Democrats\u2019 push to curtail Donald Trump\u2019s military action against the Islamic republic",
+   "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-19T11:00:00+00:00",
+   "canon": "https://ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+   "id": "0ece635c9a2b",
+   "first_seen": "2026-12-19T11:36:18.445740+00:00"
   }
  ],
- "updated": "2026-12-19T10:36:15.056094+00:00"
+ "updated": "2026-12-19T11:36:18.445740+00:00"
 }
