@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-12-05T13:54:33+00:00",
-   "canon": "https://cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "id": "856c207d957f",
-   "first_seen": "2026-12-05T15:49:44.877545+00:00"
-  },
-  {
    "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
    "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with \u2018ambitious, joined-up plans\u2019 would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned. Sources within the Department for Environment, Food & Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) budget, which ran to \u00a3738m in 2025-26. Continue reading...",
    "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
@@ -17181,7 +17170,51 @@
    "canon": "https://ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
    "id": "dee8514e144b",
    "first_seen": "2026-12-19T13:42:03.708027+00:00"
+  },
+  {
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-19T14:00:38+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "id": "4a78bcde6d5a",
+   "first_seen": "2026-12-19T14:36:09.191167+00:00"
+  },
+  {
+   "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
+   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-06T15:06:45+00:00",
+   "canon": "https://cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "id": "ccc77fff46fd",
+   "first_seen": "2026-12-19T14:36:09.191167+00:00"
+  },
+  {
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+   "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-19T14:00:00+00:00",
+   "canon": "https://marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "id": "53296f9601e9",
+   "first_seen": "2026-12-19T14:36:09.191167+00:00"
+  },
+  {
+   "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+   "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-19T14:00:00+00:00",
+   "canon": "https://ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+   "id": "24c75df295de",
+   "first_seen": "2026-12-19T14:36:09.191167+00:00"
   }
  ],
- "updated": "2026-12-19T13:42:03.708027+00:00"
+ "updated": "2026-12-19T14:36:09.191167+00:00"
 }
