@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-   "summary": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in the cryptography, the encoding that keeps data secure. Continue reading...",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-05T19:15:21+00:00",
-   "canon": "https://theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-   "id": "c331a264e70a",
-   "first_seen": "2026-12-05T21:50:58.073832+00:00"
-  },
-  {
    "title": "US military executes Fort Hood murderer by firing squad",
    "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
    "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
@@ -17214,7 +17203,18 @@
    "canon": "https://theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
    "id": "f24c8d6375bf",
    "first_seen": "2026-12-19T18:40:41.842594+00:00"
+  },
+  {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "summary": "\u201cMy father has diabetes, my mother has arthritis, and neither has long-term-care insurance.\u201d",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-19T19:31:00+00:00",
+   "canon": "https://marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "id": "cae620c81899",
+   "first_seen": "2026-12-19T19:37:18.980923+00:00"
   }
  ],
- "updated": "2026-12-19T18:40:41.842594+00:00"
+ "updated": "2026-12-19T19:37:18.980923+00:00"
 }
