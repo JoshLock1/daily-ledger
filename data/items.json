@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "US military executes Fort Hood murderer by firing squad",
-   "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
-   "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-05T21:07:45+00:00",
-   "canon": "https://ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-   "id": "93eb979e9e2f",
-   "first_seen": "2026-12-05T21:50:58.073832+00:00"
-  },
-  {
    "title": "Do you need a back-up bank account? Why millions of people already have one",
    "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
    "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
@@ -295,17 +284,6 @@
    "published": "2026-12-06T00:49:53+00:00",
    "canon": "https://ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
    "id": "2a08e29b8472",
-   "first_seen": "2026-12-06T08:19:24.688077+00:00"
-  },
-  {
-   "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-   "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-   "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-05T21:31:08+00:00",
-   "canon": "https://ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-   "id": "3f62bc96e5e5",
    "first_seen": "2026-12-06T08:19:24.688077+00:00"
   },
   {
@@ -17205,5 +17183,5 @@
    "first_seen": "2026-12-19T19:37:18.980923+00:00"
   }
  ],
- "updated": "2026-12-19T20:36:58.678425+00:00"
+ "updated": "2026-12-19T21:33:03.486969+00:00"
 }
