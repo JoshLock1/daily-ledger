@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "US F-16 downed near Iran was involved in friendly fire incident",
-   "summary": "Military says pilot is in good condition after aircraft mistakenly targeted by another American plane over Strait of Hormuz",
-   "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-06T21:28:58+00:00",
-   "canon": "https://ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
-   "id": "ed0e89f0b214",
-   "first_seen": "2026-12-06T21:52:12.554719+00:00"
-  },
-  {
-   "title": "Brazil\u2019s Supreme Court clears path for possible cut to Bolsonaro\u2019s sentence",
-   "summary": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters",
-   "url": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-06T21:13:47+00:00",
-   "canon": "https://ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
-   "id": "16262b5e71da",
-   "first_seen": "2026-12-06T21:52:12.554719+00:00"
-  },
-  {
    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
    "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
@@ -482,17 +460,6 @@
    "published": "2026-12-07T09:30:42+00:00",
    "canon": "https://bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
    "id": "166ad89f73f3",
-   "first_seen": "2026-12-07T10:22:38.116177+00:00"
-  },
-  {
-   "title": "Business Daily",
-   "summary": "What does Jensen Huang's return at Nvidia reveal about the tech sector's star founders?",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-06T21:30:00+00:00",
-   "canon": "https://bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&at_campaign=rss",
-   "id": "d39ffeb11295",
    "first_seen": "2026-12-07T10:22:38.116177+00:00"
   },
   {
@@ -17007,5 +16974,5 @@
    "first_seen": "2026-12-20T20:56:46.333763+00:00"
   }
  ],
- "updated": "2026-12-20T20:56:46.333763+00:00"
+ "updated": "2026-12-20T21:49:20.528738+00:00"
 }
