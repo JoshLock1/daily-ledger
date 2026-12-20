@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "Business secretary warns against laws to slow AI development",
-   "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-   "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-06T11:45:22+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-   "id": "cb051b22904e",
-   "first_seen": "2026-12-06T11:51:28.726042+00:00"
-  },
-  {
-   "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-   "summary": "Earnings are due from Adobe and Broadcom this week.",
-   "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-06T12:00:00+00:00",
-   "canon": "https://marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-   "id": "6a7f7434367e",
-   "first_seen": "2026-12-06T12:59:22.524532+00:00"
-  },
-  {
    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
    "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
    "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
@@ -75,39 +53,6 @@
    "published": "2026-12-06T13:00:00+00:00",
    "canon": "https://marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
    "id": "6efb8ba59abe",
-   "first_seen": "2026-12-06T14:05:31.781819+00:00"
-  },
-  {
-   "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
-   "summary": "Market Questions is the FT\u2019s guide to the week ahead",
-   "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-06T12:00:07+00:00",
-   "canon": "https://ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
-   "id": "77f0b6832a11",
-   "first_seen": "2026-12-06T14:05:31.781819+00:00"
-  },
-  {
-   "title": "How Poland caught up with Japan and Britain",
-   "summary": "Economic liberalisation has underpinned the nation\u2019s quiet ascent",
-   "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-06T12:00:07+00:00",
-   "canon": "https://ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
-   "id": "ee14d9411d09",
-   "first_seen": "2026-12-06T14:05:31.781819+00:00"
-  },
-  {
-   "title": "The US Fed should hold its nerve on inflation",
-   "summary": "But rate-setters need to be increasingly wary of aggravating market ructions",
-   "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-06T12:00:07+00:00",
-   "canon": "https://ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
-   "id": "147c52a1f911",
    "first_seen": "2026-12-06T14:05:31.781819+00:00"
   },
   {
@@ -17093,7 +17038,62 @@
    "canon": "https://ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
    "id": "7423534d7015",
    "first_seen": "2026-12-20T10:36:11.062114+00:00"
+  },
+  {
+   "title": "EV owners on how ditching petrol has improved their finances: \u2018It\u2019s a huge saving\u2019",
+   "summary": "Drivers say lower charging prices have eased cost of living pressure, but the UK government may still slash ZEV target \u201cWe don\u2019t pay road tax, we don\u2019t pay certain congestion charges and we also got the electric vehicle grant which took money off the price of the car. We absolutely love it,\u201d said Caz Conneller, 47, who bought a peppermint green fully electric Fiat Grande Panda in August and works at Clean Cities UK. Since then, she says, she has noticed that as a family they feel much better off. \u201cEveryday life is always \u2018have we got enough money for this?\u2019, and since we\u2019ve got the electric ca",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-20T12:00:08+00:00",
+   "canon": "https://theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
+   "id": "bc61025d5b61",
+   "first_seen": "2026-12-20T12:50:54.648650+00:00"
+  },
+  {
+   "title": "How long can organisations keep your data, and should you be concerned?",
+   "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen. You may have moved on \u2013 either by not buying from a retailer for years, or by closing or transferring an account \u2013 but there\u2019s a chance your data is still lurking on a system somewhere. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-20T12:00:05+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+   "id": "7741d524e842",
+   "first_seen": "2026-12-20T12:50:54.648650+00:00"
+  },
+  {
+   "title": "The economics of Manchester United\u2019s decline",
+   "summary": "The fall of a footballing giant reveals the costs of a broken production function",
+   "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-20T12:00:01+00:00",
+   "canon": "https://ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+   "id": "d3382b972220",
+   "first_seen": "2026-12-20T12:50:54.648650+00:00"
+  },
+  {
+   "title": "Is the tech sell-off over?",
+   "summary": "Market Questions is the FT\u2019s guide to the week ahead",
+   "url": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-20T12:00:01+00:00",
+   "canon": "https://ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
+   "id": "e7b93b5e7bb1",
+   "first_seen": "2026-12-20T12:50:54.648650+00:00"
+  },
+  {
+   "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+   "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-20T11:00:01+00:00",
+   "canon": "https://ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+   "id": "f1867ab40423",
+   "first_seen": "2026-12-20T12:50:54.648650+00:00"
   }
  ],
- "updated": "2026-12-20T11:35:57.156044+00:00"
+ "updated": "2026-12-20T12:50:54.648650+00:00"
 }
