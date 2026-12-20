@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Washington the focus with Fed rate decision and shutdown threat",
-   "summary": "US government shutdown threat, Nobel Prizes awarded, GDP updates",
-   "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-06T18:15:09+00:00",
-   "canon": "https://ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
-   "id": "1dabb4687fec",
-   "first_seen": "2026-12-06T19:57:22.009007+00:00"
-  },
-  {
-   "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh\u2019s central business district",
-   "summary": "Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital",
-   "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-06T17:57:45+00:00",
-   "canon": "https://ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
-   "id": "6bd7eb5ea2e5",
-   "first_seen": "2026-12-06T19:57:22.009007+00:00"
-  },
-  {
-   "title": "The stock market has become impossible to value",
-   "summary": "Soaring earnings are confounding the usual gauges",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-12-06T18:19:02+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
-   "id": "80e4fb96ddf7",
-   "first_seen": "2026-12-06T19:57:22.009007+00:00"
-  },
-  {
    "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
    "summary": "Former military chief\u2019s plan to be put to a Knesset vote in move that could herald end of current prime minister\u2019s long tenure as leader",
    "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
@@ -65,17 +32,6 @@
    "canon": "https://ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
    "id": "16262b5e71da",
    "first_seen": "2026-12-06T21:52:12.554719+00:00"
-  },
-  {
-   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-   "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-06T18:46:09+00:00",
-   "canon": "https://bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-   "id": "32668fa4adfe",
-   "first_seen": "2026-12-06T22:50:18.699402+00:00"
   },
   {
    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
@@ -17016,7 +16972,29 @@
    "canon": "https://economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
    "id": "9e9ca5578389",
    "first_seen": "2026-12-20T16:57:56.158692+00:00"
+  },
+  {
+   "title": "Serbians to get a new president for Christmas",
+   "summary": "Balkan election, early market closures, US and UK GDP updates",
+   "url": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-20T18:15:01+00:00",
+   "canon": "https://ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
+   "id": "ddb9838fe4f5",
+   "first_seen": "2026-12-20T18:48:38.645190+00:00"
+  },
+  {
+   "title": "China\u2019s AI industry is in a dark mood",
+   "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+   "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-20T18:00:01+00:00",
+   "canon": "https://ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+   "id": "1cc6264ec631",
+   "first_seen": "2026-12-20T18:48:38.645190+00:00"
   }
  ],
- "updated": "2026-12-20T17:52:36.834014+00:00"
+ "updated": "2026-12-20T18:48:38.645190+00:00"
 }
