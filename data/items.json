@@ -16589,17 +16589,6 @@
    "first_seen": "2026-12-19T14:36:09.191167+00:00"
   },
   {
-   "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
-   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-06T15:06:45+00:00",
-   "canon": "https://cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "id": "ccc77fff46fd",
-   "first_seen": "2026-12-19T14:36:09.191167+00:00"
-  },
-  {
    "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
    "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
    "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
@@ -17049,7 +17038,18 @@
    "canon": "https://ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
    "id": "0857d0009b93",
    "first_seen": "2026-12-20T14:51:32.819292+00:00"
+  },
+  {
+   "title": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts",
+   "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+   "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-20T15:01:00+00:00",
+   "canon": "https://marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "id": "94dc7c0de95c",
+   "first_seen": "2026-12-20T15:39:31.855078+00:00"
   }
  ],
- "updated": "2026-12-20T14:51:32.819292+00:00"
+ "updated": "2026-12-20T15:39:31.855078+00:00"
 }
