@@ -1,83 +1,6 @@
 {
  "items": [
   {
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-07T16:46:39+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "id": "ef2df57d55c1",
-   "first_seen": "2026-12-07T17:07:37.463508+00:00"
-  },
-  {
-   "title": "Elon Musk\u2019s Tesla and SpaceX end merger talks",
-   "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were \u2018unable to reach agreement\u2019 The billionaire Elon Musk\u2019s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world\u2019s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been \u201cunable to reach agreement\u201d on the terms of a combination, which Musk had supported. Continue reading...",
-   "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-07T15:55:11+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-   "id": "bc4c28c632d9",
-   "first_seen": "2026-12-07T17:07:37.463508+00:00"
-  },
-  {
-   "title": "Will the U.S. government shut down this week? Here are the odds.",
-   "summary": "Flight disruptions, economic data delays and more could result if funding lapses",
-   "url": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-07T16:14:00+00:00",
-   "canon": "https://marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
-   "id": "a3765c58fa84",
-   "first_seen": "2026-12-07T17:07:37.463508+00:00"
-  },
-  {
-   "title": "Next ECB president vows to \u2018act decisively\u2019 in event of bond market turmoil",
-   "summary": "Pablo Hern\u00e1ndez de Cos stresses that the central bank\u2019s fight against inflation must not be compromised by the financing needs of heavily indebted governments.",
-   "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T16:20:11+00:00",
-   "canon": "https://ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-   "id": "8b67f1090212",
-   "first_seen": "2026-12-07T17:07:37.463508+00:00"
-  },
-  {
-   "title": "Mexico raises minimum wage by double digits for ninth time",
-   "summary": "Basic salary is almost four times 2018 levels at $17.55 per day, but some economists warn it could now hurt formal job creation",
-   "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T16:06:58+00:00",
-   "canon": "https://ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
-   "id": "c83d3e4b3a3f",
-   "first_seen": "2026-12-07T17:07:37.463508+00:00"
-  },
-  {
-   "title": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
-   "summary": "Support comes as supplies of US-made Patriot missiles dwindle and Russia intensifies its bombardment of Kyiv and other cities",
-   "url": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T16:02:54+00:00",
-   "canon": "https://ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
-   "id": "762f10427f68",
-   "first_seen": "2026-12-07T17:07:37.463508+00:00"
-  },
-  {
-   "title": "AI could break Nato\u2019s encryption sooner than feared, chief warns",
-   "summary": "Mark Rutte says alliance is taking threat to its military secrets \u2018extremely seriously\u2019",
-   "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T16:00:14+00:00",
-   "canon": "https://ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
-   "id": "21f123c42717",
-   "first_seen": "2026-12-07T17:07:37.463508+00:00"
-  },
-  {
    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
    "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
    "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
@@ -16895,7 +16818,128 @@
    "canon": "https://ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1",
    "id": "6dea90ba049a",
    "first_seen": "2026-12-21T15:51:18.837447+00:00"
+  },
+  {
+   "title": "Anglo American mine\u2019s toxic spill into Chile river prompts environmental crisis",
+   "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills contaminating waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho river, which flows through the country\u2019s capital, Santiago. Continue reading...",
+   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-21T16:32:03+00:00",
+   "canon": "https://theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "id": "702ab2f75ec6",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+   "summary": "\u2018Profit for purpose\u2019 company set up in 2021 aimed to sell biodiversity and carbon credits and ecosystem services to fund projects A rewilding company that once owned three Highland estates has told its scientific staff they could be laid off amid fears the business could close down entirely. Highlands Rewilding was set up in 2021 by Jeremy Leggett, a former Greenpeace UK chief scientist, to prove that rewilding could be paid for by selling biodiversity and carbon credits, and \u201cecosystem services\u201d, on the open market. Continue reading...",
+   "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-21T16:00:39+00:00",
+   "canon": "https://theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+   "id": "72f2782fc706",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "When millionaires and billionaires say we should pay more tax, we\u2019re called hypocrites. Well, so be it | Nick Marple",
+   "summary": "Elon Musk attacked Lewis Hamilton for being rich and addressing inequality. But why? Rich people who can speak out should do so \u2018There are kids that are starving today when there\u2019s a trillionaire out there today,\u201d said Lewis Hamilton . \u201c[There\u2019s] more billionaires than ever before. There\u2019s clearly plenty of money, but in all the wrong places.\u201d He\u2019s taken stick for that stance, most notably from an angered Elon Musk . But I agree with it. That\u2019s not a given. I made a fortune from gambling. Most people have no idea that gambling winnings are completely tax-free in the UK. For the average person ",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/millionaires-billionaires-pay-more-tax-elon-musk-lewis-hamilton",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-21T11:00:32+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/21/millionaires-billionaires-pay-more-tax-elon-musk-lewis-hamilton",
+   "id": "df45e8f237dc",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "Will Burnham\u2019s 10-year plan really change Britain? This family\u2019s story shows the scale of the challenge | John Harris",
+   "summary": "Derya has been on the social housing waiting list for years. Only a radical overhaul of how the public sector deals with people will help her \u2018People all across the country want to feel that their lives are getting better, that they see a bright future for our children,\u201d says a passage in Hope for Britain , Andy Burnham\u2019s 10-year plan. It goes on: \u201cThese are the foundations of a good life, but for too many people, they are increasingly out of reach.\u201d A few days before the document triggered a media frenzy, I received an email from a woman I will call Derya, a single mother of three. \u201cI lived i",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-20T12:00:09+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
+   "id": "e33bdceec8ca",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "Andy Burnham\u2019s 10-year plan offers vision and hope | Letters",
+   "summary": "Readers respond to the prime minister\u2019s announcement of his blueprint for Britain The usually positive Jonathan Freedland seems to have had an attack of the Christmas grumps ( Opinion, 18 December ). The Tories (with initial Liberal Democrat support) spent more than a decade destroying or paralysing public services. Everything is in a mess \u2013 health, energy, water, housing, police, postal services, you name it. How encouraging to have a roadmap to rebuild these services and update the institutions that enabled this disaster. Of course it\u2019s ambitious. If your house is knocked down, you don\u2019t aim",
+   "url": "https://www.theguardian.com/politics/2026/dec/20/andy-burnhams-10-year-plan-offers-vision-and-hope",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-20T17:49:04+00:00",
+   "canon": "https://theguardian.com/politics/2026/dec/20/andy-burnhams-10-year-plan-offers-vision-and-hope",
+   "id": "aad7c4ec8ae0",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "Paris M\u00e9tro tickets and a homage to Sartre | Letters",
+   "summary": "Readers respond to an editorial on the Paris underground system going digital However inevitable the demise of the Paris M\u00e9tro ticket, it will bring sorrow to pilgrims to the grave of Jean-Paul Sartre in the Cimeti\u00e8re du Montparnasse ( Editorial, 17 December ). For years they have been leaving M\u00e9tro tickets tucked under a pebble on the joint grave of Sartre and Simone de Beauvoir. The most likely explanation for this homage comes in the final pages of Sartre\u2019s autobiography, Les Mots, where he accepts his existence as one of life\u2019s stowaways, an outsider, the \u201ctraveller without a ticket that I",
+   "url": "https://www.theguardian.com/world/2026/dec/20/paris-metro-tickets-and-a-homage-to-sartre",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-20T17:48:14+00:00",
+   "canon": "https://theguardian.com/world/2026/dec/20/paris-metro-tickets-and-a-homage-to-sartre",
+   "id": "719450f7e9f9",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "The Guardian view on Gianni Infantino\u2019s re-election campaign: football deserves better \u2013 but money is talking | Editorial",
+   "summary": "Despite multiple damning revelations, Fifa\u2019s president is the favourite to win a fourth term in office in March. Fans must hope for a shock result That there is to be no 2026 winner of the Fifa peace prize must count as one of the least surprising outcomes of the sporting year. Gianni Infantino\u2019s craven invention of the award was intended to serve a single function last December: the flattery of Donald Trump, as the US prepared to host the men\u2019s World Cup competition and Mr Infantino conducted secret negotiations to sell a future stake in the competition to US private equity. Fifa\u2019s president ",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-20T17:25:11+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
+   "id": "d349b34c966f",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "Sicily approves \u20ac500-a-month grants for young people who stay on the island",
+   "summary": "Sicilians aged 18 to 25 can claim up to \u20ac6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to \u20ac500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland. Under the scheme, called the \u201cincome to stay\u201d , eligible young Sicilians whose household income is \u20ac35,000 or less a year will be able to claim up to \u20ac6,000 over 12 months to help cover rent, ",
+   "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-21T10:39:38+00:00",
+   "canon": "https://theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+   "id": "0fe36a9f22eb",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
+   "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
+   "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-21T16:35:00+00:00",
+   "canon": "https://marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "id": "291b25a15e78",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "Washington\u2019s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "summary": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
+   "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-21T16:10:00+00:00",
+   "canon": "https://marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "id": "0ad80cfdec61",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
+  },
+  {
+   "title": "Minutes of the Money Market Committee meeting \u2013 December 2026",
+   "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+   "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+   "source": "Bank of England News",
+   "tier": "primary",
+   "published": "2026-12-21T12:38:39+00:00",
+   "canon": "https://bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+   "id": "42f665cd7b8d",
+   "first_seen": "2026-12-21T16:50:10.890281+00:00"
   }
  ],
- "updated": "2026-12-21T15:51:18.837447+00:00"
+ "updated": "2026-12-21T16:50:10.890281+00:00"
 }
