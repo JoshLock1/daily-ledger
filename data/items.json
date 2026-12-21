@@ -23,50 +23,6 @@
    "first_seen": "2026-12-07T12:02:10.393224+00:00"
   },
   {
-   "title": "How the Swiss teach four-year-olds to be independent",
-   "summary": "Kindergartens in Switzerland prize practical skills such as lighting fires, using knives and walking to school unaccompanied",
-   "url": "https://www.ft.com/content/115a9207-6f1b-4c0b-919a-9b0205017505?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T11:36:20+00:00",
-   "canon": "https://ft.com/content/115a9207-6f1b-4c0b-919a-9b0205017505?syn-25a6b1a6=1",
-   "id": "7ba98dfbf09a",
-   "first_seen": "2026-12-07T12:02:10.393224+00:00"
-  },
-  {
-   "title": "Accenture fires Americas chief over relationship with employee",
-   "summary": "John Walsh forced out after 40-year career at IT consulting group",
-   "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T11:35:08+00:00",
-   "canon": "https://ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
-   "id": "ea725b116cb4",
-   "first_seen": "2026-12-07T12:02:10.393224+00:00"
-  },
-  {
-   "title": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December",
-   "summary": "Calls for faster tightening are unlikely to manifest this month",
-   "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T11:30:04+00:00",
-   "canon": "https://ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
-   "id": "3a180e4c5db3",
-   "first_seen": "2026-12-07T12:02:10.393224+00:00"
-  },
-  {
-   "title": "China signals loose fiscal policy for 2027",
-   "summary": "Politburo calls for policymakers to prioritise lagging domestic demand to boost economy",
-   "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-07T11:12:21+00:00",
-   "canon": "https://ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
-   "id": "c861063015a2",
-   "first_seen": "2026-12-07T12:02:10.393224+00:00"
-  },
-  {
    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
    "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
@@ -16906,7 +16862,84 @@
    "canon": "https://marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
    "id": "274abe0fc7c3",
    "first_seen": "2026-12-21T10:55:16.294791+00:00"
+  },
+  {
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-21T11:21:05+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "id": "aa41faacac26",
+   "first_seen": "2026-12-21T11:49:07.153054+00:00"
+  },
+  {
+   "title": "South East Water shareholders exploring possible sale",
+   "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+   "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-21T10:50:14+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+   "id": "11502860fccc",
+   "first_seen": "2026-12-21T11:49:07.153054+00:00"
+  },
+  {
+   "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+   "summary": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
+   "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-21T11:21:00+00:00",
+   "canon": "https://marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+   "id": "d6b804498bef",
+   "first_seen": "2026-12-21T11:49:07.153054+00:00"
+  },
+  {
+   "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+   "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+   "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-21T11:08:00+00:00",
+   "canon": "https://marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+   "id": "de545e15da16",
+   "first_seen": "2026-12-21T11:49:07.153054+00:00"
+  },
+  {
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-21T11:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "id": "581f8a5eca31",
+   "first_seen": "2026-12-21T11:49:07.153054+00:00"
+  },
+  {
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-21T11:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "id": "1dcb016c67bb",
+   "first_seen": "2026-12-21T11:49:07.153054+00:00"
+  },
+  {
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "source": "ECB Press",
+   "tier": "primary",
+   "published": "2026-12-21T00:00:00+00:00",
+   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "id": "c438aed445cd",
+   "first_seen": "2026-12-21T11:49:07.153054+00:00"
   }
  ],
- "updated": "2026-12-21T10:55:16.294791+00:00"
+ "updated": "2026-12-21T11:49:07.153054+00:00"
 }
