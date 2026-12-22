@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-   "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-   "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T15:47:05+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-   "id": "b7b99622526c",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
-   "summary": "Volkswagen-owned carmaker says proposed job cuts are needed as its \u2018economic survival and future are at stake\u2019 Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 layoffs being made by Volkswagen as it attempts to compete with Chinese rivals. The proposed job cuts at the Volkswagen-owned carmaker, labelled \u201cOperation Axe\u201d by unions, are in addition to a 7,500 reduction in the workforce agreed with staff representatives in 2025. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T15:27:35+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
-   "id": "7adde63c31ac",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
-   "summary": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang An Nvidia shareholder alleged in a lawsuit the board breached its fiduciary duties \u2060by rehiring Jensen Huang \u2060as CEO in \u200bthe wake of revelations he had an affair with a tech executive suspected of having ties to Chinese intelligence. The lawsuit filed on Friday also alleged \u2060Huang breached his fiduciary duties by concealing his relationship with former Megaspeed executive Alice Huang. Singapore-based Megaspeed is being investigated by US authorities for allegedly diverting Nvidia\u2019s AI chips \u2060to Chi",
-   "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T15:39:33+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
-   "id": "7b5c09b11ecc",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
    "title": "Why AT&T\u2019s stock is falling in the wake of new financial projections",
    "summary": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
    "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
@@ -56,50 +23,6 @@
    "first_seen": "2026-12-08T16:08:37.247150+00:00"
   },
   {
-   "title": "\u2018AI is veering off course,\u2019 Microsoft executive says. Why this warning is different.",
-   "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
-   "url": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T15:37:00+00:00",
-   "canon": "https://marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
-   "id": "60d18469d7c0",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "It feels like December 2018 in the stock market ahead of the Fed decision \u2014 and investors should be worried",
-   "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
-   "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T15:18:00+00:00",
-   "canon": "https://marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
-   "id": "7e8812411b90",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "I\u2019m 70, on Social Security and working, but it isn\u2019t enough. What now?",
-   "summary": "Here are your options when you\u2019re already retired and money is tight",
-   "url": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T15:00:00+00:00",
-   "canon": "https://marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
-   "id": "005098966d94",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "Manchester City scandal shows why English football has the wrong owners",
-   "summary": "In other countries, football supporters have lots more say over how clubs operate.",
-   "url": "https://theconversation.com/manchester-city-scandal-shows-why-english-football-has-the-wrong-owners-294423",
-   "source": "The Conversation Economy",
-   "tier": "analysis",
-   "published": "2026-12-08T15:44:52+00:00",
-   "canon": "https://theconversation.com/manchester-city-scandal-shows-why-english-football-has-the-wrong-owners-294423",
-   "id": "27d9a736235f",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
    "title": "Mamdani proposes $8bn in new taxes on New York City\u2019s wealthiest residents",
    "summary": "Plan is latest in socialist mayor\u2019s drive to \u2018tax the rich\u2019 to address the cost of living crisis",
    "url": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
@@ -108,17 +31,6 @@
    "published": "2026-12-08T15:54:34+00:00",
    "canon": "https://ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
    "id": "69d309df0c4b",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "Macron launches plan for Europe\u2019s biggest nuclear revival",
-   "summary": "France to build eight extra reactors in coming decades in addition to six already under way",
-   "url": "https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T15:44:30+00:00",
-   "canon": "https://ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1",
-   "id": "30a4834c077a",
    "first_seen": "2026-12-08T16:08:37.247150+00:00"
   },
   {
@@ -16785,7 +16697,62 @@
    "canon": "https://ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
    "id": "73242030a910",
    "first_seen": "2026-12-22T14:55:20.359243+00:00"
+  },
+  {
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-22T15:02:11+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "id": "20231d91dc1e",
+   "first_seen": "2026-12-22T15:51:00.374707+00:00"
+  },
+  {
+   "title": "UK borrows less than expected in November as debt interest rates fall",
+   "summary": "ONS reports figure of \u00a38.7bn for last month, much lower than \u00a310.2bn forecast by City economists Business live \u2013latest updates The UK government borrowed \u00a38.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National Statistics (ONS) said this was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T11:53:39+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+   "id": "d40dfde02b6c",
+   "first_seen": "2026-12-22T15:51:00.374707+00:00"
+  },
+  {
+   "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+   "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
+   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-08T16:48:19+00:00",
+   "canon": "https://cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "id": "8d5e331a7dae",
+   "first_seen": "2026-12-22T15:51:00.374707+00:00"
+  },
+  {
+   "title": "\u2018She has no plans for marriage\u2019: My daughter, 39, earns $115,000, lives rent-free \u2014 but only has $30,000 for retirement. What should she do?",
+   "summary": "\u201cHer employer does not offer any retirement plan.\u201d",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T15:31:00+00:00",
+   "canon": "https://marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "id": "83677071d6b6",
+   "first_seen": "2026-12-22T15:51:00.374707+00:00"
+  },
+  {
+   "title": "Chile files criminal complaint against Anglo staff over water pollution crisis",
+   "summary": "Spills from Los Bronces mine have stirred public anger in capital city of the world\u2019s largest copper producer",
+   "url": "https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T15:31:44+00:00",
+   "canon": "https://ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1",
+   "id": "7414b187ea0c",
+   "first_seen": "2026-12-22T15:51:00.374707+00:00"
   }
  ],
- "updated": "2026-12-22T14:55:20.359243+00:00"
+ "updated": "2026-12-22T15:51:00.374707+00:00"
 }
