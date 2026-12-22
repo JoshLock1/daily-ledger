@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-08T14:21:12+00:00",
-   "canon": "https://cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "id": "bd962445431d",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Germany elects first far-right state premier since second world war",
-   "summary": "Alternative for Germany leader Ulrich Siegmund voted to run eastern state of Saxony-Anhalt",
-   "url": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T14:22:39+00:00",
-   "canon": "https://ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
-   "id": "3e26e4090ef0",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Making second homes great again for billionaires",
-   "summary": "DoJ attack on New York\u2019s pied-\u00e0-terre tax carries risks for millions of ordinary homeowners",
-   "url": "https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T14:21:37+00:00",
-   "canon": "https://ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
-   "id": "125e843c4fe6",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028",
-   "summary": "Move means leftwing Democrat has ruled out campaign for presidency",
-   "url": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T14:18:38+00:00",
-   "canon": "https://ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1",
-   "id": "623383fe7b0e",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "UK private school fined for taking fees from jailed Putin associate",
-   "summary": "Royal Russell School in Croydon hit with \u00a3140,000 penalty for breaching UK sanctions",
-   "url": "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T14:11:01+00:00",
-   "canon": "https://ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
-   "id": "fa53a61cb075",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
    "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
    "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
    "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
@@ -86,39 +31,6 @@
    "published": "2026-12-08T15:39:33+00:00",
    "canon": "https://theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
    "id": "7b5c09b11ecc",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "Microsoft calls for urgent safety laws as it says AI is \u2018slipping beyond our control\u2019",
-   "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying \u2018bold action\u2019 needed to protect public AI is \u201cveering off course\u201d and \u201cslipping beyond our control\u201d, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast datacentres underpinning global AI infrastructure, on Tuesday called for \u201cbold action now to protect the public\u201d, including new checks on who is accessing AI models to prevent misuse. Continue reading...",
-   "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T14:22:39+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-   "id": "8a79f6eed53a",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
-   "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot \u2018recites Times content verbatim\u2019 The New York Times has sued Elon Musk\u2019s \u2060artificial intelligence company, claiming it misused millions \u2060of the \u200bnews organisation\u2019s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco\u2019s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) \u2060infringes the Times\u2019s copyrights and diverts its web traffic to Grok. Continue reading...",
-   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T14:52:05+00:00",
-   "canon": "https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-   "id": "e20be562cb90",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-   "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
-   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-12-08T14:40:10+00:00",
-   "canon": "https://cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-   "id": "8d5e331a7dae",
    "first_seen": "2026-12-08T16:08:37.247150+00:00"
   },
   {
@@ -177,17 +89,6 @@
    "first_seen": "2026-12-08T16:08:37.247150+00:00"
   },
   {
-   "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
-   "summary": "It might be easier than you think to get your money back on impulse buys.",
-   "url": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T14:53:00+00:00",
-   "canon": "https://marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
-   "id": "ae2011fe097c",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
    "title": "Manchester City scandal shows why English football has the wrong owners",
    "summary": "In other countries, football supporters have lots more say over how clubs operate.",
    "url": "https://theconversation.com/manchester-city-scandal-shows-why-english-football-has-the-wrong-owners-294423",
@@ -218,17 +119,6 @@
    "published": "2026-12-08T15:44:30+00:00",
    "canon": "https://ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1",
    "id": "30a4834c077a",
-   "first_seen": "2026-12-08T16:08:37.247150+00:00"
-  },
-  {
-   "title": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
-   "summary": "Defence minister Martin Herem says shooting drones with anti-aircraft missiles is not economical",
-   "url": "https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T14:54:54+00:00",
-   "canon": "https://ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1",
-   "id": "79ae74c9efdf",
    "first_seen": "2026-12-08T16:08:37.247150+00:00"
   },
   {
@@ -16818,7 +16708,84 @@
    "canon": "https://marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
    "id": "80a6df6d7bf8",
    "first_seen": "2026-12-22T14:03:18.253659+00:00"
+  },
+  {
+   "title": "You could have over $400 in unused perks hiding in your subscriptions",
+   "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
+   "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T14:45:00+00:00",
+   "canon": "https://marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+   "id": "df5a1e80f117",
+   "first_seen": "2026-12-22T14:55:20.359243+00:00"
+  },
+  {
+   "title": "University Challenge and the merits of a mental MOT",
+   "summary": "My revision for the TV quiz was a refreshingly analogue experiment in finding out how much it is possible to remember without a digital aid",
+   "url": "https://www.ft.com/content/4ec9477b-6c39-4d4f-8a26-0b01c77c9ff7",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T14:46:16+00:00",
+   "canon": "https://ft.com/content/4ec9477b-6c39-4d4f-8a26-0b01c77c9ff7",
+   "id": "9be88727a5d6",
+   "first_seen": "2026-12-22T14:55:20.359243+00:00"
+  },
+  {
+   "title": "Zelenskyy names Ukraine\u2019s new ambassadors to US and UK",
+   "summary": "Oleksii Havrysh and Andrii Yanevskyi set to take over in Washington and London respectively in diplomatic shake-up",
+   "url": "https://www.ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T14:24:22+00:00",
+   "canon": "https://ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97?syn-25a6b1a6=1",
+   "id": "13e3bd9542da",
+   "first_seen": "2026-12-22T14:55:20.359243+00:00"
+  },
+  {
+   "title": "The twilight of a secretary-general \u2014 and the UN?",
+   "summary": "A dire failure of the succession process to lead the world body has highlighted its weakness",
+   "url": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T14:05:05+00:00",
+   "canon": "https://ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
+   "id": "006d7ac0f9d9",
+   "first_seen": "2026-12-22T14:55:20.359243+00:00"
+  },
+  {
+   "title": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
+   "summary": "Also in today\u2019s newsletter, Congress cracks down on AI chip exports to China",
+   "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T14:00:02+00:00",
+   "canon": "https://ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1",
+   "id": "cdd66a62fd1b",
+   "first_seen": "2026-12-22T14:55:20.359243+00:00"
+  },
+  {
+   "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+   "summary": "Real investor oversight rather than mere stern words is needed to shake Corporate America\u2019s traditional reverence for all-powerful CEOs",
+   "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T13:18:48+00:00",
+   "canon": "https://ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+   "id": "07f8db535d21",
+   "first_seen": "2026-12-22T14:55:20.359243+00:00"
+  },
+  {
+   "title": "Three Iranians killed in drone strike in Iraq",
+   "summary": "Tehran blames US for attack as tensions escalate in the Middle East",
+   "url": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T13:18:02+00:00",
+   "canon": "https://ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+   "id": "73242030a910",
+   "first_seen": "2026-12-22T14:55:20.359243+00:00"
   }
  ],
- "updated": "2026-12-22T14:03:18.253659+00:00"
+ "updated": "2026-12-22T14:55:20.359243+00:00"
 }
