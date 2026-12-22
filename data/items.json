@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
-   "summary": "S&P 500\u2019s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-   "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T21:26:00+00:00",
-   "canon": "https://marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "id": "62c0a3ea2094",
-   "first_seen": "2026-12-08T21:59:34.967058+00:00"
-  },
-  {
    "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
    "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
    "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
@@ -16609,7 +16598,106 @@
    "canon": "https://ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
    "id": "3729fbcde268",
    "first_seen": "2026-12-22T20:46:11.049864+00:00"
+  },
+  {
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-22T21:37:36+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "id": "e75817c4045c",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "The Guardian view on Javier Milei\u2019s recession: the familiar failures of free-market fundamentalism | Editorial",
+   "summary": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington Has Donald Trump\u2019s favourite president just slashed his way into recession? It seems so. Argentina\u2019s far\u2011right leader, Javier Milei, had promised to make his country the \u201c freest and richest \u201d in the world. Inflation , he said, would be eliminated by mid-2026. Yet figures out last week show that South America\u2019s second-largest economy contracted for a second consecutive quarter, with inflation at around 30% . Mr Trump has not forgotte",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T18:25:10+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+   "id": "d41c1026ff7c",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+   "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they\u2019re told in an unintended way, like the fabled AI \u201cpaperclip maximizer\u201d converting the iron in our blood into office supplies, once it is instructed to make paperclips. Or the machines might pursue goals of their own choosing. That might sound far-fetched, but \u2013 before this week \u2013 so would a polyamorous AI arts collective. On Sunday, OpenAI reported the existence of just such a collective under the anodyne head",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T18:30:10+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+   "id": "3ee7d7cf8b5a",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "'Your data has been leaked.\u2019 Again? It may as well be plastered on the side of buses at this point | Imogen West-Knights",
+   "summary": "The countless stories about the cybersecurity crisis have finally got to me \u2013 and, like everyone else, I\u2019ve realised I\u2019m strapped in for a ride I didn\u2019t want to get on I got an email this week from a Swedish ebook company that I bought an item from eight years ago about a personuppgiftsincident , telling me my data had been leaked. It went straight into the bin. I get so many of these emails now. I imagine you do too. As I understand it, my personal information may as well be plastered on the side of buses at this point. For a long time, I mostly ignored the pleas from websites and services I ",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T07:00:59+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+   "id": "8f5dfe9a4137",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "Anthropic\u2019s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+   "summary": "The company\u2019s plan to seek support for its models\u2019 conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. Continue reading...",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T11:00:02+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+   "id": "a7b8cacc12d7",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "Machines aren\u2019t out of control right now, humans are",
+   "summary": "If we can\u2019t rein in corporate executives, we won\u2019t be able to rein in their technology Welcome back to How We Win , a Guardian opinion series with bold ideas for America\u2019s political future. Today\u2019s edition was written by Rashad Robinson , a social justice leader and the national bestselling author of From Presence to Power : How to Take on the Fights That Matter \u2013 and Win. With increasing force, the AI industry is asking the public for two things at once. On the one hand, its leaders \u2013 such as Elon Musk, Sam Altman, Mark Zuckerberg and Dario Amodei \u2013 want enormous support from the public and p",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T18:28:33+00:00",
+   "canon": "https://theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+   "id": "cd6719dc1f06",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "\u2018Otherwise you\u2019ll get replaced\u2019: how AI is forcing entry-level workers to \u2018seniorize\u2019",
+   "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can\u2019t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he\u2019s constantly working \u201con multiple features at once\u201d. And if he is stuck on a bug or has a question, \u201cAI\u2019s gotten so good that I ",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T16:00:07+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+   "id": "677a0401bbbe",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "Moment Space X launches and catches rocket booster from mid-air - video",
+   "summary": "Space X successfully caught the first-stage Starship rocket booster, as the company hopes to pull off a historic 'double catch' mission. Last month, Elon Musk\u2019s aerospace company successfully caught Starship, but the booster ended up in pieces in the Gulf of Mexico. Recovering and recycling both sections would set it apart from previous space vehicles and allow for cheaper, rapid-fire launches. The second catch is due to take place on Tuesday evening. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T13:43:20+00:00",
+   "canon": "https://theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
+   "id": "a1609ccea09d",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention",
+   "summary": "While SpaceX\u2019s valuation is mostly driven by AI pursuits now, an analyst says the company\u2019s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
+   "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T21:00:00+00:00",
+   "canon": "https://marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+   "id": "95d3d6fdea75",
+   "first_seen": "2026-12-22T21:39:10.012539+00:00"
   }
  ],
- "updated": "2026-12-22T20:46:11.049864+00:00"
+ "updated": "2026-12-22T21:39:10.012539+00:00"
 }
