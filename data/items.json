@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "'Don't go without', says council in festive food offer",
-   "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
-   "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T13:56:50+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-   "id": "892110203bfc",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Donald Trump given NBA championship ring",
-   "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
-   "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T12:59:47+00:00",
-   "canon": "https://bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-   "id": "bc350d17e6c3",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "UK parcel couriers don\u2019t knock loudly enough on customers\u2019 doors, Ofcom says",
-   "summary": "Regulator considers stricter rules to protect customers after concerns \u2018too many still experience issues\u2019 with deliveries Delivery drivers do not knock loudly enough, ring bells, or give customers long enough to answer the door, regulator Ofcom has found. The watchdog is considering more rules to protect customers facing problems with parcel deliveries amid concerns that \u201ctoo many are still experiencing issues\u201d, despite regulations on complaints handling being strengthened in 2023. Continue reading...",
-   "url": "https://www.theguardian.com/media/2026/dec/08/parcel-uk-couriers-deliveries-ofcom-regulator",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T13:32:37+00:00",
-   "canon": "https://theguardian.com/media/2026/dec/08/parcel-uk-couriers-deliveries-ofcom-regulator",
-   "id": "0ec22c62c810",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Trump called TikTok a national security threat. He sure seems less worried about Nvidia | Arwa Mahdawi",
-   "summary": "The administration once rushed to crack down on the Chinese-owned app. Where\u2019s the concern this time? Jensen Huang is widely considered a business savant. A genius; a maverick; a talent so rare that nobody could possibly replace him. And yet, despite the Nvidia CEO\u2019s towering intellect, it would appear that his memory is somewhat suboptimal. During a closed-door congressional interview last week about his affair with a suspected spy from China, and the potential national security threats stemming from his conduct, Huang couldn\u2019t remember a thing . According to a transcript released on Friday, ",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/trump-tiktok-nvidia-national-security-threat",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T13:00:39+00:00",
-   "canon": "https://theguardian.com/commentisfree/2026/dec/08/trump-tiktok-nvidia-national-security-threat",
-   "id": "5420109224d8",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
    "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
@@ -53,72 +9,6 @@
    "published": "2026-12-08T14:21:12+00:00",
    "canon": "https://cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
    "id": "bd962445431d",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "IBM\u2019s stock is sitting in the sweet spot of Washington\u2019s cybersecurity overhaul, analysts say",
-   "summary": "As businesses look to enhance their security standards and brace for more powerful quantum computers, \u201cthe first call enterprises will make is to IBM,\u201d according to one analyst.",
-   "url": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T13:55:00+00:00",
-   "canon": "https://marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
-   "id": "35e34412fedd",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Nvidia\u2019s stock is \u2018a political target,\u2019 claims analyst \u2014 and it\u2019s given back nearly all the gains since Huang\u2019s return",
-   "summary": "Analysts say Nvidia\u2019s business fundamentals look sound. But regulatory and accounting matters are weighing heavily on the shares.",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T13:19:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
-   "id": "42c6eea6b8ed",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "\u2018McMansion\u2019 maker\u2019s surprise earnings miss signals even million-dollar home buyers are pulling back",
-   "summary": "Toll Brothers\u2019 stock declined on Tuesday after the luxury homebuilder\u2019s fourth-quarter financial results came in shy of Wall Street consensus, signalling that the U.S. housing market is even weighing on affluent buyers.",
-   "url": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T13:06:00+00:00",
-   "canon": "https://marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
-   "id": "19f69d3c00f3",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Nvidia\u2019s Jensen Huang will be back in the hot seat on Thursday \u2014 this time, in a classified setting",
-   "summary": "The chip company\u2019s CEO is slated for a round of questioning on Thursday from the House Intelligence Committee.",
-   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T13:00:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
-   "id": "a2a20ff53e39",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "The U.S. just took a historic step toward greater energy security \u2014 but it\u2019s not enough to beat Russia and China",
-   "summary": "America\u2019s energy and manufacturing strength depends on producing more at home.",
-   "url": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T13:00:00+00:00",
-   "canon": "https://marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories",
-   "id": "32c563037eb2",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Elon Musk\u2019s Tesla-SpaceX merger is dead. A resurrection isn\u2019t off the table.",
-   "summary": "\u2018The door remains open, especially if market conditions shift:\u2019 Musk\u2019s thesis is alive even if the latest deal negotiation is not, Wall Street analysts say.",
-   "url": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T13:00:00+00:00",
-   "canon": "https://marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
-   "id": "17877407f301",
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
@@ -163,39 +53,6 @@
    "published": "2026-12-08T14:11:01+00:00",
    "canon": "https://ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
    "id": "fa53a61cb075",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "US unveils final rules opening up retirement funds to private equity",
-   "summary": "Trump administration hands key victory to private capital industry, though rules fall short of sector\u2019s initial hopes",
-   "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T14:01:54+00:00",
-   "canon": "https://ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-   "id": "8cadc29e7afc",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Economists expect Fed to make back-to-back rate increases",
-   "summary": "Also in today\u2019s newsletter, inside Donald Trump\u2019s surprise pick for a new press secretary",
-   "url": "https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T14:00:07+00:00",
-   "canon": "https://ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc?syn-25a6b1a6=1",
-   "id": "c39ab5c76241",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Trump tax changes prompted donors to \u2018frontload\u2019 charitable giving",
-   "summary": "Contributions to donor-advised funds rose 22% to $113bn last year, says a new report",
-   "url": "https://www.ft.com/content/fb100afd-afd8-42b1-9ae1-ba568141cebf?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T13:00:01+00:00",
-   "canon": "https://ft.com/content/fb100afd-afd8-42b1-9ae1-ba568141cebf?syn-25a6b1a6=1",
-   "id": "42dad03f7ab5",
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
@@ -16906,7 +16763,62 @@
    "canon": "https://bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
    "id": "d462f406fcb3",
    "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "Waterstones owner said to be weighing up \u00a31.5bn bid for Vue cinema chain",
+   "summary": "US investor Elliott Advisors is reported to have sought financial advisers to explore potential sale or stock market flotation Elliott Advisors, the investor behind Waterstones, is believed to be weighing a \u00a31.5bn bid for the cinema chain Vue. The US hedge fund, an activist investor known for its aggressive corporate shake-ups, is among potential bidders for the cinema chain. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T13:08:12+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+   "id": "663d7b0f7cab",
+   "first_seen": "2026-12-22T14:03:18.253659+00:00"
+  },
+  {
+   "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
+   "summary": "Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms The Environment Agency is prosecuting Wessex Water for alleged illegal sewage discharges, in the first case arising from a criminal investigation into suspicions of widespread sewage dumping by the privatised water companies. The EA, which has its own independent prosecuting powers, said Wessex Water was being prosecuted for alleged breaches to its permits. Permits are issued by the EA to allow the discharge of wastewater, including treated and untreated sewage into rivers and seas. Co",
+   "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T13:02:28+00:00",
+   "canon": "https://theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+   "id": "0a7c6191c901",
+   "first_seen": "2026-12-22T14:03:18.253659+00:00"
+  },
+  {
+   "title": "How Dell\u2019s stock defied the doubters to become one of the S&P 500\u2019s biggest winners this year",
+   "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
+   "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T14:00:00+00:00",
+   "canon": "https://marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+   "id": "8eec61d9c13b",
+   "first_seen": "2026-12-22T14:03:18.253659+00:00"
+  },
+  {
+   "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here\u2019s what kept investors from flinching this time.",
+   "summary": "Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.",
+   "url": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T13:03:00+00:00",
+   "canon": "https://marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+   "id": "4d482cc0da3e",
+   "first_seen": "2026-12-22T14:03:18.253659+00:00"
+  },
+  {
+   "title": "3 reasons this is a great time to buy stocks \u2014 and 3 stocks that insiders love",
+   "summary": "Corporate insiders are unusually bullish, and that\u2019s a good sign for everyday investors",
+   "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T13:01:00+00:00",
+   "canon": "https://marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+   "id": "80a6df6d7bf8",
+   "first_seen": "2026-12-22T14:03:18.253659+00:00"
   }
  ],
- "updated": "2026-12-22T12:57:02.577360+00:00"
+ "updated": "2026-12-22T14:03:18.253659+00:00"
 }
