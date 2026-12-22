@@ -1,171 +1,6 @@
 {
  "items": [
   {
-   "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T17:54:28+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "id": "f46a552a699f",
-   "first_seen": "2026-12-08T17:57:34.830854+00:00"
-  },
-  {
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T17:47:05+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "id": "f92d0b5687cc",
-   "first_seen": "2026-12-08T17:57:34.830854+00:00"
-  },
-  {
-   "title": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
-   "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock\u2019s decline may limit any selling, according to one analyst.",
-   "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T17:56:00+00:00",
-   "canon": "https://marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-   "id": "4e47c62616c0",
-   "first_seen": "2026-12-08T17:57:34.830854+00:00"
-  },
-  {
-   "title": "DOJ charges Chinese executive working on Megaspeed\u2019s behalf of diverting Nvidia chips, with two others also accused",
-   "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-   "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T17:48:00+00:00",
-   "canon": "https://marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "id": "21073d6d749b",
-   "first_seen": "2026-12-08T17:57:34.830854+00:00"
-  },
-  {
-   "title": "NSA says foreign actors are \u2018actively targeting\u2019 leading US AI companies",
-   "summary": "Statement comes amid growing concerns over robustness of the technology that underpins cyber security",
-   "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T17:55:23+00:00",
-   "canon": "https://ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-   "id": "61010ac476cd",
-   "first_seen": "2026-12-08T17:57:34.830854+00:00"
-  },
-  {
-   "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-   "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia\u2019s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia\u2019s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in Nvidia CEO Jensen Huang\u2019s affair with a suspected Chinese spy. Continue reading...",
-   "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T18:22:05+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-   "id": "bab8033cec8e",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley",
-   "summary": "The 0.5% levy is bad for UK growth and investment \u2013 no wonder global stock markets shy away from following suit At last, a major political party is talking about the stupidity of charging UK savers a 0.5% levy on buying shares in most UK-listed companies. Stamp duty on shares \u2013 or, in full, stamp duty reserve tax \u2013 brought in about \u00a33bn for the Treasury last year but one could argue it caused as much damage to the UK\u2019s competitiveness in the process. There are multiple problems with SDRT, as argued in this column ad nauseam . First, as a supposed transaction tax on City fat cats, it fails at t",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T18:20:37+00:00",
-   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
-   "id": "18a101356688",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "BBC licence fee cut alongside \u2018Netflix tax\u2019 would leave it worse off, insiders say",
-   "summary": "Combining extending the fee to streaming services with price reduction could be a disaster, staff and analysts warn Combining an extension of the BBC\u2019s licence fee to streaming services with a cut to the price of a TV licence will leave the broadcaster worse off, staff and analysts have warned. Andy Burnham has said he will back a new BBC funding model that will put the corporation on a more secure footing than the current licence fee, which has significantly fallen in value. An accelerating number of households are also opting not to pay it . Continue reading...",
-   "url": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T17:52:08+00:00",
-   "canon": "https://theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
-   "id": "c5b94661a621",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "UK supersizes social media ban for under-16s: will it work? - The Latest",
-   "summary": "The UK government has set out its plans to ban social media for under-16s, with restrictions that go further than those introduced in Australia. Access to popular platforms such as YouTube, Instagram and TikTok will be cut off for a vast number of teenagers from May next year. But the proposals could also stop under-16s accessing hundreds of other online services. Why has the UK gone further than Australia? And how will the ban work? Michael Safi speaks to the Guardian\u2019s global technology editor, Dan Milmo Continue reading...",
-   "url": "https://www.theguardian.com/news/video/2026/dec/08/uk-supersizes-social-media-ban-for-under-16s-the-latest",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T17:52:19+00:00",
-   "canon": "https://theguardian.com/news/video/2026/dec/08/uk-supersizes-social-media-ban-for-under-16s-the-latest",
-   "id": "2fe269325afe",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "The right \u2014 and wrong \u2014 reasons to buy value stocks in 2027",
-   "summary": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn\u2019t mean much for what\u2019ll happen next year.",
-   "url": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T18:30:00+00:00",
-   "canon": "https://marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
-   "id": "37e72c43a6fa",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "summary": "\u201cThis is a luxury problem, I know, but I don\u2019t want to blow this opportunity.\u201d",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T18:30:00+00:00",
-   "canon": "https://marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "id": "e3b3abea437e",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
-   "summary": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter.",
-   "url": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T18:29:00+00:00",
-   "canon": "https://marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
-   "id": "1964193364a0",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "America\u2019s demographic turning point",
-   "summary": "Negative net immigration threatens US labour supply, productivity and tax revenues",
-   "url": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T18:23:52+00:00",
-   "canon": "https://ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
-   "id": "e9d5f5e64ae4",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "Scotland sets out plans to \u2018significantly limit\u2019 new data centres",
-   "summary": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
-   "url": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T18:12:40+00:00",
-   "canon": "https://ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
-   "id": "b653c47f6a09",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
-   "title": "SEC charges brokers with fraud linked to alleged China \u2018pump and dump\u2019 schemes",
-   "summary": "Move marks escalation of Wall Street regulator\u2019s scrutiny of alleged market manipulation",
-   "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T18:01:06+00:00",
-   "canon": "https://ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-   "id": "ba7d2662ccd9",
-   "first_seen": "2026-12-08T19:03:13.019713+00:00"
-  },
-  {
    "title": "John Healey on mission to resolve Scotch whisky tariff row on visit to India",
    "summary": "Dispute threatens to derail flagship trade deal between both nations with Delhi refusing to lower tariffs on spirit John Healey is heading to India amid a furious row over how Scotch whisky is treated in the flagship trade deal between the two countries, with Delhi agreeing to release seized alcohol held at customs but not reducing tariffs. The chancellor is leading a business delegation to trumpet and cement economic ties between the two nations this week. Continue reading...",
    "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
@@ -16719,7 +16554,84 @@
    "canon": "https://ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
    "id": "18cc356455d9",
    "first_seen": "2026-12-22T17:46:02.945329+00:00"
+  },
+  {
+   "title": "Tough new rules for water firms could blow \u00a34bn hole in public finances, No 10 told",
+   "summary": "Exclusive: Treasury warns liabilities for England and Wales\u2019s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a \u00a34bn hole in the public finances, the Guardian has been told. Treasury officials have warned No 10 and the Department for Environment, Food and Rural Affairs that strict new rules governing bonuses and penalties for pollution at water companies are likely to result in the \u00a380-90bn in liabilities for England and Wales\u2019s entire water sector being added to the government\u2019s balance sheet. Continue read",
+   "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T18:00:09+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+   "id": "352e53207fb5",
+   "first_seen": "2026-12-22T18:53:01.263031+00:00"
+  },
+  {
+   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+   "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+   "url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T18:21:00+00:00",
+   "canon": "https://marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "id": "a7f19da0df40",
+   "first_seen": "2026-12-22T18:53:01.263031+00:00"
+  },
+  {
+   "title": "What \u2018Trump accounts\u2019 can teach children about investing",
+   "summary": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins.",
+   "url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T18:05:00+00:00",
+   "canon": "https://marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+   "id": "ec6d21816841",
+   "first_seen": "2026-12-22T18:53:01.263031+00:00"
+  },
+  {
+   "title": "Democrats vow to block Trump administration\u2019s cut-price sale of Red Cross HQ",
+   "summary": "Incoming congressional representatives pledge to fight \u2018self-dealing\u2019 sale to the president\u2019s library",
+   "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T18:17:54+00:00",
+   "canon": "https://ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
+   "id": "61482e0e3841",
+   "first_seen": "2026-12-22T18:53:01.263031+00:00"
+  },
+  {
+   "title": "The good, the bad and the ugly in 2026",
+   "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
+   "url": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T18:04:47+00:00",
+   "canon": "https://ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+   "id": "5c7df64320b4",
+   "first_seen": "2026-12-22T18:53:01.263031+00:00"
+  },
+  {
+   "title": "A year of economic progress and pitfalls",
+   "summary": "2026 holds lessons for policymakers on the importance of timing and resolve",
+   "url": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T18:00:01+00:00",
+   "canon": "https://ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
+   "id": "ae77deb80302",
+   "first_seen": "2026-12-22T18:53:01.263031+00:00"
+  },
+  {
+   "title": "Burnham pledges \u2018culture change\u2019 campaign after rape case shocks Britain",
+   "summary": "Sexual abuse of Joanne Young has drawn parallels with France\u2019s Gis\u00e8le Pelicot",
+   "url": "https://www.ft.com/content/1824a69a-2830-424c-9299-ce818cebeee2?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T17:16:56+00:00",
+   "canon": "https://ft.com/content/1824a69a-2830-424c-9299-ce818cebeee2?syn-25a6b1a6=1",
+   "id": "6560f781fe0a",
+   "first_seen": "2026-12-22T18:53:01.263031+00:00"
   }
  ],
- "updated": "2026-12-22T17:46:02.945329+00:00"
+ "updated": "2026-12-22T18:53:01.263031+00:00"
 }
