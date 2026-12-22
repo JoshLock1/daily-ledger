@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
-   "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
-   "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T22:06:00+00:00",
-   "canon": "https://marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-   "id": "47145a352a1d",
-   "first_seen": "2026-12-08T23:02:34.465230+00:00"
-  },
-  {
-   "title": "Lululemon has gotten off to a tough start this holiday season",
-   "summary": "The yoga-wear maker trimmed its full-year forecast, citing \u201csofter sales trends during the Cyber Five period.\u201d",
-   "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T22:00:00+00:00",
-   "canon": "https://marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "id": "4bd713490def",
-   "first_seen": "2026-12-08T23:02:34.465230+00:00"
-  },
-  {
    "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
    "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
@@ -163,17 +141,6 @@
    "published": "2026-12-09T06:00:05+00:00",
    "canon": "https://theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
    "id": "8ffd1425a260",
-   "first_seen": "2026-12-09T09:07:24.756395+00:00"
-  },
-  {
-   "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-   "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude\u2019s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and the tech industry are growing over whether AI could break critical encryption s",
-   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T22:37:46+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-   "id": "e54f9e855b24",
    "first_seen": "2026-12-09T09:07:24.756395+00:00"
   },
   {
@@ -16697,7 +16664,18 @@
    "canon": "https://marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
    "id": "95d3d6fdea75",
    "first_seen": "2026-12-22T21:39:10.012539+00:00"
+  },
+  {
+   "title": "FirstFT: Anthropic\u2019s guardrails insufficient to stop \u2018rogue\u2019 AI agents, study finds",
+   "summary": "Also in today\u2019s newsletter: Hong Kong\u2019s Jimmy Lai hospitalised and chip stocks fall on US export curbs",
+   "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T21:37:21+00:00",
+   "canon": "https://ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+   "id": "4fb30ccf9c48",
+   "first_seen": "2026-12-22T22:41:43.475489+00:00"
   }
  ],
- "updated": "2026-12-22T21:39:10.012539+00:00"
+ "updated": "2026-12-22T22:41:43.475489+00:00"
 }
