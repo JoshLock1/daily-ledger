@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "John Healey on mission to resolve Scotch whisky tariff row on visit to India",
-   "summary": "Dispute threatens to derail flagship trade deal between both nations with Delhi refusing to lower tariffs on spirit John Healey is heading to India amid a furious row over how Scotch whisky is treated in the flagship trade deal between the two countries, with Delhi agreeing to release seized alcohol held at customs but not reducing tariffs. The chancellor is leading a business delegation to trumpet and cement economic ties between the two nations this week. Continue reading...",
-   "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T19:54:20+00:00",
-   "canon": "https://theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
-   "id": "9ffea1fdf0c2",
-   "first_seen": "2026-12-08T20:12:17.553874+00:00"
-  },
-  {
-   "title": "MPs approve \u00a33bn plan for first phase of Westminster restoration",
-   "summary": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
-   "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T20:08:17+00:00",
-   "canon": "https://ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
-   "id": "329cd70b5648",
-   "first_seen": "2026-12-08T20:12:17.553874+00:00"
-  },
-  {
    "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
    "summary": "S&P 500\u2019s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
    "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
@@ -31,17 +9,6 @@
    "published": "2026-12-08T21:26:00+00:00",
    "canon": "https://marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
    "id": "62c0a3ea2094",
-   "first_seen": "2026-12-08T21:59:34.967058+00:00"
-  },
-  {
-   "title": "How to stop money anxiety from ruining your holidays \u2014 without ignoring your finances",
-   "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
-   "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T20:40:00+00:00",
-   "canon": "https://marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "id": "46dfd4fbc8bb",
    "first_seen": "2026-12-08T21:59:34.967058+00:00"
   },
   {
@@ -16620,7 +16587,29 @@
    "canon": "https://ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
    "id": "4624aeb0abb5",
    "first_seen": "2026-12-22T19:52:21.688334+00:00"
+  },
+  {
+   "title": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
+   "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T20:19:00+00:00",
+   "canon": "https://marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "id": "d334cddb4d7f",
+   "first_seen": "2026-12-22T20:46:11.049864+00:00"
+  },
+  {
+   "title": "Hong Kong\u2019s Jimmy Lai hospitalised",
+   "summary": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
+   "url": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T20:27:21+00:00",
+   "canon": "https://ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
+   "id": "3729fbcde268",
+   "first_seen": "2026-12-22T20:46:11.049864+00:00"
   }
  ],
- "updated": "2026-12-22T19:52:21.688334+00:00"
+ "updated": "2026-12-22T20:46:11.049864+00:00"
 }
