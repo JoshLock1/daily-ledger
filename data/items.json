@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "AI demand drives China trade surplus to record high \u2013 business live",
-   "summary": "Rolling coverage of the latest economic and financial news Greeting card firm Moonpig has flagged that UK consumers are cutting back, in a financial update that has knocked its shares down by 12% this morning. Moonpig told the City that many UK consumers are \u201cchoosing more carefully where and when to spend\u201d, prompting the company to create its new, lower-cost Moonpig Economy delivery service. GLP-1 is fast becoming a mainstream influence on the shopping basket. The proportion of British households with a GLP-1 user rose from 6.3% in February to 8.5% in August, or 2.6 million adults, making use",
-   "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T08:19:12+00:00",
-   "canon": "https://theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "id": "f1dce38dea3f",
-   "first_seen": "2026-12-08T08:32:59.353850+00:00"
-  },
-  {
-   "title": "Australia arrests man over alleged spying for China",
-   "summary": "Federal police say accountant will be charged with providing information to Ministry of State Security",
-   "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T08:25:38+00:00",
-   "canon": "https://ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
-   "id": "28197cdfb6a1",
-   "first_seen": "2026-12-08T08:32:59.353850+00:00"
-  },
-  {
-   "title": "UK canned cocktail sales leap as Christmas dinner cost up over 3%",
-   "summary": "Prices rising fastest for household items such as batteries but falling most for butter, cheese and chocolates Business live \u2013 latest updates Sales of pre-mixed ready-to-drink alcohol have jumped as the festive season ramps up, while the cost of a traditional Christmas dinner has risen sharply. The cost of a traditional Christmas dinner for four has risen to \u00a333.58, an increase of \u00a31.09 on last year, or 3.3%, according to the retail analysts Worldpanel by Numerator. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T09:08:05+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
-   "id": "e0d7245ddc76",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
    "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
    "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
@@ -64,50 +31,6 @@
    "published": "2026-12-08T10:02:00+00:00",
    "canon": "https://marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
    "id": "e12f56fbaea7",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
-   "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
-   "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
-   "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T09:06:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
-   "id": "cbfe21f733ca",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
-   "title": "US tech stocks set to rise after Nvidia sparks sell-off",
-   "summary": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
-   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T09:38:35+00:00",
-   "canon": "https://ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-   "id": "720526b5293d",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
-   "title": "Griffith\u2019s overture to City aims to unite a coalition around economics",
-   "summary": "Shadow chancellor\u2019s proposals move the Conservatives on to Labour\u2019s ground, which could unsettle the government",
-   "url": "https://www.ft.com/content/6d27e449-0c6c-4a82-afbe-b588e50619bf?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T09:30:06+00:00",
-   "canon": "https://ft.com/content/6d27e449-0c6c-4a82-afbe-b588e50619bf?syn-25a6b1a6=1",
-   "id": "c10767781b27",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
-   "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
-   "summary": "Li Qiang\u2019s trip will be the most significant by a Chinese politician since President Xi Jinping\u2019s 2015 state visit",
-   "url": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T09:02:29+00:00",
-   "canon": "https://ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
-   "id": "03fc09e79b0f",
    "first_seen": "2026-12-08T10:15:01.933715+00:00"
   },
   {
@@ -16950,7 +16873,40 @@
    "canon": "https://ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
    "id": "d6a5cf91a4f5",
    "first_seen": "2026-12-22T08:09:50.850465+00:00"
+  },
+  {
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain \u201cwhy they chose to hide it from the public\u201d.",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-22T09:12:49+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "id": "71acd11ab302",
+   "first_seen": "2026-12-22T09:52:00.345497+00:00"
+  },
+  {
+   "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+   "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a \u2018threat actor\u2019 in 2023 How long can organisations keep your data, and should you be concerned? Business live \u2013latest updates The UK\u2019s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a \u201chigh risk\u201d vulnerability in the system. Millions of names and addresses were accessed by a \u201cthreat actor\u201d in 2023, when an unpatched vulnerability in a server used by HM Revenue and Customs (HMRC) was exploited. Continue reading...",
+   "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T08:35:26+00:00",
+   "canon": "https://theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+   "id": "2dae97a7ddd5",
+   "first_seen": "2026-12-22T09:52:00.345497+00:00"
+  },
+  {
+   "title": "UK public sector borrowing falls by \u00a31.1bn in November",
+   "summary": "Drop largely reflects expected rise in student loan repayments",
+   "url": "https://www.ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T08:20:46+00:00",
+   "canon": "https://ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
+   "id": "b4ff06392ccf",
+   "first_seen": "2026-12-22T09:52:00.345497+00:00"
   }
  ],
- "updated": "2026-12-22T08:09:50.850465+00:00"
+ "updated": "2026-12-22T09:52:00.345497+00:00"
 }
