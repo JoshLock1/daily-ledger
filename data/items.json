@@ -1,72 +1,6 @@
 {
  "items": [
   {
-   "title": "'Knock louder!' - Parcel delivery firms face stricter rules",
-   "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T11:34:47+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "id": "f7d99901af1b",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "India to release bulk whisky held in trade tariff row",
-   "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-   "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T11:13:22+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "id": "efc26470e882",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "My brother stole $550,000 from my mother when she was dying in her hospital bed. Don\u2019t let this happen to you.",
-   "summary": "\u201cHe said she was signing a HIPAA release so he could talk to her cardiologist.\u201d",
-   "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T11:45:00+00:00",
-   "canon": "https://marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "id": "10f232867b55",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "The U.S. government has aggressively sought rare earths for AI and defense. It\u2019s reportedly now seeking copper.",
-   "summary": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.",
-   "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T11:06:00+00:00",
-   "canon": "https://marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
-   "id": "dfb3ed7973e5",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "Airline fuel bills to hit record $440bn in 2027",
-   "summary": "Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis",
-   "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T11:23:59+00:00",
-   "canon": "https://ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
-   "id": "2e94f63d349c",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "Letter bombs fuel fears over dissident Irish republicans",
-   "summary": "New IRA suspected of being behind packages sent to British army base and Northern Irish police officer\u2019s home",
-   "url": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T10:52:01+00:00",
-   "canon": "https://ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
-   "id": "52cae724a415",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
    "title": "Tories pledge to scrap stamp duty on shares for most companies",
    "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
    "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
@@ -122,17 +56,6 @@
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
-   "title": "OpenAI claims breakthrough on century-old mathematics question",
-   "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincar\u00e9 conjecture, the latest in a series of advances in theoretical math via AI\u2019s assistance OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of topology: the Poincar\u00e9 conjecture. In a 177-page paper published on Friday, OpenAI wrote that it \u201cdisproves the smooth four-dimensional Poincar\u00e9 conjecture\u201d by showing there are infinite ways for a four-dimensional sphere to exist. Continue ",
-   "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T11:00:48+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-   "id": "eddbffdb206b",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
    "title": "Trump called TikTok a national security threat. He sure seems less worried about Nvidia | Arwa Mahdawi",
    "summary": "The administration once rushed to crack down on the Chinese-owned app. Where\u2019s the concern this time? Jensen Huang is widely considered a business savant. A genius; a maverick; a talent so rare that nobody could possibly replace him. And yet, despite the Nvidia CEO\u2019s towering intellect, it would appear that his memory is somewhat suboptimal. During a closed-door congressional interview last week about his affair with a suspected spy from China, and the potential national security threats stemming from his conduct, Huang couldn\u2019t remember a thing . According to a transcript released on Friday, ",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/08/trump-tiktok-nvidia-national-security-threat",
@@ -152,17 +75,6 @@
    "published": "2026-12-08T12:00:39+00:00",
    "canon": "https://theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
    "id": "67b7bd3ec2ab",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "\u00a3250 for a Christmas tree? That sounds entirely reasonable | Zoe Williams",
-   "summary": "I\u2019m trying not to complain about how much things cost. But it\u2019s a struggle at this time of year \u2026 I realised in about 1987, watching my mum react to the price of a fancy sequined top in a department store, that the most ageing thing you can do is be surprised at how much something costs. I resolved then that it would never be me standing in front of a pained young shop assistant, saying: \u201cWhat do you mean , \u00a359.99? It\u2019s just a vest!\u201d But that determination has been seriously challenged by the Christmas tree. Continue reading...",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/250-pounds-for-christmas-tree-entirely-reasonable",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T11:00:46+00:00",
-   "canon": "https://theguardian.com/commentisfree/2026/dec/08/250-pounds-for-christmas-tree-entirely-reasonable",
-   "id": "28a6d865c794",
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
@@ -16917,7 +16829,73 @@
    "canon": "https://ft.com/content/4e1eb392-f647-40f2-bf91-380910eba245?syn-25a6b1a6=1",
    "id": "19e3157291b5",
    "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-08T16:05:05+00:00",
+   "canon": "https://cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "id": "612a95001a53",
+   "first_seen": "2026-12-22T11:45:21.923585+00:00"
+  },
+  {
+   "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+   "summary": "A record high may come in 2027, but here\u2019s why investors should not try and time the market",
+   "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T11:02:00+00:00",
+   "canon": "https://marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+   "id": "14412a7b7849",
+   "first_seen": "2026-12-22T11:45:21.923585+00:00"
+  },
+  {
+   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating.",
+   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T10:57:00+00:00",
+   "canon": "https://marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "id": "615f3a1d2796",
+   "first_seen": "2026-12-22T11:45:21.923585+00:00"
+  },
+  {
+   "title": "Christmas magic is difficult to create. No wonder grottos and markets often fail to deliver",
+   "summary": "Festive feelings can be deeply personal and transcendent.",
+   "url": "https://theconversation.com/christmas-magic-is-difficult-to-create-no-wonder-grottos-and-markets-often-fail-to-deliver-298295",
+   "source": "The Conversation Economy",
+   "tier": "analysis",
+   "published": "2026-12-22T11:05:18+00:00",
+   "canon": "https://theconversation.com/christmas-magic-is-difficult-to-create-no-wonder-grottos-and-markets-often-fail-to-deliver-298295",
+   "id": "b41c177a2a4f",
+   "first_seen": "2026-12-22T11:45:21.923585+00:00"
+  },
+  {
+   "title": "Trump\u2019s \u2018most consequential accomplishment\u2019: a new US judicial order",
+   "summary": "The president has installed more than 300 federal judges, many of whom will be on the bench for decades",
+   "url": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T11:00:03+00:00",
+   "canon": "https://ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
+   "id": "8bfb57269538",
+   "first_seen": "2026-12-22T11:45:21.923585+00:00"
+  },
+  {
+   "title": "European bank stocks set for worst year since 2022",
+   "summary": "Concerns over rising public debt and AI cyber risk weigh on sector",
+   "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T11:00:03+00:00",
+   "canon": "https://ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+   "id": "c63b94a4062d",
+   "first_seen": "2026-12-22T11:45:21.923585+00:00"
   }
  ],
- "updated": "2026-12-22T10:50:01.805147+00:00"
+ "updated": "2026-12-22T11:45:21.923585+00:00"
 }
