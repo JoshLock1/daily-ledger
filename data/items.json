@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Tories pledge to scrap stamp duty on shares for most companies",
-   "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-08T12:40:14+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "id": "438c089fe55b",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
    "title": "'Don't go without', says council in festive food offer",
    "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
    "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
@@ -34,17 +23,6 @@
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
-   "title": "KitKat owner Nestl\u00e9 investigates cyber-attack as hackers \u2018demand $80m\u2019",
-   "summary": "Criminals reportedly tell world\u2019s biggest food maker it must pay ransom or face release of confidential files Business live \u2013 latest updates Nestl\u00e9 is investigating a possible \u201ccybersecurity incident\u201d, after reports that hackers have demanded an $80m (\u00a362m) ransom from the biggest food company in the world. The Swiss company came under attack by the hacking group Emperador, according to Cyberattaque.org. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T12:00:31+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-   "id": "b168f2fb5057",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
    "title": "UK parcel couriers don\u2019t knock loudly enough on customers\u2019 doors, Ofcom says",
    "summary": "Regulator considers stricter rules to protect customers after concerns \u2018too many still experience issues\u2019 with deliveries Delivery drivers do not knock loudly enough, ring bells, or give customers long enough to answer the door, regulator Ofcom has found. The watchdog is considering more rules to protect customers facing problems with parcel deliveries amid concerns that \u201ctoo many are still experiencing issues\u201d, despite regulations on complaints handling being strengthened in 2023. Continue reading...",
    "url": "https://www.theguardian.com/media/2026/dec/08/parcel-uk-couriers-deliveries-ofcom-regulator",
@@ -64,17 +42,6 @@
    "published": "2026-12-08T13:00:39+00:00",
    "canon": "https://theguardian.com/commentisfree/2026/dec/08/trump-tiktok-nvidia-national-security-threat",
    "id": "5420109224d8",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "AI\u2019s cryptography breakthroughs present a danger \u2013 and an opportunity | Bruce Schneier",
-   "summary": "AI has cracked some of the math that underpins digital security. Cryptographers like me must act quickly It\u2019s been a crazy week for cryptography and AI. For those who aren\u2019t following the details, cryptography is the complex mathematics of modern secret codes. It\u2019s what lets us do email, banking and other transactions knowing our messages won\u2019t be intercepted in transit. Continue reading...",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-08T12:00:39+00:00",
-   "canon": "https://theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
-   "id": "67b7bd3ec2ab",
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
@@ -155,17 +122,6 @@
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
-   "title": "Tech stocks are a \u2018screaming buy\u2019 right now, says a top Morgan Stanley fund manager. Here\u2019s why.",
-   "summary": "Andrew Slimmon, the head of the Applied Equity Advisors team at Morgan Stanley, expects 2027 to be \u201can easy year to make money on stocks.\u201d",
-   "url": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T12:52:00+00:00",
-   "canon": "https://marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26?mod=mw_rss_topstories",
-   "id": "c6dccaf17e2f",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
    "title": "Germany elects first far-right state premier since second world war",
    "summary": "Alternative for Germany leader Ulrich Siegmund voted to run eastern state of Saxony-Anhalt",
    "url": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
@@ -240,50 +196,6 @@
    "published": "2026-12-08T13:00:01+00:00",
    "canon": "https://ft.com/content/fb100afd-afd8-42b1-9ae1-ba568141cebf?syn-25a6b1a6=1",
    "id": "42dad03f7ab5",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Rubio and Vance\u2019s futile battle to succeed Trump",
-   "summary": "The US president\u2019s endorsement is a kiss of death that neither can live without",
-   "url": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T12:42:10+00:00",
-   "canon": "https://ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
-   "id": "dbf435ab7027",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "How is AI reshaping the economy?",
-   "summary": "The effects of the technology are now visible, but do not yet amount to a productivity miracle",
-   "url": "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T12:30:02+00:00",
-   "canon": "https://ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
-   "id": "527621a7e05c",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "Singapore still \u2018lukewarm\u2019 on financing commodity trading after scandals",
-   "summary": "Traders criticised the city-state\u2019s financial ecosystem for remaining on the sidelines at a time of huge stress across energy and metals markets",
-   "url": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T12:00:04+00:00",
-   "canon": "https://ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
-   "id": "9172a7ea6b52",
-   "first_seen": "2026-12-08T14:23:24.898230+00:00"
-  },
-  {
-   "title": "US lawmakers sleepwalking into AI \u2018catastrophe\u2019, Microsoft president says",
-   "summary": "Brad Smith warns that the technology poses \u2018serious risk\u2019 to food, water and electricity systems if left unchecked",
-   "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T12:00:04+00:00",
-   "canon": "https://ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-   "id": "6cc71605f5d0",
    "first_seen": "2026-12-08T14:23:24.898230+00:00"
   },
   {
@@ -16895,7 +16807,106 @@
    "canon": "https://ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
    "id": "c63b94a4062d",
    "first_seen": "2026-12-22T11:45:21.923585+00:00"
+  },
+  {
+   "title": "Roblox sued for 'empty promises' over child safety",
+   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-22T11:56:42+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "id": "7feb96a0e4fa",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "summary": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal. Often billed as a safe haven against inflation and political turmoil, gold is instead down by almost 17% since 1 January, in a year dominated by conflict in the Middle East and geopolitical instability. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T12:00:04+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+   "id": "7bb37964edd2",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
+   "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve Royal Mail bosses are being summoned before MPs to address a \u201cnational scandal\u201d that is leaving some people waiting five weeks to receive post. Liam Byrne, the chair of the business select committee, which has called the new chief executive in for questioning on 5 January, said repeated Ofcom fines and demands for an improvement in delivery service had had little visible impact. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-22T09:00:03+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+   "id": "96cf54061018",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+   "summary": "Fundstrat\u2019s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic\u2019s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.",
+   "url": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T12:37:00+00:00",
+   "canon": "https://marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+   "id": "634ee5d27cf6",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "Medicare Advantage\u2019s biggest winner in 2026? Humana\u2019s stock.",
+   "summary": "The health insurer\u2019s stock has soared 72% so far this year. Will next year be another banner year?",
+   "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T12:31:00+00:00",
+   "canon": "https://marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+   "id": "6ba30f3dda6b",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "Investors are bullish on AI returns \u2014 even as 73% think spending peaks in two years",
+   "summary": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
+   "url": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T12:10:00+00:00",
+   "canon": "https://marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+   "id": "a5de8fe4b86c",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "When markets complicate life for policymakers",
+   "summary": "Three lessons from three central bank meetings as the year draws to a close",
+   "url": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T12:30:02+00:00",
+   "canon": "https://ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f?syn-25a6b1a6=1",
+   "id": "18a0302848ea",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "Northern Ireland nears budget deal after stand-off with London",
+   "summary": "Finance minister urges executive parties to back offer of \u00a31.5bn over three years, plus commitment to renegotiation on long-term funding",
+   "url": "https://www.ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T12:04:58+00:00",
+   "canon": "https://ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d?syn-25a6b1a6=1",
+   "id": "9da0c2549b38",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
+  },
+  {
+   "title": "Bank of England statement: Persia International Bank Plc",
+   "summary": "Statement from the Bank of England",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+   "source": "Bank of England News",
+   "tier": "primary",
+   "published": "2026-12-22T09:10:00+00:00",
+   "canon": "https://bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+   "id": "d462f406fcb3",
+   "first_seen": "2026-12-22T12:57:02.577360+00:00"
   }
  ],
- "updated": "2026-12-22T11:45:21.923585+00:00"
+ "updated": "2026-12-22T12:57:02.577360+00:00"
 }
