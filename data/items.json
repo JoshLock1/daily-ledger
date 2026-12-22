@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-08T10:00:01+00:00",
-   "canon": "https://cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "id": "612a95001a53",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
-   "title": "The real reason \u2018Sister, Sister\u2019 star Tamera Mowry-Housley is building her dream farm in Napa Valley",
-   "summary": "\u201cSister, Sister\u201d star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she\u2019s building a farm for her family.",
-   "url": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T10:04:00+00:00",
-   "canon": "https://marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
-   "id": "5610993f1126",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
-   "title": "Joe Jonas has sold his luxury condo in Brooklyn\u2019s Olympia Dumbo tower for $6.5 million",
-   "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million.",
-   "url": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T10:02:00+00:00",
-   "canon": "https://marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
-   "id": "e12f56fbaea7",
-   "first_seen": "2026-12-08T10:15:01.933715+00:00"
-  },
-  {
    "title": "'Knock louder!' - Parcel delivery firms face stricter rules",
    "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
    "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
@@ -78,17 +45,6 @@
    "first_seen": "2026-12-08T12:07:05.376138+00:00"
   },
   {
-   "title": "The world\u2019s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
-   "summary": "While JPMorgan remains \u2018constructive\u2019 on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
-   "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-08T10:18:00+00:00",
-   "canon": "https://marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
-   "id": "a04276afab4c",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
    "title": "Airline fuel bills to hit record $440bn in 2027",
    "summary": "Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis",
    "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
@@ -108,61 +64,6 @@
    "published": "2026-12-08T10:52:01+00:00",
    "canon": "https://ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
    "id": "52cae724a415",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "Audi clashes with workers over plan to cut 12,500 jobs",
-   "summary": "Workers fight proposed factory closures in Germany but have backed a plan for the VW subsidiary to open a new US plant",
-   "url": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T10:34:52+00:00",
-   "canon": "https://ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
-   "id": "d0ed6f7d49bd",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "Alphaville LLC releases its 2027 Outlook",
-   "summary": "Years for no fears",
-   "url": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T10:24:24+00:00",
-   "canon": "https://ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
-   "id": "a534ccf0212d",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "Pay growth supports Bank of Japan\u2019s quarterly tightening schedule",
-   "summary": "Real wage growth has been positive every month of this year",
-   "url": "https://www.ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T10:19:21+00:00",
-   "canon": "https://ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
-   "id": "d31f896e9b7c",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "EU countries set to scrap new carbon charges on flights",
-   "summary": "Plan to force flights departing the EU to pay for carbon emissions was opposed by airlines and many member states",
-   "url": "https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T10:07:06+00:00",
-   "canon": "https://ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1",
-   "id": "8ec2459f2c29",
-   "first_seen": "2026-12-08T12:07:05.376138+00:00"
-  },
-  {
-   "title": "Bank of Korea chief defends rising rates in face of AI boom",
-   "summary": "Korea has increased borrowing costs three times since July as it seeks to spread chip windfall through economy",
-   "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-08T10:05:45+00:00",
-   "canon": "https://ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
-   "id": "63420599a59e",
    "first_seen": "2026-12-08T12:07:05.376138+00:00"
   },
   {
@@ -16906,7 +16807,117 @@
    "canon": "https://ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
    "id": "b4ff06392ccf",
    "first_seen": "2026-12-22T09:52:00.345497+00:00"
+  },
+  {
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-22T03:30:59+00:00",
+   "canon": "https://bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+   "id": "f31e0ff01c10",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "Goldman\u2019s economics team got more right than wrong \u2014 except the part that mattered most to your wallet",
+   "summary": "In a year of surprises, Goldman Sachs economists got more right than wrong in predicting how the economy would evolve \u2014 with one notable miss.",
+   "url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T10:18:00+00:00",
+   "canon": "https://marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "id": "042b29b2f18d",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and house values. Is it time to end the friendship?",
+   "summary": "\u201cWe\u2019re both married, and over the decades we\u2019ve raised children.\u201d",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T10:15:00+00:00",
+   "canon": "https://marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "id": "fed25e5eab73",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+   "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
+   "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T10:13:00+00:00",
+   "canon": "https://marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+   "id": "aca41fcb7eb7",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+   "summary": "Mark Zuckerberg and his wife, Priscilla Chan, have officially become a family of six\u2014and their newborn son will have no shortage of extraordinary places to call home.",
+   "url": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T10:05:00+00:00",
+   "canon": "https://marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+   "id": "4586e46ee1b3",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "\u2018Million Dollar Listing\u2019 star Josh Flagg\u2019s real estate empire grows with a $17.2 million NYC purchase",
+   "summary": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City\u2019s prestigious Upper East Side.",
+   "url": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-22T09:58:00+00:00",
+   "canon": "https://marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+   "id": "f886c037a73c",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "Chip stocks fall on US export curbs",
+   "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T10:43:10+00:00",
+   "canon": "https://ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "id": "2729cddbb1d7",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "Italy\u2019s left agrees platform to challenge Meloni",
+   "summary": "Agreement to present united front against PM in next year\u2019s election marks breakthrough for fragmented opposition",
+   "url": "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T10:21:27+00:00",
+   "canon": "https://ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
+   "id": "f699489702a5",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "Reckitt shares slide on China social media advertising warning",
+   "summary": "London-listed maker of Durex and Strepsils says tighter restrictions dented revenues in the country",
+   "url": "https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T10:05:59+00:00",
+   "canon": "https://ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1",
+   "id": "2376722d6462",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
+  },
+  {
+   "title": "HMRC reprimanded for data breach affecting 8.5mn people",
+   "summary": "Reform UK accuses tax authority of a cover-up, despite data regulator concluding there was no duty to inform individuals",
+   "url": "https://www.ft.com/content/4e1eb392-f647-40f2-bf91-380910eba245?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-22T09:37:08+00:00",
+   "canon": "https://ft.com/content/4e1eb392-f647-40f2-bf91-380910eba245?syn-25a6b1a6=1",
+   "id": "19e3157291b5",
+   "first_seen": "2026-12-22T10:50:01.805147+00:00"
   }
  ],
- "updated": "2026-12-22T09:52:00.345497+00:00"
+ "updated": "2026-12-22T10:50:01.805147+00:00"
 }
