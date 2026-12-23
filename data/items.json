@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-   "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T17:57:17+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-   "id": "17775c31015a",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Hackers access Hargreaves Lansdown client data after cyber-attack",
-   "summary": "Balance information and NI numbers of customers visible during security breach for online investment platform The investment company Hargreaves Lansdown has been hit by a cyber-attack in which hackers accessed balance information and national insurance numbers of potentially millions of customers. The online investment platform started contacting customers on Wednesday, informing them that it had suffered a security breach and that an \u201cunauthorised third party\u201d had accessed some client data. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-09T17:48:31+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
-   "id": "e0fbc182bfe2",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
    "title": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
    "summary": "Takeover terms from US private equity duo are hardly knockout for a company with a bullish trading update \u2013 and outlook Melrose Industries, the FTSE 100 owner of the famous GKN Aerospace business, was founded on a private equity-style \u201cbuy, improve, sell\u201d philosophy, so perhaps one can\u2019t be surprised if today\u2019s directors remember the third part of the mantra. But here\u2019s the problem: the \u201csell\u201d part is only meant to happen if the offer price is splendid. The takeover terms Melrose\u2019s board is \u201cminded to recommend\u201d from a couple of real private equity funds surely don\u2019t fit a knockout description",
    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
@@ -31,116 +9,6 @@
    "published": "2026-12-09T18:53:54+00:00",
    "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
    "id": "5a386ff60b99",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "John Healey promises to put \u2018cheap energy first\u2019 in 10-year plan",
-   "summary": "Chancellor declines to commit to further help for households with soaring bills, as he visits India on trade trip John Healey has declared the government will put \u201ccheap energy first\u201d with measures to reduce prices in its forthcoming 10-year plan, but would not commit to any further help on soaring bills this winter. The chancellor spoke about the pressure facing UK households on a trade visit to India , where he said his priority was delivering his pledge to give millions a \u00a3100 rebate this winter. Continue reading...",
-   "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-09T18:00:04+00:00",
-   "canon": "https://theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
-   "id": "0833c909d7bb",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
-   "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn\u2019t absorbed.",
-   "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T18:46:00+00:00",
-   "canon": "https://marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-   "id": "849aa09924f1",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-   "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them \u2014 usually for good reason.",
-   "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T18:30:00+00:00",
-   "canon": "https://marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-   "id": "494ae8944324",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-   "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
-   "url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T18:21:00+00:00",
-   "canon": "https://marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
-   "id": "f84a923b7e20",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "The AI buildout is proving lucrative for SpaceX \u2014 and it shows no signs of slowing down",
-   "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn\u2019t appear to be cooling, according to a key executive.",
-   "url": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T17:59:00+00:00",
-   "canon": "https://marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-   "id": "38daf61917a5",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "An alarming watershed in Germany",
-   "summary": "The AfD\u2019s ascent to power in Saxony-Anhalt is a test for postwar democracy",
-   "url": "https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T18:22:37+00:00",
-   "canon": "https://ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
-   "id": "87a1fe58ac7c",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Weil\u2019s London staff angered over pay deal U-turn",
-   "summary": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
-   "url": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T18:15:24+00:00",
-   "canon": "https://ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
-   "id": "98536e8bb236",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Reducing UK energy costs to EU levels may take 10 years, Healey says",
-   "summary": "Chancellor says he cannot \u2018remove entirely\u2019 the pressures facing households",
-   "url": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T18:00:00+00:00",
-   "canon": "https://ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
-   "id": "de401de2e229",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Fed raises rates for second time in 2026 in bid to tame inflation",
-   "summary": "Decision defies Donald Trump\u2019s calls for central bank to slash borrowing costs",
-   "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T17:59:42+00:00",
-   "canon": "https://ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
-   "id": "3bd696a9c368",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "How Merz should counter the AfD",
-   "summary": "The best response to the far-right\u2019s win in Saxony-Anhalt is for the CDU and SPD to demonstrate that government can deliver",
-   "url": "https://www.ft.com/content/9ec406aa-e878-4deb-ac8e-3daea52b4266",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T17:54:54+00:00",
-   "canon": "https://ft.com/content/9ec406aa-e878-4deb-ac8e-3daea52b4266",
-   "id": "81038b400cf2",
    "first_seen": "2026-12-09T19:04:10.617704+00:00"
   },
   {
@@ -16389,7 +16257,51 @@
    "canon": "https://marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
    "id": "2ecfbb6e21a7",
    "first_seen": "2026-12-23T17:47:35.817221+00:00"
+  },
+  {
+   "title": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "summary": "Anthropic\u2019s fiery rally puts a $2 trillion market cap back into view.",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T18:16:00+00:00",
+   "canon": "https://marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "id": "3f5d4da7b6a8",
+   "first_seen": "2026-12-23T18:52:38.970283+00:00"
+  },
+  {
+   "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+   "summary": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
+   "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T18:08:00+00:00",
+   "canon": "https://marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "id": "fd6b4889020e",
+   "first_seen": "2026-12-23T18:52:38.970283+00:00"
+  },
+  {
+   "title": "US new home sales fall to four-year low",
+   "summary": "Declining purchases are the latest sign that high mortgage rates are hitting the housing market",
+   "url": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T17:53:36+00:00",
+   "canon": "https://ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
+   "id": "07f4e22d8883",
+   "first_seen": "2026-12-23T18:52:38.970283+00:00"
+  },
+  {
+   "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
+   "summary": "Carmaker explores technology alliance with Toyota while reviving merger talks with Honda, as it faces large debt repayments next year",
+   "url": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T17:17:07+00:00",
+   "canon": "https://ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+   "id": "827bcb4408b5",
+   "first_seen": "2026-12-23T18:52:38.970283+00:00"
   }
  ],
- "updated": "2026-12-23T17:47:35.817221+00:00"
+ "updated": "2026-12-23T18:52:38.970283+00:00"
 }
