@@ -1,83 +1,6 @@
 {
  "items": [
   {
-   "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
-   "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T16:59:42+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-   "id": "543441989558",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "Planning to pay off debt and save more in 2027? Why Wednesday\u2019s Fed decision is critical for your financial resolutions.",
-   "summary": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year.",
-   "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T17:24:00+00:00",
-   "canon": "https://marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-   "id": "2bc7ac0551dd",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "Oracle\u2019s stock sentiment is \u2018near max negative.\u2019 But that could be a good thing for the bulls, analysts say.",
-   "summary": "One analyst argues that Oracle\u2019s stock has been \u201coverly punished\u201d and that investors overlook its business units beyond data centers.",
-   "url": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T17:23:00+00:00",
-   "canon": "https://marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-   "id": "41a3ab7bf8a9",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
-   "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
-   "url": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T16:58:00+00:00",
-   "canon": "https://marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-   "id": "49893fd629cc",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "MPs warn Burnham over adding BBC licence fee to council tax bills",
-   "summary": "Prime minister defends UK\u2019s national broadcaster and says new funding plan will come next week",
-   "url": "https://www.ft.com/content/fb332c72-0959-466a-afc2-a3bd6d313dc5?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T17:21:23+00:00",
-   "canon": "https://ft.com/content/fb332c72-0959-466a-afc2-a3bd6d313dc5?syn-25a6b1a6=1",
-   "id": "471dcfefc037",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "Andrew Tate charged with sexual offences against 15-year-old girl",
-   "summary": "UK prosecutors have already been seeking to extradite \u2018manosphere\u2019 influencer from the US on other charges",
-   "url": "https://www.ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T17:07:22+00:00",
-   "canon": "https://ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1",
-   "id": "858374be539d",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-   "summary": "",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "source": "ECB Press",
-   "tier": "primary",
-   "published": "2026-12-09T17:30:00+00:00",
-   "canon": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "id": "20a65c758d69",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
    "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
@@ -166,17 +89,6 @@
    "first_seen": "2026-12-09T19:04:10.617704+00:00"
   },
   {
-   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-   "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T17:47:00+00:00",
-   "canon": "https://marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "id": "ce443431da1d",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
    "title": "An alarming watershed in Germany",
    "summary": "The AfD\u2019s ascent to power in Saxony-Anhalt is a test for postwar democracy",
    "url": "https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
@@ -232,28 +144,6 @@
    "first_seen": "2026-12-09T19:04:10.617704+00:00"
   },
   {
-   "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
-   "summary": "Marc Rowan highlights risks of Silicon Valley\u2019s dependence on the chipmaker for capital as well as computing power",
-   "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T17:39:41+00:00",
-   "canon": "https://ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
-   "id": "240b944ee90e",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Anduril to build helicopter drones for British Army",
-   "summary": "Selection of US start-up could attract scrutiny at a time when the UK has promised to prioritise domestic defence suppliers",
-   "url": "https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T17:35:44+00:00",
-   "canon": "https://ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6?syn-25a6b1a6=1",
-   "id": "d8e95c33ff48",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
    "title": "Federal Reserve issues FOMC statement",
    "summary": "Federal Reserve issues FOMC statement",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -274,17 +164,6 @@
    "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "id": "6602629b2772",
    "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T17:45:48+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-   "id": "89a3d404ba5a",
-   "first_seen": "2026-12-09T20:28:35.622601+00:00"
   },
   {
    "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
@@ -16336,17 +16215,6 @@
    "first_seen": "2026-12-23T14:55:49.570954+00:00"
   },
   {
-   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
-   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-09T17:41:15+00:00",
-   "canon": "https://cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "id": "b3ea5b0ad37c",
-   "first_seen": "2026-12-23T14:55:49.570954+00:00"
-  },
-  {
    "title": "Here\u2019s something to talk about around the table this holiday: Your will and final wishes",
    "summary": "These topics are tough to discuss but so important \u2014 both for you and for your loved ones after you\u2019re gone.",
    "url": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
@@ -16466,7 +16334,62 @@
    "canon": "https://ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
    "id": "7b75e7d212d9",
    "first_seen": "2026-12-23T16:51:19.646819+00:00"
+  },
+  {
+   "title": "Christmas hamper scheme marks 15th anniversary",
+   "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-23T17:15:48+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+   "id": "cff08f6450b3",
+   "first_seen": "2026-12-23T17:47:35.817221+00:00"
+  },
+  {
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "summary": "Investors are often guilty of the \u2018gambler\u2019s fallacy.\u2019 But here\u2019s how the odds actually work.",
+   "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T17:36:00+00:00",
+   "canon": "https://marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "id": "4e3f4e08a09e",
+   "first_seen": "2026-12-23T17:47:35.817221+00:00"
+  },
+  {
+   "title": "Software engineers are having an identity crisis: \u2018No one here is writing code anymore\u2019",
+   "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
+   "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T17:12:00+00:00",
+   "canon": "https://marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "id": "9bf0381ec317",
+   "first_seen": "2026-12-23T17:47:35.817221+00:00"
+  },
+  {
+   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington\u2019s move to restrict chip exports.",
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T16:59:00+00:00",
+   "canon": "https://marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "id": "49cfd46b6bce",
+   "first_seen": "2026-12-23T17:47:35.817221+00:00"
+  },
+  {
+   "title": "AI is hungry for energy and debt \u2014 and individual investors could help feed it in 2027",
+   "summary": "\u201cPrepay\u201d energy municipal bonds are a new frontier for AI funding.",
+   "url": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T16:55:00+00:00",
+   "canon": "https://marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+   "id": "2ecfbb6e21a7",
+   "first_seen": "2026-12-23T17:47:35.817221+00:00"
   }
  ],
- "updated": "2026-12-23T16:51:19.646819+00:00"
+ "updated": "2026-12-23T17:47:35.817221+00:00"
 }
