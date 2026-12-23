@@ -12,17 +12,6 @@
    "first_seen": "2026-12-09T17:34:20.655110+00:00"
   },
   {
-   "title": "Third of adults struggle financially, survey says",
-   "summary": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
-   "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T15:52:06+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
-   "id": "6a10b0669297",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
    "title": "Planning to pay off debt and save more in 2027? Why Wednesday\u2019s Fed decision is critical for your financial resolutions.",
    "summary": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year.",
    "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
@@ -53,17 +42,6 @@
    "published": "2026-12-09T16:58:00+00:00",
    "canon": "https://marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
    "id": "49893fd629cc",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "The affordability crisis is barreling down on retirees. Here\u2019s what might help.",
-   "summary": "As costs rise, the old rules of saving for retirement no longer apply. Lawmakers should pay attention.",
-   "url": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T15:59:00+00:00",
-   "canon": "https://marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
-   "id": "5902ba664a2e",
    "first_seen": "2026-12-09T17:34:20.655110+00:00"
   },
   {
@@ -16455,7 +16433,40 @@
    "canon": "https://ft.com/content/8618f5c0-cad6-4e88-bdfb-077e59f300ad?syn-25a6b1a6=1",
    "id": "d57e81455515",
    "first_seen": "2026-12-23T15:50:40.117140+00:00"
+  },
+  {
+   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+   "summary": "AI skepticism has pummeled the stock market in the past month.",
+   "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T16:35:00+00:00",
+   "canon": "https://marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+   "id": "ce4998e4ff8d",
+   "first_seen": "2026-12-23T16:51:19.646819+00:00"
+  },
+  {
+   "title": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
+   "summary": "One woman\u2019s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T16:23:00+00:00",
+   "canon": "https://marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "id": "73ebdd194fc7",
+   "first_seen": "2026-12-23T16:51:19.646819+00:00"
+  },
+  {
+   "title": "High PCE inflation reinforces hawkish Fed stance",
+   "summary": "Headline inflation was stronger than expected in November",
+   "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T15:53:20+00:00",
+   "canon": "https://ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+   "id": "7b75e7d212d9",
+   "first_seen": "2026-12-23T16:51:19.646819+00:00"
   }
  ],
- "updated": "2026-12-23T15:50:40.117140+00:00"
+ "updated": "2026-12-23T16:51:19.646819+00:00"
 }
