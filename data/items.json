@@ -1,94 +1,6 @@
 {
  "items": [
   {
-   "title": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
-   "summary": "Takeover terms from US private equity duo are hardly knockout for a company with a bullish trading update \u2013 and outlook Melrose Industries, the FTSE 100 owner of the famous GKN Aerospace business, was founded on a private equity-style \u201cbuy, improve, sell\u201d philosophy, so perhaps one can\u2019t be surprised if today\u2019s directors remember the third part of the mantra. But here\u2019s the problem: the \u201csell\u201d part is only meant to happen if the offer price is splendid. The takeover terms Melrose\u2019s board is \u201cminded to recommend\u201d from a couple of real private equity funds surely don\u2019t fit a knockout description",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-09T18:53:54+00:00",
-   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
-   "id": "5a386ff60b99",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "summary": "Federal Reserve issues FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-12-09T19:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "id": "57dfa2d13846",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "source": "Federal Reserve Press Releases",
-   "tier": "primary",
-   "published": "2026-12-09T19:00:00+00:00",
-   "canon": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "id": "6602629b2772",
-   "first_seen": "2026-12-09T19:04:10.617704+00:00"
-  },
-  {
-   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-   "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
-   "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T19:12:42+00:00",
-   "canon": "https://bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-   "id": "3cb11fe89229",
-   "first_seen": "2026-12-09T20:28:35.622601+00:00"
-  },
-  {
-   "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank\u2019s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-09T19:38:16+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "id": "c18e6b37d3d9",
-   "first_seen": "2026-12-09T20:28:35.622601+00:00"
-  },
-  {
-   "title": "Here is what changed in the new Fed statement",
-   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
-   "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-09T19:17:00+00:00",
-   "canon": "https://cnbc.com/2026/12/09/fed-decision-redline.html",
-   "id": "d9e94fd2b904",
-   "first_seen": "2026-12-09T20:28:35.622601+00:00"
-  },
-  {
-   "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
-   "summary": "Further tightening ahead as Fed releases hawkish projections for next year",
-   "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T19:22:39+00:00",
-   "canon": "https://ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
-   "id": "407f55d5ec8a",
-   "first_seen": "2026-12-09T20:28:35.622601+00:00"
-  },
-  {
-   "title": "Supreme Court questions Trump\u2019s 24-hour deportations to third countries",
-   "summary": "Justices heard the first of three major cases on the president\u2019s aggressive immigration policies",
-   "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T19:04:10+00:00",
-   "canon": "https://ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
-   "id": "329d4a527b68",
-   "first_seen": "2026-12-09T20:28:35.622601+00:00"
-  },
-  {
    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
    "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
@@ -16303,5 +16215,5 @@
    "first_seen": "2026-12-23T18:52:38.970283+00:00"
   }
  ],
- "updated": "2026-12-23T18:52:38.970283+00:00"
+ "updated": "2026-12-23T19:48:18.510366+00:00"
 }
