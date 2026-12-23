@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Liesman: Fed's Warsh is set to defy Trump on rates\u2026again",
-   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-09T13:05:01+00:00",
-   "canon": "https://cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "id": "b3ea5b0ad37c",
-   "first_seen": "2026-12-09T13:39:22.185774+00:00"
-  },
-  {
-   "title": "This biotech\u2019s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-   "summary": "Madrigal\u2019s shares were up after a French biotech pushed back the release of the Phase 3 results for its experimental MASH drug.",
-   "url": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T13:27:00+00:00",
-   "canon": "https://marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-   "id": "5aa90cf82190",
-   "first_seen": "2026-12-09T13:39:22.185774+00:00"
-  },
-  {
-   "title": "Washington needs to restrict imports of Chinese tech products \u2014 to help American companies succeed",
-   "summary": "FCC chairman to discuss agency\u2019s new national security mandate today.",
-   "url": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T13:00:00+00:00",
-   "canon": "https://marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
-   "id": "69fc54281299",
-   "first_seen": "2026-12-09T13:39:22.185774+00:00"
-  },
-  {
    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
    "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
@@ -64,17 +31,6 @@
    "published": "2026-12-09T14:56:28+00:00",
    "canon": "https://bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
    "id": "ba754699adb1",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
-   "title": "UK \u2018robber baron\u2019 takeover firm Melrose receives its own \u00a38.8bn buyout bid",
-   "summary": "Advent and Bain make proposed offer for company behind GKN Aerospace that could lead to another loss for FTSE 100 Business live \u2013 latest updates An industrial takeover specialist once accused of \u201crobber baron capitalism\u201d during a hostile takeover of a British engineering stalwart has itself received a near-\u00a39bn possible takeover bid. Melrose Industries, the company behind GKN Aerospace, said a \u00a38.8bn offer had been made, in a deal that could mark yet another loss for the FTSE 100. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-09T13:50:44+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-   "id": "4722f212d873",
    "first_seen": "2026-12-09T15:43:55.687995+00:00"
   },
   {
@@ -152,28 +108,6 @@
    "published": "2026-12-09T14:29:43+00:00",
    "canon": "https://ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
    "id": "fc55afcf5dcf",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
-   "title": "Top New Zealand court finds its climate plans are \u2018unlawful\u2019",
-   "summary": "Judgment cites cases in UK and Ireland as courts around the world are drawn into policy fights",
-   "url": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T13:58:55+00:00",
-   "canon": "https://ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
-   "id": "01e961b47d7a",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
-   "title": "EU tools up for prolonged trade conflict with China",
-   "summary": "European trade commissioner Maro\u0161 \u0160ef\u010dovi\u010d says 27-country bloc is \u2018preparing and equipping ourselves\u2019",
-   "url": "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T13:30:10+00:00",
-   "canon": "https://ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
-   "id": "a8e4a681c2db",
    "first_seen": "2026-12-09T15:43:55.687995+00:00"
   },
   {
@@ -16433,7 +16367,128 @@
    "canon": "https://ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
    "id": "a55e80c54e37",
    "first_seen": "2026-12-23T12:57:42.270526+00:00"
+  },
+  {
+   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-23T12:36:17+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "id": "3b27f854dae3",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "Home Bargains pays out nearly \u00a360m to one of wealthiest families in Britain",
+   "summary": "Majority of \u00a358m went to its billionaire founder Tom Morris, who set up first store in 1976 One of Britain\u2019s richest families has received a near \u00a360m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals such as Poundland struggled. The vast majority of the payment from TJ Morris, the company behind the chain, went to Tom Morris, the 72-year-old billionaire founder who controls more than 90% of its shares. The rest is owned by family trusts. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-23T13:28:20+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+   "id": "b07b276605cd",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington\u2019s \u2060tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to \u200bextend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Rare earths are used in technology for a range of industries including carmaking, electro",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-23T10:23:24+00:00",
+   "canon": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "id": "d074c66a6dbd",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+   "summary": "Income inequality is rising, but everyone is still shopping \u2013 some on luxuries, some on necessities. How long can it last? If there\u2019s any place to escape the gloominess of today\u2019s economy, it would be here: on Madison Avenue in New York City, even the shopping bags glitter. Lipsticked women walk down Manhattan\u2019s famous retail corridor bundled in long fur coats or luxuriously thick down jackets, toting their holiday purchases on one arm. Behind designer storefronts, handbags and heels are on display as if in their own galleries. The line for Ralph\u2019s Coffee, an upscale cafe launched by Ralph Lau",
+   "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-23T12:30:32+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+   "id": "b2a9c8f54417",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "Family values: Trump sons\u2019 business dealings in Democrats\u2019 sights in 2027",
+   "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealth Top Democrats readying new investigations in Congress have Donald Trump\u2019s sons Don Jr and Eric in their crosshairs as they look at conflict of interest and influence peddling concerns involving some cryptocurrency, defense and other firms to which the sons have lucrative links and where they may have helped land federal business, say Democrats and ethics experts. Senior House Democrats Jamie Raskin of Maryland and Robert Garcia of California who will lead key panels in 2027 have indicat",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-23T13:00:32+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+   "id": "1ae390f4ca5c",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-23T13:58:37+00:00",
+   "canon": "https://cnbc.com/2026/12/23/pce-inflation-november.html",
+   "id": "b3712c49cbcb",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
+   "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T13:36:00+00:00",
+   "canon": "https://marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "id": "f50487c223ef",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "Retailers are patenting tech that could use your data to set in-store prices \u2014 and takes it further online",
+   "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
+   "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T13:30:00+00:00",
+   "canon": "https://marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+   "id": "dae1a6fdcaa3",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "These two professors say the unlikely solutions to America\u2019s affordability crisis may come from the world\u2019s poorest countries",
+   "summary": "Vijay Govindarajan and Amos Winter, authors of \u2018Global by Design,\u2019 explain why products built for poor countries can disrupt rich ones",
+   "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T13:00:00+00:00",
+   "canon": "https://marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "id": "88cc79e13e96",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+   "summary": "The cybersecurity trade is red hot \u2014 and prompting investors to consider whether old-school technologies may be able to offer protections.",
+   "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T12:59:00+00:00",
+   "canon": "https://marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+   "id": "2865bab055ed",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
+  },
+  {
+   "title": "Brussels moves to \u2018reset\u2019 ties with Israel",
+   "summary": "European Commission says it has agreed \u2018roadmap\u2019 to restore frayed ties after change of government in Israel",
+   "url": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T13:18:56+00:00",
+   "canon": "https://ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+   "id": "7cc77b35cde7",
+   "first_seen": "2026-12-23T14:00:45.318661+00:00"
   }
  ],
- "updated": "2026-12-23T12:57:42.270526+00:00"
+ "updated": "2026-12-23T14:00:45.318661+00:00"
 }
