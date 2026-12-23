@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T21:02:37+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "id": "d53de5ab30a6",
-   "first_seen": "2026-12-09T22:16:01.573349+00:00"
-  },
-  {
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-09T21:38:45+00:00",
-   "canon": "https://cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "id": "7be40fd457de",
-   "first_seen": "2026-12-09T22:16:01.573349+00:00"
-  },
-  {
-   "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-12-09T20:57:44+00:00",
-   "canon": "https://cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "id": "c46d719ecb26",
-   "first_seen": "2026-12-09T22:16:01.573349+00:00"
-  },
-  {
    "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
    "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
    "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
@@ -67,28 +34,6 @@
    "first_seen": "2026-12-09T22:16:01.573349+00:00"
   },
   {
-   "title": "Micron\u2019s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
-   "summary": "The market \u201cis barely giving credit\u201d to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
-   "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T21:36:00+00:00",
-   "canon": "https://marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-   "id": "b97bf6bf921c",
-   "first_seen": "2026-12-09T22:16:01.573349+00:00"
-  },
-  {
-   "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It\u2019s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-   "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-09T21:23:00+00:00",
-   "canon": "https://marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-   "id": "76a13bac0ba3",
-   "first_seen": "2026-12-09T22:16:01.573349+00:00"
-  },
-  {
    "title": "Berkshire-backed Mitsui gears up for new age of food and energy scarcity",
    "summary": "Japanese conglomerate plans to sharpen focus on responding to rise in global supply chain chokepoints",
    "url": "https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1",
@@ -119,28 +64,6 @@
    "published": "2026-12-09T21:47:32+00:00",
    "canon": "https://ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
    "id": "bb1838244b04",
-   "first_seen": "2026-12-09T22:16:01.573349+00:00"
-  },
-  {
-   "title": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
-   "summary": "Also in today\u2019s newsletter: Nvidia files delayed quarterly financials and Hong Kong passes \u2018game-changing\u2019 tax cuts",
-   "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T21:33:55+00:00",
-   "canon": "https://ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
-   "id": "27605085898b",
-   "first_seen": "2026-12-09T22:16:01.573349+00:00"
-  },
-  {
-   "title": "US urges traders and shipowners to send more oil through Strait of Hormuz",
-   "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
-   "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T20:46:57+00:00",
-   "canon": "https://ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
-   "id": "247bb4f2c676",
    "first_seen": "2026-12-09T22:16:01.573349+00:00"
   },
   {
@@ -262,17 +185,6 @@
    "published": "2026-12-10T07:00:21+00:00",
    "canon": "https://theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52",
    "id": "1a1f46d370e7",
-   "first_seen": "2026-12-10T09:15:10.324805+00:00"
-  },
-  {
-   "title": "Elizabeth Warren suggests jail time for AI executives who \u2018put people at risk\u2019",
-   "summary": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who \u201cset loose AI that puts people at risk\u201d should face serious consequences including jail time \u201cif someone gets hurt\u201d, Elizabeth Warren has said. The Democratic senator for Massachusetts \u2013 poised to become chair of the Senate banking committee \u2013 issued a stark warning against allowing technology companies and executives to regulate themselves in a speech on Wednesday. Continue reading...",
-   "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-09T21:20:38+00:00",
-   "canon": "https://theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
-   "id": "5f4ac69ba754",
    "first_seen": "2026-12-10T09:15:10.324805+00:00"
   },
   {
@@ -16224,7 +16136,73 @@
    "canon": "https://marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
    "id": "b2352bee0a63",
    "first_seen": "2026-12-23T20:43:30.232215+00:00"
+  },
+  {
+   "title": "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day?",
+   "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+   "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T21:22:00+00:00",
+   "canon": "https://marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "id": "9d1c3da4fe7e",
+   "first_seen": "2026-12-23T21:40:50.029208+00:00"
+  },
+  {
+   "title": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "summary": "\u2018One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone\u2019",
+   "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T21:04:00+00:00",
+   "canon": "https://marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "id": "63be1d5a0715",
+   "first_seen": "2026-12-23T21:40:50.029208+00:00"
+  },
+  {
+   "title": "It pays to book your spring-break flight now \u2014 yes, during the holidays \u2014 if you use this travel hack",
+   "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here\u2019s how to protect yourself if airfares drop.",
+   "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T20:54:00+00:00",
+   "canon": "https://marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "id": "820ac5ce221e",
+   "first_seen": "2026-12-23T21:40:50.029208+00:00"
+  },
+  {
+   "title": "US and China agree 6-month extension to trade truce",
+   "summary": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
+   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T21:28:25+00:00",
+   "canon": "https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+   "id": "3fb7a33dc3ac",
+   "first_seen": "2026-12-23T21:40:50.029208+00:00"
+  },
+  {
+   "title": "India\u2019s Christians complain of rising threats",
+   "summary": "Number of reported attacks on the increase despite constitutional guarantees of religious freedom",
+   "url": "https://www.ft.com/content/792123f1-faab-4387-8656-5401698651f7?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T21:00:07+00:00",
+   "canon": "https://ft.com/content/792123f1-faab-4387-8656-5401698651f7?syn-25a6b1a6=1",
+   "id": "60a7744f8331",
+   "first_seen": "2026-12-23T21:40:50.029208+00:00"
+  },
+  {
+   "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+   "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
+   "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T19:28:30+00:00",
+   "canon": "https://ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+   "id": "bbb4ab37fa2d",
+   "first_seen": "2026-12-23T21:40:50.029208+00:00"
   }
  ],
- "updated": "2026-12-23T20:43:30.232215+00:00"
+ "updated": "2026-12-23T21:40:50.029208+00:00"
 }
