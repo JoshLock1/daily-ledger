@@ -1,50 +1,6 @@
 {
  "items": [
   {
-   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T15:05:02+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "id": "4b292c0b09a0",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
-   "title": "How could you get a \u00a310 Christmas bonus?",
-   "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
-   "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-09T14:56:28+00:00",
-   "canon": "https://bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
-   "id": "ba754699adb1",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
-   "title": "\u2018Why am I doing your job for you?\u2019 How the music industry is exploiting unpaid fans for their expertise",
-   "summary": "Pop stars know they\u2019ve made it when fans start unofficial social media accounts about them. Now labels are seizing on these valuable assets, leaving the fans wondering if they\u2019re being used It sounds like a dream come true for a pop fan: you start running a fan page for your favourite star, obsessively chronicling their activity on a dedicated social media account, then you get courted by the artist\u2019s team to help shape their next album campaign. Rachel, 23, had started a page for a buzzy young British band in the hope of making friends with similar taste. Then she got a call from an agency em",
-   "url": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-09T15:00:42+00:00",
-   "canon": "https://theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
-   "id": "7adb36031342",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
-   "title": "First meeting of the Systemic Resilience Council",
-   "summary": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "source": "Bank of England News",
-   "tier": "primary",
-   "published": "2026-12-09T15:00:00+00:00",
-   "canon": "https://bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-   "id": "a491dd88b599",
-   "first_seen": "2026-12-09T15:43:55.687995+00:00"
-  },
-  {
    "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
    "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
    "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
@@ -130,17 +86,6 @@
    "published": "2026-12-09T17:07:22+00:00",
    "canon": "https://ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1",
    "id": "858374be539d",
-   "first_seen": "2026-12-09T17:34:20.655110+00:00"
-  },
-  {
-   "title": "US existing home sales hit 16-year low in sign of housing market stress",
-   "summary": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 against backdrop of high borrowing costs",
-   "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-09T15:43:09+00:00",
-   "canon": "https://ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
-   "id": "107c6d363537",
    "first_seen": "2026-12-09T17:34:20.655110+00:00"
   },
   {
@@ -16444,7 +16389,73 @@
    "canon": "https://bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
    "id": "c4d9f2fa7cc6",
    "first_seen": "2026-12-23T14:55:49.570954+00:00"
+  },
+  {
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "summary": "\u2018Supply shock\u2019 follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US\u2019s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese companies from accessing or buying the latest Nvidia chips. Continue reading...",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-23T14:38:20+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "id": "0d58bc9facc2",
+   "first_seen": "2026-12-23T15:50:40.117140+00:00"
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
+   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-23T15:18:00+00:00",
+   "canon": "https://marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "id": "221a6e529b21",
+   "first_seen": "2026-12-23T15:50:40.117140+00:00"
+  },
+  {
+   "title": "Russian strikes pummel Ukraine ahead of Trump\u2019s Christmas truce",
+   "summary": "Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve",
+   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T14:37:33+00:00",
+   "canon": "https://ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+   "id": "9e2d7a04e246",
+   "first_seen": "2026-12-23T15:50:40.117140+00:00"
+  },
+  {
+   "title": "In tomorrow\u2019s markets, what will abide?",
+   "summary": "The leaders of digital monopolies see their golden age slipping away",
+   "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T14:34:42+00:00",
+   "canon": "https://ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+   "id": "0f8d1a8048ed",
+   "first_seen": "2026-12-23T15:50:40.117140+00:00"
+  },
+  {
+   "title": "Bank of Japan to stick with quarterly rate rises for now",
+   "summary": "Read the BoJ\u2019s December forecast from the FT\u2019s Monetary Policy Radar team",
+   "url": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T14:30:06+00:00",
+   "canon": "https://ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+   "id": "a765ae04f2db",
+   "first_seen": "2026-12-23T15:50:40.117140+00:00"
+  },
+  {
+   "title": "UK appoints diplomat Alex Ellis to lead EU reset",
+   "summary": "Britain\u2019s current ambassador to Spain to oversee a year of \u2018brainstorming\u2019 with Brussels",
+   "url": "https://www.ft.com/content/8618f5c0-cad6-4e88-bdfb-077e59f300ad?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-23T14:00:06+00:00",
+   "canon": "https://ft.com/content/8618f5c0-cad6-4e88-bdfb-077e59f300ad?syn-25a6b1a6=1",
+   "id": "d57e81455515",
+   "first_seen": "2026-12-23T15:50:40.117140+00:00"
   }
  ],
- "updated": "2026-12-23T14:55:49.570954+00:00"
+ "updated": "2026-12-23T15:50:40.117140+00:00"
 }
