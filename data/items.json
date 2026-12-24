@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
-   "summary": "The chip maker\u2019s stock has basically erased all of the gains it racked up following its CEO\u2019s reinstatement.",
-   "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T22:41:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-   "id": "b223e693a623",
-   "first_seen": "2026-12-10T23:25:43.226335+00:00"
-  },
-  {
-   "title": "Eisenkot\u2019s next test: \u2018repair\u2019 Israel",
-   "summary": "The new prime minister and his unwieldy coalition must now try to unite a divided country and mend ties with the world",
-   "url": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T22:06:10+00:00",
-   "canon": "https://ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1",
-   "id": "60a2005c656e",
-   "first_seen": "2026-12-10T23:25:43.226335+00:00"
-  },
-  {
-   "title": "FirstFT: Gadi Eisenkot wins confidence vote to replace Netanyahu as Israel\u2019s prime minister",
-   "summary": "Also in today\u2019s newsletter: US and China to extend trade truce and Nvidia proposes renting its chips to foreign customers",
-   "url": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T21:53:42+00:00",
-   "canon": "https://ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
-   "id": "465887518cc2",
-   "first_seen": "2026-12-10T23:25:43.226335+00:00"
-  },
-  {
    "title": "UK economy stalls in October but overall growth robust",
    "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
    "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
@@ -735,17 +702,6 @@
    "published": "2026-12-11T11:24:00+00:00",
    "canon": "https://marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
    "id": "81e9a8402f0e",
-   "first_seen": "2026-12-11T12:29:56.550002+00:00"
-  },
-  {
-   "title": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "summary": "The Moneyist shares his five rules for downsizing.",
-   "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T22:45:00+00:00",
-   "canon": "https://marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "id": "b6034afdedc4",
    "first_seen": "2026-12-11T12:29:56.550002+00:00"
   },
   {
@@ -15566,5 +15522,5 @@
    "first_seen": "2026-12-24T20:42:43.263908+00:00"
   }
  ],
- "updated": "2026-12-24T21:39:47.060355+00:00"
+ "updated": "2026-12-24T22:45:40.976599+00:00"
 }
