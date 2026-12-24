@@ -1,127 +1,6 @@
 {
  "items": [
   {
-   "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-   "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-   "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-10T13:26:22+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-   "id": "63212c5a7223",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "US inflation steady at 3.7% - here's what is happening with prices",
-   "summary": "US inflation eased slightly in November due to lower petrol prices.",
-   "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-10T13:49:52+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-   "id": "6eca7b63b487",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "Politicians approve budget 'to steady ship'",
-   "summary": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
-   "url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-10T13:11:28+00:00",
-   "canon": "https://bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
-   "id": "e5440c6e846e",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "Summer train delays were worst on record in England and Wales",
-   "summary": "Rail regulator says punctuality could get worse after figures show almost fifth of services arrived more than three minutes late Rail punctuality in England and Wales during the summer was the worst in more than for at least 12 years and performance could get worse, the regulator has said. Figures published on Thursday showed almost one in five passenger trains between July and September arrived more than three minutes late, the worst punctuality for summer since the Office of Rail and Road (ORR) began compiling such statistics in 2014. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/10/summer-train-delays-were-worst-on-record-england-wales-rail-punctuality",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T13:33:04+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/10/summer-train-delays-were-worst-on-record-england-wales-rail-punctuality",
-   "id": "b60092641f35",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-10T13:42:08+00:00",
-   "canon": "https://cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "id": "1e28aa776a0a",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "As Congress grills Nvidia\u2019s CEO, these lawmakers are estimated to be the biggest owners of the company\u2019s stock",
-   "summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
-   "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T13:46:00+00:00",
-   "canon": "https://marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
-   "id": "378b301b8a16",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
-   "summary": "\u201cWe have been under a rate lock with a major car-insurance company for a couple of years.\u201d",
-   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T13:15:00+00:00",
-   "canon": "https://marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "id": "a8d4fb1528fb",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "US inflation held steady at 3.7% in November",
-   "summary": "Figure underlines persistent price pressures in world\u2019s biggest economy",
-   "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T13:37:33+00:00",
-   "canon": "https://ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
-   "id": "997eb6661f7a",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "EU postpones budget summit after Spain opposes deal",
-   "summary": "January delay after Pedro S\u00e1nchez says caretaker government cannot make long-term financial commitments",
-   "url": "https://www.ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T13:23:57+00:00",
-   "canon": "https://ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2?syn-25a6b1a6=1",
-   "id": "d0fb2e8dd39a",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "Turkey holds interest rates after foreign reserves drop",
-   "summary": "Decision marks third interruption to Turkish central bank\u2019s rate-cutting cycle",
-   "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T13:21:33+00:00",
-   "canon": "https://ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
-   "id": "68a3959bffc0",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "Gatwick to build second runway in \u00a37bn expansion drive",
-   "summary": "Airport aims to double its capacity and attract more long-haul flights from London rival Heathrow",
-   "url": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T13:00:09+00:00",
-   "canon": "https://ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96?syn-25a6b1a6=1",
-   "id": "c78132233fe0",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
    "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
    "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
    "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
@@ -295,17 +174,6 @@
    "published": "2026-12-10T14:36:18+00:00",
    "canon": "https://ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
    "id": "4447486d22e0",
-   "first_seen": "2026-12-10T15:47:48.519637+00:00"
-  },
-  {
-   "title": "Fed ignores Trump\u2019s demands for deep rate cuts",
-   "summary": "Also in today\u2019s newsletter, US budget watchdog chief warns of reckoning over ballooning debt",
-   "url": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T14:00:09+00:00",
-   "canon": "https://ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
-   "id": "30bd82dc725f",
    "first_seen": "2026-12-10T15:47:48.519637+00:00"
   },
   {
@@ -15982,7 +15850,117 @@
    "canon": "https://ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86",
    "id": "bc852f59e782",
    "first_seen": "2026-12-24T12:56:52.620070+00:00"
+  },
+  {
+   "title": "Giant airship company goes into administration",
+   "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-24T13:34:28+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "id": "d96a27b7f13e",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "What is a Santa rally and why does it happen?",
+   "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live \u2013 latest updates A \u201cSanta rally\u201d drove the UK\u2019s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index \u2013 which tracks the biggest listed companies in the UK \u2013 rose by more than 0.3% on Thursday, putting it on course for a two-week closing high and heading towards its record high of 11,025 points set earlier this month. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T13:09:06+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+   "id": "ae22127744d9",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "Trump administration to scrap rules around preventing methane emissions",
+   "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden\u2019s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators. Trump\u2019s Environmental Protection Agency (EPA) has proposed abolishing the methane super emitter program , put in place under Joe Biden\u2019s administration as a way for third parties to identify methane leaks and for oil and gas companies to investigate these leaks within f",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T13:00:25+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "id": "dd0f0f5d6fdd",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "\u2018A weird lost format\u2019: inside the UK\u2019s last dedicated cassette shop",
+   "summary": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative \u2013 or in addition \u2013 to streaming music With the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an inconvenient and outdated medium. But in the UK\u2019s last dedicated cassette shop, where thousands of tapes are stacked neatly in wooden crates, business is booming. Mars Tapes opened in 2019 in Afflecks, Manchester\u2019s cult shopping destination \u2013 a warren of eclectic independent shops formerly known as Affleck\u2019s Palace. \u201cWe\u2019ve expanded the shop",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T13:00:24+00:00",
+   "canon": "https://theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
+   "id": "644227fa9005",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
+   "summary": "After rejecting four earlier offers from the same bidders, the company is about to become another gift for foreign buyers Tobacco group Imperial Brands \u2018minded to recommend\u2019 fifth takeover offer from rivals Business live \u2013 latest updates Pass the Rizlas for a celebratory Golden Virginia and let\u2019s be done with it? That may be how it went in the boardroom of Imperial Brands as the directors slapped a \u201cminded to recommend\u201d sticker on the fifth joint bid from the Marlboro men of Altria in combination with Japan Tobacco. Few directors get shot for flogging a company at the best share price for a de",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T13:33:50+00:00",
+   "canon": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+   "id": "638d718a76c0",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "They were promised student loan forgiveness. Then nothing happened",
+   "summary": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo, forced to continue paying off their loans with no end in sight. Under the Public Service Loan Forgiveness (PSLF) program, public service and non-profit workers can have their student loans erased after 120 qualifying monthly payments, or at least 10 years. Continue reading...",
+   "url": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T13:00:25+00:00",
+   "canon": "https://theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+   "id": "8beca9109ef3",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-10T16:51:27+00:00",
+   "canon": "https://cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "id": "e87f29af8e83",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway.",
+   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T13:15:00+00:00",
+   "canon": "https://marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "id": "f13ad32afda1",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "I\u2019m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People?\u2019",
+   "summary": "\u201cAll he does is grunt and groan, and give people side-eye and the silent treatment.\u201d",
+   "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T13:15:00+00:00",
+   "canon": "https://marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "id": "5e499a74a7e0",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "London\u2019s legal poaching slows in sign of market peak",
+   "summary": "Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges",
+   "url": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-24T13:00:07+00:00",
+   "canon": "https://ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
+   "id": "33ee13e850df",
+   "first_seen": "2026-12-24T14:00:26.052490+00:00"
   }
  ],
- "updated": "2026-12-24T12:56:52.620070+00:00"
+ "updated": "2026-12-24T14:00:26.052490+00:00"
 }
