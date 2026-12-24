@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-10T21:17:19+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "id": "b2b5f2be5ea5",
-   "first_seen": "2026-12-10T21:19:47.289594+00:00"
-  },
-  {
-   "title": "Trump Media\u2019s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
-   "summary": "Truth Social\u2019s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
-   "url": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T21:00:00+00:00",
-   "canon": "https://marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
-   "id": "08e6455a6a9a",
-   "first_seen": "2026-12-10T21:19:47.289594+00:00"
-  },
-  {
-   "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
-   "summary": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu\u2019s grip on power",
-   "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T21:08:24+00:00",
-   "canon": "https://ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
-   "id": "d010d6d9becd",
-   "first_seen": "2026-12-10T21:19:47.289594+00:00"
-  },
-  {
    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
    "summary": "The chip maker\u2019s stock has basically erased all of the gains it racked up following its CEO\u2019s reinstatement.",
    "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
@@ -42,17 +9,6 @@
    "published": "2026-12-10T22:41:00+00:00",
    "canon": "https://marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
    "id": "b223e693a623",
-   "first_seen": "2026-12-10T23:25:43.226335+00:00"
-  },
-  {
-   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-   "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI\u2019s debt lifeline.",
-   "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T21:39:00+00:00",
-   "canon": "https://marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-   "id": "5c7664b6ddb8",
    "first_seen": "2026-12-10T23:25:43.226335+00:00"
   },
   {
@@ -75,28 +31,6 @@
    "published": "2026-12-10T21:53:42+00:00",
    "canon": "https://ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
    "id": "465887518cc2",
-   "first_seen": "2026-12-10T23:25:43.226335+00:00"
-  },
-  {
-   "title": "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
-   "summary": "Move comes after Cahill has endured a series of partner defections this year in volatile US legal market",
-   "url": "https://www.ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T21:29:46+00:00",
-   "canon": "https://ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
-   "id": "ebe0f14e4bb0",
-   "first_seen": "2026-12-10T23:25:43.226335+00:00"
-  },
-  {
-   "title": "Who\u2019s who in Eisenkot\u2019s cabinet",
-   "summary": "The new prime minister has managed to form a five-party coalition that spans the country\u2019s political spectrum",
-   "url": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T21:15:28+00:00",
-   "canon": "https://ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
-   "id": "083d757f94b8",
    "first_seen": "2026-12-10T23:25:43.226335+00:00"
   },
   {
@@ -15610,17 +15544,6 @@
    "first_seen": "2026-12-24T19:45:37.218049+00:00"
   },
   {
-   "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
-   "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "source": "CNBC Markets",
-   "tier": "news",
-   "published": "2026-12-10T21:12:47+00:00",
-   "canon": "https://cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "id": "3e5d5a9be4eb",
-   "first_seen": "2026-12-24T19:45:37.218049+00:00"
-  },
-  {
    "title": "SpaceX stands to be the biggest contributor to the AI buildout \u2014 and these stocks could benefit",
    "summary": "SpaceX\u2019s big spending is key to revving power stocks once more, according to Jefferies analysts.",
    "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
@@ -15643,5 +15566,5 @@
    "first_seen": "2026-12-24T20:42:43.263908+00:00"
   }
  ],
- "updated": "2026-12-24T20:42:43.263908+00:00"
+ "updated": "2026-12-24T21:39:47.060355+00:00"
 }
