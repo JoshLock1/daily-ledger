@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "title": "France to spend \u20ac100bn on nuclear power as EDF gives projects green light",
-   "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038 Europe\u2019s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend \u20ac100bn (\u00a383bn) on the first phase of its most ambitious atomic programme of the last two decades. The French state-owned utility EDF committed on Thursday to investing in six nuclear power plants that will start operating from 2038, launching Emmanuel Macron\u2019s plans for an ambitious decades-long nuclear revival. Continue reading...",
-   "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T18:59:41+00:00",
-   "canon": "https://theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-   "id": "ce510da64bb4",
-   "first_seen": "2026-12-10T19:28:09.545612+00:00"
-  },
-  {
-   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-   "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-10T19:00:10+00:00",
-   "canon": "https://cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-   "id": "6ceb5cc26bad",
-   "first_seen": "2026-12-10T19:28:09.545612+00:00"
-  },
-  {
-   "title": "Time\u2019s \u2018Person of the Year\u2019 Dario Amodei is now the face of AI",
-   "summary": "Time chose Amodei \u2018for pioneering a new form of intelligence\u2019 and \u2018giving voice to the promise and the risks of this new age;\u2019 Editor-in-Chief Sam Jacobs wrote in a letter to readers",
-   "url": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T19:25:00+00:00",
-   "canon": "https://marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-   "id": "950329fa3c9e",
-   "first_seen": "2026-12-10T19:28:09.545612+00:00"
-  },
-  {
-   "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-   "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-   "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T19:21:00+00:00",
-   "canon": "https://marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "id": "579d6ce1d05d",
-   "first_seen": "2026-12-10T19:28:09.545612+00:00"
-  },
-  {
-   "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-   "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
-   "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T19:03:00+00:00",
-   "canon": "https://marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-   "id": "581253b34f15",
-   "first_seen": "2026-12-10T19:28:09.545612+00:00"
-  },
-  {
    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
@@ -119,17 +64,6 @@
    "published": "2026-12-10T19:50:19+00:00",
    "canon": "https://ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
    "id": "6443a8a21b87",
-   "first_seen": "2026-12-10T21:19:47.289594+00:00"
-  },
-  {
-   "title": "Nscale board considers selling off flagship West Virginia site",
-   "summary": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
-   "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T19:29:53+00:00",
-   "canon": "https://ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
-   "id": "d5b11e6dca6d",
    "first_seen": "2026-12-10T21:19:47.289594+00:00"
   },
   {
@@ -15707,7 +15641,40 @@
    "canon": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
    "id": "056bdb87f7b9",
    "first_seen": "2026-12-24T18:49:39.330631+00:00"
+  },
+  {
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-24T19:16:27+00:00",
+   "canon": "https://bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "id": "1ddf884ebc37",
+   "first_seen": "2026-12-24T19:45:37.218049+00:00"
+  },
+  {
+   "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+   "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-10T21:12:47+00:00",
+   "canon": "https://cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "id": "3e5d5a9be4eb",
+   "first_seen": "2026-12-24T19:45:37.218049+00:00"
+  },
+  {
+   "title": "SpaceX stands to be the biggest contributor to the AI buildout \u2014 and these stocks could benefit",
+   "summary": "SpaceX\u2019s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+   "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T19:08:00+00:00",
+   "canon": "https://marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+   "id": "f62d6674ec94",
+   "first_seen": "2026-12-24T19:45:37.218049+00:00"
   }
  ],
- "updated": "2026-12-24T18:49:39.330631+00:00"
+ "updated": "2026-12-24T19:45:37.218049+00:00"
 }
