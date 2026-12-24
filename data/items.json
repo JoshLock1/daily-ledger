@@ -23,17 +23,6 @@
    "first_seen": "2026-12-10T21:19:47.289594+00:00"
   },
   {
-   "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-   "summary": "Huang\u2019s prepared remarks for House appearance reveal plans for a system that \u201cwould have addressed the diversion concerns raised about Megaspeed\u201d had they been in place earlier.",
-   "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T20:19:00+00:00",
-   "canon": "https://marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-   "id": "0cd19f923fd0",
-   "first_seen": "2026-12-10T21:19:47.289594+00:00"
-  },
-  {
    "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
    "summary": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu\u2019s grip on power",
    "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
@@ -42,28 +31,6 @@
    "published": "2026-12-10T21:08:24+00:00",
    "canon": "https://ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
    "id": "d010d6d9becd",
-   "first_seen": "2026-12-10T21:19:47.289594+00:00"
-  },
-  {
-   "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
-   "summary": "CEO Jensen Huang tells Congress mooted change to its business model would have avoided chip giant\u2019s smuggling issues",
-   "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T20:16:17+00:00",
-   "canon": "https://ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-   "id": "c677768ce149",
-   "first_seen": "2026-12-10T21:19:47.289594+00:00"
-  },
-  {
-   "title": "Motorway-inspired performance art wins Turner Prize",
-   "summary": "Huddersfield-born artist Simeon Barclay is awarded \u00a325,000 for \u2018The Ruin\u2019 spoken word piece",
-   "url": "https://www.ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T19:50:19+00:00",
-   "canon": "https://ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
-   "id": "6443a8a21b87",
    "first_seen": "2026-12-10T21:19:47.289594+00:00"
   },
   {
@@ -163,17 +130,6 @@
    "published": "2026-12-11T00:01:36+00:00",
    "canon": "https://bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
    "id": "450bd2d6379c",
-   "first_seen": "2026-12-11T08:58:58.154450+00:00"
-  },
-  {
-   "title": "Construction jobs shielded as visa rules tightened further",
-   "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
-   "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-10T19:49:11+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-   "id": "1f8b6d7a3e52",
    "first_seen": "2026-12-11T08:58:58.154450+00:00"
   },
   {
@@ -15674,7 +15630,18 @@
    "canon": "https://marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
    "id": "f62d6674ec94",
    "first_seen": "2026-12-24T19:45:37.218049+00:00"
+  },
+  {
+   "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+   "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-24T18:13:50+00:00",
+   "canon": "https://ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+   "id": "31131e8ad8b9",
+   "first_seen": "2026-12-24T20:42:43.263908+00:00"
   }
  ],
- "updated": "2026-12-24T19:45:37.218049+00:00"
+ "updated": "2026-12-24T20:42:43.263908+00:00"
 }
