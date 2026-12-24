@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-   "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-   "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-10T14:17:21+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-   "id": "2c0426426b01",
-   "first_seen": "2026-12-10T15:47:48.519637+00:00"
-  },
-  {
    "title": "Gatwick Airport announces \u00a37bn investment",
    "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
    "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
@@ -53,17 +42,6 @@
    "published": "2026-12-10T15:14:45+00:00",
    "canon": "https://theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
    "id": "d995e342c0c8",
-   "first_seen": "2026-12-10T15:47:48.519637+00:00"
-  },
-  {
-   "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
-   "summary": "Planned 265-metre-high skyscraper with triangular facade will dwarf other high-rises in Canary Wharf finance district Business live \u2013 latest updates JP Morgan is poised to build a giant glass pyramid by the River Thames to serve as its new London headquarters in Canary Wharf. The designs, drawn up by the architecture firm Foster + Partners and seen by the Guardian, show a skyscraper with a unique triangular facade that, at 265 metres tall, will dwarf the other high-rises in the east London finance district. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T14:18:49+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
-   "id": "78ba3bb71f3c",
    "first_seen": "2026-12-10T15:47:48.519637+00:00"
   },
   {
@@ -141,39 +119,6 @@
    "published": "2026-12-10T14:56:25+00:00",
    "canon": "https://ft.com/content/07412a5b-cbe5-45ab-b399-f88ae6dd5d76",
    "id": "075bd5664ad1",
-   "first_seen": "2026-12-10T15:47:48.519637+00:00"
-  },
-  {
-   "title": "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
-   "summary": "Prime minister decries campaign of intimidation after days of demonstrations by Iran-backed group",
-   "url": "https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T14:49:00+00:00",
-   "canon": "https://ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec?syn-25a6b1a6=1",
-   "id": "227a6ab79e5a",
-   "first_seen": "2026-12-10T15:47:48.519637+00:00"
-  },
-  {
-   "title": "Maserati pins revival on tech tie-up with Huawei under new CEO",
-   "summary": "Deal deepens owner Stellantis\u2019s links with China as it looks for ways to save luxury marque",
-   "url": "https://www.ft.com/content/d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T14:44:16+00:00",
-   "canon": "https://ft.com/content/d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01?syn-25a6b1a6=1",
-   "id": "5e373fca90cb",
-   "first_seen": "2026-12-10T15:47:48.519637+00:00"
-  },
-  {
-   "title": "Trump says US and China will extend trade truce",
-   "summary": "US president to meet China\u2019s Xi Jinping at G20 summit next week",
-   "url": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T14:36:18+00:00",
-   "canon": "https://ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
-   "id": "4447486d22e0",
    "first_seen": "2026-12-10T15:47:48.519637+00:00"
   },
   {
@@ -15960,7 +15905,51 @@
    "canon": "https://ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
    "id": "33ee13e850df",
    "first_seen": "2026-12-24T14:00:26.052490+00:00"
+  },
+  {
+   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019 A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasse",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T14:01:14+00:00",
+   "canon": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+   "id": "0d436bd21084",
+   "first_seen": "2026-12-24T14:53:22.876065+00:00"
+  },
+  {
+   "title": "US and China agree to extend trade truce for another six months",
+   "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China\u2019s rare earth products. Continue reading...",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-23T22:48:12+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "id": "0693f1188a7a",
+   "first_seen": "2026-12-24T14:53:22.876065+00:00"
+  },
+  {
+   "title": "Bridget Phillipson\u2019s plea for women to have more babies prompts calls for better conditions for parents",
+   "summary": "Campaigners urge government to increase parental leave and invest in childcare and maternal safety to increase birthrates Ministers must invest in better-paid parental leave, childcare and maternal safety to prevent a demographic \u201ccatastrophe waiting to happen\u201d, campaigners have said, after a government cabinet minister called boosting fertility rates \u201ca national imperative\u201d. Bridget Phillipson, the Labour chair and minister for women and equalities, said it should be made easier for women to have babies, because the UK\u2019s declining fertility rate was \u201cbad for society, and it will make it harde",
+   "url": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T14:25:57+00:00",
+   "canon": "https://theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
+   "id": "76df2ef71340",
+   "first_seen": "2026-12-24T14:53:22.876065+00:00"
+  },
+  {
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC Economy",
+   "tier": "news",
+   "published": "2026-12-10T22:57:36+00:00",
+   "canon": "https://cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "id": "1e28aa776a0a",
+   "first_seen": "2026-12-24T14:53:22.876065+00:00"
   }
  ],
- "updated": "2026-12-24T14:00:26.052490+00:00"
+ "updated": "2026-12-24T14:53:22.876065+00:00"
 }
