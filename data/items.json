@@ -1,116 +1,6 @@
 {
  "items": [
   {
-   "title": "Royal Mail could be allowed to scrap Saturday deliveries after Ofcom warning",
-   "summary": "Watchdog chair writes to business committee saying \u2018long-term future of service will require continued realism\u2019 Business live \u2013 latest updates Royal Mail could be allowed to scrap Saturday letter deliveries after the new head of the postal regulator warned the government it may have to change the law to enable that to happen. Sir Ian Cheshire, the chair of Ofcom, said it may become necessary to consider \u201cfurther substantial changes\u201d to the universal service obligation (USO), which includes the requirement to deliver first-class letters six days a week. His comments were made in a letter to Lia",
-   "url": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T11:33:33+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
-   "id": "e8a1f3b18c67",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "Mamdani is facing off with Amazon \u2013 and Amazon is playing dirty | Steven Greenhouse",
-   "summary": "The company has placed warnings of alarming cost increases on customer packages \u2013 but the claim is highly misleading It\u2019s a high-stakes, heavyweight showdown: Zohran Mamdani versus Amazon; the mayor of the country\u2019s largest city versus the world\u2019s largest company by revenues . But there\u2019s a big problem with this showdown: Amazon is using dirty, deceptive tactics. In one of his boldest, pro-worker moves, Mamdani is pushing for legislation that would regulate Amazon by requiring it to increase safety training and worker protections at its last-mile delivery operations in New York. Continue readi",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T11:00:26+00:00",
-   "canon": "https://theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery",
-   "id": "0d246ad3db9a",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-   "summary": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
-   "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T11:06:00+00:00",
-   "canon": "https://marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-   "id": "edf969e84d57",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "Met forecasts 2027 to be hottest year by far",
-   "summary": "Average global temperature rise next year could reach 1.7C above pre-industrial levels",
-   "url": "https://www.ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:09:57+00:00",
-   "canon": "https://ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60?syn-25a6b1a6=1",
-   "id": "78ba1d311579",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "China\u2019s success isn\u2019t what you think it is",
-   "summary": "An interview with MIT Sloan professor Yasheng Huang",
-   "url": "https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:00:06+00:00",
-   "canon": "https://ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1",
-   "id": "cc173231d4d2",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "The \u2018personality cult\u2019 running South Africa\u2019s largest port city",
-   "summary": "Rise of former president\u2019s MK party, which is now in charge of Durban, heralds a fractious era for the country\u2019s politics",
-   "url": "https://www.ft.com/content/62dd8cad-b2e5-4d57-a756-896b698042bf?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:00:06+00:00",
-   "canon": "https://ft.com/content/62dd8cad-b2e5-4d57-a756-896b698042bf?syn-25a6b1a6=1",
-   "id": "68a8e66b897b",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "Cantor Fitzgerald suing US-backed rare earths company in fee dispute",
-   "summary": "ReElement Technologies has ties to the Pentagon and US commerce department",
-   "url": "https://www.ft.com/content/6404d506-999e-44b8-a981-35ca023b52f5?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:00:06+00:00",
-   "canon": "https://ft.com/content/6404d506-999e-44b8-a981-35ca023b52f5?syn-25a6b1a6=1",
-   "id": "1308e8c12459",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "JPMorgan set to build giant glass pyramid for London HQ",
-   "summary": "New tower would dwarf Canary Wharf\u2019s existing skyscrapers at 265 metres high",
-   "url": "https://www.ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:00:06+00:00",
-   "canon": "https://ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0?syn-25a6b1a6=1",
-   "id": "e8c4ad70cd74",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "US prosecutors lay out case against soldier who bet on Maduro raid",
-   "summary": "Special forces operative\u2019s $400,000 Polymarket windfall puts insider trading rules for prediction markets to the test",
-   "url": "https://www.ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:00:06+00:00",
-   "canon": "https://ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622?syn-25a6b1a6=1",
-   "id": "19c357762881",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "UK suspends all Eritrean visitor visas in first blanket ban",
-   "summary": "Home secretary Shabana Mahmood warns more countries could face similar action if they refuse to co-operate on returns",
-   "url": "https://www.ft.com/content/74dee426-cfcc-4953-8bed-0ad87d00bc6b?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T10:55:36+00:00",
-   "canon": "https://ft.com/content/74dee426-cfcc-4953-8bed-0ad87d00bc6b?syn-25a6b1a6=1",
-   "id": "4661b1dafb61",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
    "title": "Royal Mail six-day delivery duty may need to change, regulator says",
    "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
    "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
@@ -350,28 +240,6 @@
    "published": "2026-12-10T12:00:10+00:00",
    "canon": "https://ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1",
    "id": "ab2fac0bfbea",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "Labour minister\u2019s wife holds \u00a32mn stake in NHS tech contractor",
-   "summary": "Stephen Kinnock denies any involvement in the awarding of work to Palo Alto Networks, of which his partner Helle Thorning-Schmidt is a director",
-   "url": "https://www.ft.com/content/c111aa34-4f44-46bf-baac-3940490e927c?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:32:55+00:00",
-   "canon": "https://ft.com/content/c111aa34-4f44-46bf-baac-3940490e927c?syn-25a6b1a6=1",
-   "id": "9fef85b544f7",
-   "first_seen": "2026-12-10T13:50:15.996986+00:00"
-  },
-  {
-   "title": "Israel\u2019s Eisenkot readies for vote to oust Netanyahu",
-   "summary": "Former general will put his minority coalition to a vote of confidence in Israel\u2019s parliament on Thursday",
-   "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T11:25:41+00:00",
-   "canon": "https://ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
-   "id": "5aa6898e2a8d",
    "first_seen": "2026-12-10T13:50:15.996986+00:00"
   },
   {
@@ -16070,7 +15938,95 @@
    "canon": "https://marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
    "id": "c2bf564eba8b",
    "first_seen": "2026-12-24T10:54:28.615940+00:00"
+  },
+  {
+   "title": "Tobacco giant Imperial Brands set to leave London in \u00a330bn takeover",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-24T11:22:53+00:00",
+   "canon": "https://bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "id": "3017f8071f2b",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
+  },
+  {
+   "title": "Is Trump\u2019s cut-price deal to snaffle a Washington landmark a grift too far?",
+   "summary": "Democrats have vowed to investigate the sale of the American Red Cross building to the president\u2019s library foundation, which already faces legal challenge Donald Trump\u2019s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded \u201cpatently illegal\u201d by watchdogs \u2013 and brought his son Eric Trump into focus. The proposed $25m sale of the Washington buildings, valued at more than $111m by the District of Columbia, hinges on the question of whether the General Services Administration (GSA) has the legal authority to dispose of the propert",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T11:00:05+00:00",
+   "canon": "https://theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+   "id": "4f8ddf009c04",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
+  },
+  {
+   "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here\u2019s what changed their minds.",
+   "summary": "Davidoff maker Imperial Brands said it would be \u201cminded to recommend\u201d a takeover offer from Altria and Japan Tobacco.",
+   "url": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T11:42:00+00:00",
+   "canon": "https://marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+   "id": "9c76b37f7de2",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
+  },
+  {
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T11:15:00+00:00",
+   "canon": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "id": "b4510fabf980",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
+  },
+  {
+   "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
+   "summary": "You\u2019re not too late yet, but it\u2019s time to get those RMDs done and make charitable donations",
+   "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T11:00:00+00:00",
+   "canon": "https://marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+   "id": "930725c90fc8",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
+  },
+  {
+   "title": "Russia and Ukraine begin holiday ceasefire",
+   "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
+   "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-24T11:40:08+00:00",
+   "canon": "https://ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+   "id": "bd59254fe06d",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
+  },
+  {
+   "title": "Buying a castle \u2014 the ultimate \u2018Irish dream\u2019",
+   "summary": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+   "url": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-24T10:59:47+00:00",
+   "canon": "https://ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
+   "id": "94c16190917e",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
+  },
+  {
+   "title": "Ben Wallace charged with terrorism by Russian military court",
+   "summary": "Former UK defence secretary is accused in absentia of \u2018assisting terrorist activity\u2019",
+   "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-24T10:30:23+00:00",
+   "canon": "https://ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+   "id": "90dc21767623",
+   "first_seen": "2026-12-24T11:48:11.301918+00:00"
   }
  ],
- "updated": "2026-12-24T10:54:28.615940+00:00"
+ "updated": "2026-12-24T11:48:11.301918+00:00"
 }
