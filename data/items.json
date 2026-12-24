@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Jensen Huang to testify before the House intelligence committee",
-   "summary": "This will be the CEO\u2019s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China Nvidia CEO Jensen Huang will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers attempt to glean information on Nvidia\u2019s security protocols and how the company protects i",
-   "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T10:00:24+00:00",
-   "canon": "https://theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-   "id": "2d9e3f81052c",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
    "title": "Royal Mail could be allowed to scrap Saturday deliveries after Ofcom warning",
    "summary": "Watchdog chair writes to business committee saying \u2018long-term future of service will require continued realism\u2019 Business live \u2013 latest updates Royal Mail could be allowed to scrap Saturday letter deliveries after the new head of the postal regulator warned the government it may have to change the law to enable that to happen. Sir Ian Cheshire, the chair of Ofcom, said it may become necessary to consider \u201cfurther substantial changes\u201d to the universal service obligation (USO), which includes the requirement to deliver first-class letters six days a week. His comments were made in a letter to Lia",
    "url": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
@@ -20,17 +9,6 @@
    "published": "2026-12-10T11:33:33+00:00",
    "canon": "https://theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
    "id": "e8a1f3b18c67",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "Modest recovery in UK housing market expected in 2027",
-   "summary": "Nationwide predicts average house prices will rise by 1%, as higher energy and mortgage costs dampen demand The UK housing market will stage only a modest recovery in 2027, with average prices rising by 1%, as higher energy and mortgage costs weigh on prospective buyers, according to Nationwide. The UK\u2019s largest building society said it expected a subdued market in the first few months of the year before a \u201cgradual recovery\u201d later on. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T10:34:45+00:00",
-   "canon": "https://theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
-   "id": "4e0b83a8c502",
    "first_seen": "2026-12-10T11:47:57.277962+00:00"
   },
   {
@@ -53,50 +31,6 @@
    "published": "2026-12-10T11:06:00+00:00",
    "canon": "https://marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
    "id": "edf969e84d57",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-   "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
-   "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T10:42:00+00:00",
-   "canon": "https://marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-   "id": "0a069f80954d",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "\u2018I work full-time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-   "summary": "\u201cI have $164,000 in equity in my home and own a piece of land valued at $60,000.\u201d",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T10:16:00+00:00",
-   "canon": "https://marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "id": "6b9448fe3e35",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-   "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-   "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T10:09:00+00:00",
-   "canon": "https://marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-   "id": "72de5157a98a",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
-   "summary": "A historic piece of New York\u2019s Upper East Side is up for grabs for the first time in 30 years as the grand townhouse that once belonged to legendary jewelry Pierre Cartier has hit the market for $65 million.",
-   "url": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-10T10:03:00+00:00",
-   "canon": "https://marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
-   "id": "abbdf95c6de0",
    "first_seen": "2026-12-10T11:47:57.277962+00:00"
   },
   {
@@ -174,39 +108,6 @@
    "published": "2026-12-10T10:55:36+00:00",
    "canon": "https://ft.com/content/74dee426-cfcc-4953-8bed-0ad87d00bc6b?syn-25a6b1a6=1",
    "id": "4661b1dafb61",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "Nestl\u00e9 hit by cyber attack",
-   "summary": "Hackers have accessed some employee and customer data, says Swiss food group",
-   "url": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T10:14:26+00:00",
-   "canon": "https://ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
-   "id": "f630e003c537",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "War or no war, Abu Dhabi wants to be the capital of capital",
-   "summary": "Its annual financial shindig was a show of ambition",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-12-10T10:10:45+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-   "id": "73d649f339ff",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "A research-fraud scandal rattles economics",
-   "summary": "It suggests economists are too often blinded by their love of natural experiments",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
-   "source": "The Economist Finance (headlines only)",
-   "tier": "analysis",
-   "published": "2026-12-10T10:10:30+00:00",
-   "canon": "https://economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
-   "id": "c8bf4841e56d",
    "first_seen": "2026-12-10T11:47:57.277962+00:00"
   },
   {
@@ -1285,17 +1186,6 @@
    "published": "2026-12-10T15:00:31+00:00",
    "canon": "https://theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
    "id": "6be497814426",
-   "first_seen": "2026-12-11T08:58:58.154450+00:00"
-  },
-  {
-   "title": "The mackerel mystery: tinned fish is hugely popular \u2013 but what are you actually eating?",
-   "summary": "For many people, it is a staple of their weekly shop. But as well as deep concerns about sustainability, there are other questions to be answered. Here, we tackle 13 of them Is tinned fish a staple of your weekly shop? It\u2019s affordable, tasty, and full of protein and healthy fats. While it has long been a standby for skint students and health-conscious people, more recently the cute cans and gourmet brands have been appealing to a younger demographic on TikTok. But look carefully at the tins on sale in a supermarket, and you may notice something fishy going on: all the mackerel has disappeared.",
-   "url": "https://www.theguardian.com/food/2026/dec/10/the-mackerel-mystery-tinned-fish-is-hugely-popular-but-what-are-you-actually-eating",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T10:00:24+00:00",
-   "canon": "https://theguardian.com/food/2026/dec/10/the-mackerel-mystery-tinned-fish-is-hugely-popular-but-what-are-you-actually-eating",
-   "id": "bd84e732f8e7",
    "first_seen": "2026-12-11T08:58:58.154450+00:00"
   },
   {
@@ -16114,7 +16004,73 @@
    "canon": "https://ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
    "id": "ed6e7911e0ff",
    "first_seen": "2026-12-24T09:53:11.119642+00:00"
+  },
+  {
+   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+   "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-24T10:01:04+00:00",
+   "canon": "https://bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "id": "30fc4b701c08",
+   "first_seen": "2026-12-24T10:54:28.615940+00:00"
+  },
+  {
+   "title": "\u2018Collective independence\u2019: how one UK department store has bucked the trend to thrive",
+   "summary": "Jarrolds of Norwich works with local businesses to boost their profiles and offer unusual products and services The restaurants and coffee shops are buzzing, there\u2019s a crowd in the basement perusing local food and drink gifts and teenagers in Santa hats are excitedly scanning the Norwich City football fan ranges. Jarrolds, the department store still controlled by its founding family, is bucking the trend and thriving as counterparts across the country close. Continue reading...",
+   "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T10:00:02+00:00",
+   "canon": "https://theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+   "id": "0957bdec0de8",
+   "first_seen": "2026-12-24T10:54:28.615940+00:00"
+  },
+  {
+   "title": "Andy Burnham delivers Christmas message to the country \u2013 video",
+   "summary": "The British prime minister delivers his Christmas message to the country. Instead of giving his message from No 10 Downing Street, Burnham says he chose to give it from Your Place, an east London charity helping people experiencing homelessness. 'That\u2019s because what people do here, day in, day out, gets to the heart of what Christmas is all about,' he says. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/video/2026/dec/24/andy-burnham-delivers-christmas-message-to-the-country-video",
+   "source": "The Guardian Business",
+   "tier": "news",
+   "published": "2026-12-24T09:40:21+00:00",
+   "canon": "https://theguardian.com/uk-news/video/2026/dec/24/andy-burnham-delivers-christmas-message-to-the-country-video",
+   "id": "68eccff09784",
+   "first_seen": "2026-12-24T10:54:28.615940+00:00"
+  },
+  {
+   "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here\u2019s what could trigger it.",
+   "summary": "The Federal Reserve will lean dovish sooner than markets think. That\u2019s bullish for precious metals",
+   "url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T10:37:00+00:00",
+   "canon": "https://marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+   "id": "28854cc1cf88",
+   "first_seen": "2026-12-24T10:54:28.615940+00:00"
+  },
+  {
+   "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
+   "summary": "NHL star Artemi Panarin has scored 13 goals this season, but he\u2019s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million.",
+   "url": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T10:01:00+00:00",
+   "canon": "https://marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
+   "id": "5216399a065f",
+   "first_seen": "2026-12-24T10:54:28.615940+00:00"
+  },
+  {
+   "title": "Kourtney Kardashian and Travis Barker\u2019s $43 million property portfolio",
+   "summary": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion.",
+   "url": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
+   "source": "MarketWatch Top Stories",
+   "tier": "news",
+   "published": "2026-12-24T09:59:00+00:00",
+   "canon": "https://marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
+   "id": "c2bf564eba8b",
+   "first_seen": "2026-12-24T10:54:28.615940+00:00"
   }
  ],
- "updated": "2026-12-24T09:53:11.119642+00:00"
+ "updated": "2026-12-24T10:54:28.615940+00:00"
 }
