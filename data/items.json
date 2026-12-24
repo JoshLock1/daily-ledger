@@ -1,39 +1,6 @@
 {
  "items": [
   {
-   "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-   "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-10T08:18:07+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-   "id": "c76352094573",
-   "first_seen": "2026-12-10T09:15:10.324805+00:00"
-  },
-  {
-   "title": "UK AI firm Nscale halts construction of $45bn Anthropic datacentre amid funding squeeze \u2013 business live",
-   "summary": "Rolling coverage of the latest economic and financial news Fears that the AI boom is slowing are intensifying this morning, after UK infrastructure provider Nscale paused construction on a datacentre project in West Virginia. News broke yesterday that Nscale was abandoning a $1.65bn merger with software startup Anyscale, with the two companies agreeing to form a strategic partnership instead. \u201cWe\u2019ve put more discipline in place on spending \u2014 that\u2019s exactly what a company at our scale should be doing. I\u2019d be managing how we spend regardless of the market environment.\u201d Continue reading...",
-   "url": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-10T08:54:51+00:00",
-   "canon": "https://theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates",
-   "id": "ba9ecf4c4a0f",
-   "first_seen": "2026-12-10T09:15:10.324805+00:00"
-  },
-  {
-   "title": "US stocks set to fall as forecasts show more rate rises to come",
-   "summary": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
-   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T08:15:33+00:00",
-   "canon": "https://ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-   "id": "a9af06d223c4",
-   "first_seen": "2026-12-10T09:15:10.324805+00:00"
-  },
-  {
    "title": "Jensen Huang to testify before the House intelligence committee",
    "summary": "This will be the CEO\u2019s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China Nvidia CEO Jensen Huang will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers attempt to glean information on Nvidia\u2019s security protocols and how the company protects i",
    "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
@@ -218,28 +185,6 @@
    "published": "2026-12-10T10:14:26+00:00",
    "canon": "https://ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
    "id": "f630e003c537",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "South Korea impeaches top judge as judiciary fight deepens",
-   "summary": "President Lee Jae Myung\u2019s overhaul has drawn warnings from the UN over judicial independence",
-   "url": "https://www.ft.com/content/33020216-f10f-4b04-a079-b7099cd2f5be",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T09:50:34+00:00",
-   "canon": "https://ft.com/content/33020216-f10f-4b04-a079-b7099cd2f5be",
-   "id": "bf9364a78b3c",
-   "first_seen": "2026-12-10T11:47:57.277962+00:00"
-  },
-  {
-   "title": "A declining BBC puts distinctly British drama and comedy under threat",
-   "summary": "Domestically focused output cannot survive without a public broadcaster contributing on the scale of the BBC",
-   "url": "https://www.ft.com/content/341f6106-5d9f-4e90-9f4a-7a647c46019a?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-10T09:30:01+00:00",
-   "canon": "https://ft.com/content/341f6106-5d9f-4e90-9f4a-7a647c46019a?syn-25a6b1a6=1",
-   "id": "0b516697a5ef",
    "first_seen": "2026-12-10T11:47:57.277962+00:00"
   },
   {
@@ -16147,7 +16092,29 @@
    "canon": "https://ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
    "id": "327ba23b8e61",
    "first_seen": "2026-12-24T08:10:56.603152+00:00"
+  },
+  {
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+   "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-11T01:35:49+00:00",
+   "canon": "https://cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "id": "14185ee62aef",
+   "first_seen": "2026-12-24T09:53:11.119642+00:00"
+  },
+  {
+   "title": "The SpaceX moonshot | FT Film",
+   "summary": "SpaceX\u2019s $1.8tn IPO: can Musk deliver?",
+   "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-24T05:01:35+00:00",
+   "canon": "https://ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
+   "id": "ed6e7911e0ff",
+   "first_seen": "2026-12-24T09:53:11.119642+00:00"
   }
  ],
- "updated": "2026-12-24T08:10:56.603152+00:00"
+ "updated": "2026-12-24T09:53:11.119642+00:00"
 }
