@@ -1,83 +1,6 @@
 {
  "items": [
   {
-   "title": "Ryanair reports data breach, affecting half a million passengers",
-   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-11T21:22:27+00:00",
-   "canon": "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "id": "10949198cbd9",
-   "first_seen": "2026-12-11T22:11:04.640288+00:00"
-  },
-  {
-   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "tier": "news",
-   "published": "2026-12-11T21:49:15+00:00",
-   "canon": "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-   "id": "81d2c2341f37",
-   "first_seen": "2026-12-11T22:11:04.640288+00:00"
-  },
-  {
-   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-   "summary": "While some S&P 500 stocks saw increased volumes during the new \u2018overnight\u2019 session, most of the investors who traded were based in Asia.",
-   "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-11T22:08:00+00:00",
-   "canon": "https://marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-   "id": "8e07d09de4ce",
-   "first_seen": "2026-12-11T22:11:04.640288+00:00"
-  },
-  {
-   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years \u2014 suggesting the rate peaked",
-   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-11T21:41:00+00:00",
-   "canon": "https://marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-   "id": "c7cea2db074d",
-   "first_seen": "2026-12-11T22:11:04.640288+00:00"
-  },
-  {
-   "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-   "summary": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
-   "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-11T20:56:00+00:00",
-   "canon": "https://marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
-   "id": "b06c2358e3f4",
-   "first_seen": "2026-12-11T22:11:04.640288+00:00"
-  },
-  {
-   "title": "Nvidia\u2019s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
-   "summary": "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.",
-   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-11T20:31:00+00:00",
-   "canon": "https://marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
-   "id": "2b2b6adec0c2",
-   "first_seen": "2026-12-11T22:11:04.640288+00:00"
-  },
-  {
-   "title": "Business leaders warn Burnham\u2019s 10-year plan could be \u2018toxic\u2019 for investors",
-   "summary": "Labour MPs and officials are nervous the plan is a \u2018rush job\u2019 put out before the Christmas break",
-   "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-11T21:00:06+00:00",
-   "canon": "https://ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
-   "id": "f5f86a942350",
-   "first_seen": "2026-12-11T22:11:04.640288+00:00"
-  },
-  {
    "title": "Recycling centre looking to make Christmas more affordable",
    "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
    "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
@@ -130,28 +53,6 @@
    "published": "2026-12-12T08:38:36+00:00",
    "canon": "https://theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
    "id": "5059d772f8a3",
-   "first_seen": "2026-12-12T08:50:46.119227+00:00"
-  },
-  {
-   "title": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
-   "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men\u2019s World Cup tournaments, according to reports. Some analysts wonder if that\u2019s too much.",
-   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-12T01:02:00+00:00",
-   "canon": "https://marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-   "id": "341e0b0b15c5",
-   "first_seen": "2026-12-12T08:50:46.119227+00:00"
-  },
-  {
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "summary": "Stocks bucking the week\u2019s downward trend included Meta Platforms, Broadcom and Coinbase.",
-   "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-   "source": "MarketWatch Top Stories",
-   "tier": "news",
-   "published": "2026-12-11T22:33:00+00:00",
-   "canon": "https://marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-   "id": "af3001598896",
    "first_seen": "2026-12-12T08:50:46.119227+00:00"
   },
   {
@@ -350,17 +251,6 @@
    "published": "2026-12-12T08:00:28+00:00",
    "canon": "https://theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
    "id": "3ab32caf004a",
-   "first_seen": "2026-12-12T12:11:19.211112+00:00"
-  },
-  {
-   "title": "The key questions about Andy Burnham\u2019s meetings with Manchester City officials",
-   "summary": "The prime minister had more than 5o encounters, including with the club\u2019s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his time as mayor of the region. The disclosure, published on Friday night on the UK prime minister\u2019s personal website , includes 54 engagements between 2017 and 2025. Continue reading...",
-   "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
-   "source": "The Guardian Business",
-   "tier": "news",
-   "published": "2026-12-12T00:01:12+00:00",
-   "canon": "https://theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
-   "id": "15a2f2fbc56b",
    "first_seen": "2026-12-12T12:11:19.211112+00:00"
   },
   {
@@ -14312,17 +14202,6 @@
    "first_seen": "2026-12-25T14:41:31.343343+00:00"
   },
   {
-   "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
-   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "source": "CNBC Economy",
-   "tier": "news",
-   "published": "2026-12-11T20:37:45+00:00",
-   "canon": "https://cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "id": "36aeb9b407fa",
-   "first_seen": "2026-12-25T20:30:02.401541+00:00"
-  },
-  {
    "title": "Finland says downed object was probably a Russian cruise missile",
    "summary": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
    "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
@@ -14332,7 +14211,29 @@
    "canon": "https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
    "id": "197382f68ac6",
    "first_seen": "2026-12-25T20:30:02.401541+00:00"
+  },
+  {
+   "title": "China warns of global economic chaos over US chip law",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "tier": "news",
+   "published": "2026-12-25T14:01:20+00:00",
+   "canon": "https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "id": "1b91113e6aba",
+   "first_seen": "2026-12-26T01:04:55.078122+00:00"
+  },
+  {
+   "title": "Major Economic Indicators Latest Numbers",
+   "summary": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: -0.1%(p) in Nov 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 News Release Historical Data U.S. Import Price Index: +0.8% in Nov 2026 News Release Historical Data ",
+   "url": "https://www.bls.gov/bls/",
+   "source": "BLS Latest Numbers",
+   "tier": "primary",
+   "published": "2026-12-18T15:02:04+00:00",
+   "canon": "https://bls.gov/bls",
+   "id": "e3fe1deb493f",
+   "first_seen": "2026-12-26T01:04:55.078122+00:00"
   }
  ],
- "updated": "2026-12-25T20:30:02.401541+00:00"
+ "updated": "2026-12-26T01:04:55.078122+00:00"
 }
