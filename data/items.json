@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "Vance declares end of globalism as he hones populist pitch",
-   "summary": "Vice-president\u2019s address to business executives will mark a break from decades of Republican economic orthodoxy",
-   "url": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-12T20:41:44+00:00",
-   "canon": "https://ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-   "id": "b486ddac3886",
-   "first_seen": "2026-12-12T23:03:56.795062+00:00"
-  },
-  {
    "title": "Palace warning over Andrew bankers' North Korea links",
    "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
    "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
@@ -262,17 +251,6 @@
    "published": "2026-12-13T00:26:53+00:00",
    "canon": "https://ft.com/content/26fd3749-d068-4c38-be78-5c8fef95dcc6?syn-25a6b1a6=1",
    "id": "ce480e1ad02d",
-   "first_seen": "2026-12-13T08:59:17.567844+00:00"
-  },
-  {
-   "title": "Canada and India sign deal to cut or lower 95% of tariffs",
-   "summary": "Agreement comes at the close of Narendra Modi\u2019s visit and marks a turnaround in relations between the two nations",
-   "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
-   "source": "Financial Times (headlines only)",
-   "tier": "news",
-   "published": "2026-12-12T23:21:34+00:00",
-   "canon": "https://ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
-   "id": "53ca1648b499",
    "first_seen": "2026-12-13T08:59:17.567844+00:00"
   },
   {
@@ -14189,7 +14167,29 @@
    "canon": "https://ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
    "id": "f7890bbeb179",
    "first_seen": "2026-12-26T19:23:36.085550+00:00"
+  },
+  {
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "source": "CNBC Markets",
+   "tier": "news",
+   "published": "2026-12-23T15:56:31+00:00",
+   "canon": "https://cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "id": "701fc298f91a",
+   "first_seen": "2026-12-26T23:36:13.386964+00:00"
+  },
+  {
+   "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM\u2019s businesses",
+   "summary": "Kataib Hizbollah escalates tensions with Ali al-Zaidi as he tries to bring the country\u2019s armed groups under government control",
+   "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
+   "source": "Financial Times (headlines only)",
+   "tier": "news",
+   "published": "2026-12-26T19:48:09+00:00",
+   "canon": "https://ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
+   "id": "9b14cae617ce",
+   "first_seen": "2026-12-26T23:36:13.386964+00:00"
   }
  ],
- "updated": "2026-12-26T19:23:36.085550+00:00"
+ "updated": "2026-12-26T23:36:13.386964+00:00"
 }
